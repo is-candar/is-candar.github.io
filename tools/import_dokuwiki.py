@@ -76,7 +76,7 @@ def main(src, path):
     for f in sorted(media.rglob("*")) if media.exists() else []:
         if not f.is_file(): continue
         rel = f.relative_to(media)
-        if rel.parts[0] in SKIP_NS or "photo" in str(rel).lower():
+        if rel.parts[0] in SKIP_NS:  # photo/ namespace = event photos (not published)
             continue
         dst = out / "media" / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
