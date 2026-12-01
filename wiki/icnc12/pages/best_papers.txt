@@ -1,0 +1,8 @@
+====== Best Papers ======
+We have selected two papers from all ICNC main conference papers as best papers,
+and one paper from all WANC papers
+===== ICNC main confarence =====
+  * A Fast implementation of matrix-matrix product in double-double precision on NVIDIA C2050 and application to semidefinite programming, Maho Nakata, Yasuyoshi Takao, Shigeho Noda and Ryutaro Himeno
+  * A Speed-up Technique for an Auto-Memoization Processor by Reusing Partial Results of Instruction Regions, Kazutaka Kamimura, Ryosuke Oda, Tatsuhiro Yamada, Tomoaki Tsumura, Hiroshi Matsuo and Yasuhiko Nakashima
+===== WANC =====
+  * A Fast Network-on-Chip Simulator with QEMU and SystemC, Keita Nakajima, Takuji Hieda, Ittetsu Taniguchi, Hiroyuki Tomiyama and Hiroaki Takada

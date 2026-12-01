@@ -1,0 +1,93 @@
+===== Program Committee (tentative) =====
+
+==== Track 1: Algorithms and Applications ====
+
+  * Xin Han, Dalian University of Technology (Chair)
+  * Hirotsugu Kakugawa, Osaka University
+  * Teofilo Gonzalez, University of California, Santa Barbara
+  * Guoqiang Li,Shanghai Jiao Tong University
+  * Keqin Li, State University of New York at New Paltz
+  * Yamin Li, Hosei University
+  * Ami Marowka, Bar-Ilan University, Israel
+  * Susumu Matsumae, Saga University
+  * Chao Peng, East China Normal University
+  * Wei Sun,  NEC
+  * Bora Uçar, CNRS
+  * Chao-Tung Yang, Tunghai University
+  * Deshi Ye, Zhejiang University
+  * Guochuan Zhang, Zhejiang University
+  * Yong Zhang, the University of Hong Kong
+==== Track 2:Architecture and Computer System ====
+  * Hidetaka Aoki, Hitachi CRL
+  * Martti  Forsell, VTT
+  * Shuichi Ichikawa, Toyohashi University of Technology
+  * Koji Inoue, Kyushu University
+  * Magnus Jahre, Norwegian University of Science and Technology
+  * Kenji Kise, Tokyo Institute of Technology
+  * Takashi Nakada, Nara Institute of Science and Technology
+  * Hironori Nakajo, Tokyo University of Agriculture and Technology
+  * Ioannis Papaefstathiou, Technical University of Crete
+  * Tomoaki Tsumura, Nagoya Institute of Technology (Chair)
+  * Takashi Toyoshima, Google
+  * Max Walter, Technische Universität München
+  * Lizhe Wang, Indiana University
+  * Shinichi Yamagiwa, Kochi University of Technology / JST PRESTO
+  * Takashi Yokota, Utsunomiya University
+  * Masato Yoshimi, Doshisha University
+
+==== Track 3: Networking and Grid ====
+
+  * Hirotake Abe, Osaka University
+  * Jerry H. Chang, National Center for High-performance Computing
+  * Tzung-Shi Chen, National University of Tainan
+  * Go Hasegawa, Osaka University
+  * Hung-Chang Hsiao, National Cheng Kung University
+  * Fumihiko Ino, Osaka University
+  * Yusheng Ji, National Institute of Informatics
+  * Taiji Kimura, JPNIC
+  * Michihiro Koibuchi, National Institute of Informatics
+  * Phone Lin, National Taiwan University
+  * Pangfeng Liu, National Taiwan University (Chair)
+  * Hideo Masuda, Kyoto Institute of Technology
+  * Takeshi Nanri, Kyushu University
+  * Hung Nguyen, The University of Adelaide
+  * Tomoyuki Ohta, Hiroshima City University
+  * Koji Okamura, Kyushu University
+  * Ai-Chun Pang, National Taiwan University
+  * Tetsuya Shigeyasu, Prefectural University of Hiroshima
+  * Daisuke Takahashi, University of Tsukuba
+  * Choli Wang, Hong Kong University
+  * Takashi Watanabe, Shizuoka University
+
+
+
+==== Track 4: Software and Middleware  ====
+  * Masayoshi Aritsugi, Kumamoto University
+  * Akihito Hiromori, Osaka University
+  * Toshio Hirotsu, Hosei University
+  * Teruaki Kitasuka, Kumamoto University (Chair)
+  * Atsushi Kubota, Hiroshima City University
+  * Shigeru Kusakabe, Kyushu University
+  * Kazuhiko Ohno, Mie University
+  * Shuichi Oikawa, University of Tsukuba
+  * Tsunenori Mine, Kyushu University
+  * Yoshinari Nomura, Okayama University
+  * Tomoki Yoshihisa, Osaka University
+
+===== Steering Committee =====
+  * Oscar Ibarra, University of California, Santa Barbara, USA
+  * Koji Nakano, Hiroshima University (Chair)
+  * Hong Shen, University of Adelaide, Australia
+  * Jie Wu, Temple University, USA
+  * Albert Zomaya, University of Sydney, Australia
+
+===== Advisory Committee =====
+  * Hideharu Amano, Keio University
+  * Akira Asato, FUJITSU LIMITED
+  * Hiroaki Inoue, NEC 
+  * Hidetsugu Irie, The University of Electro-Communications
+  * Morihiro Kuga, Kumamoto Univesity
+  * Yoshio Miki, Hitachi Ltd.
+  * Shuichi Sakai, Tokyo University
+  * Hiroshi Ueno, NEC
+  * Tsutomu Yoshinaga, The University of Electro-Communications

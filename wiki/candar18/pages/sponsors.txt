@@ -1,0 +1,14 @@
+====== Sponsors ======
+
+=====Gold Sponsor =====
+  * [[http://www.hiroshima-u.ac.jp/|Hiroshima University]] (Support of 350,000JPY by Program for Promoting the Enhancement of Research Universities)
+
+{{:hiroshima-u-logo.png?direct&100|Hiroshima University}}
+
+=====Technical Cosponsor ======
+  * [[http://www.ieice.org/iss/cpsy/jpn/|IEICE Technical Committee on Computer Systems]]
+  * [[http://sigarc.ipsj.or.jp/|IPSJ Special Interest Group on System Architecture]]
+
+/*
+  * [[https://sigpro.ipsj.or.jp/|IPSJ Special Interest Group on Programming]]
+*/

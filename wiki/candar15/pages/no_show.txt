@@ -1,0 +1,9 @@
+====== No Show Papers ======
+
+=====CANDAR 2014 =====
+  * Survivable Mapping for Virtual Network Request with Geographic Location Constraints	Dan Liao, Gang Sun, Ke Cheng, Hongfang Yu and Zhi Tan
+  * Survivable Mapping of Multicast Virtual Network with Dynamic Resource Demands, Dan Liao, Gang Sun, Vishal Anand and Kexiang Xiao
+  * A Cloud Data Mining Agent with Web Service and Ontology Technologies for Intelligent YOHO Information Processing, Sheng-Yuan Yang and Chun-Liang Hsu
+
+=====CANDAR 2013 =====
+  * Game Analysis of Workload Factoring with the Hybrid Cloud, Xiaohong Wu, Yonggen Gu and Guoqiang Li

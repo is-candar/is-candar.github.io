@@ -1,0 +1,222 @@
+"""Build the static CANDAR site into docs/.
+
+wiki/<path>/pages/**.txt   DokuWiki pages of one conference year (path = URL prefix, e.g. candar17)
+wiki/<path>/media/**       attachments
+wiki/<path>/site.json      {"title": "CANDAR'17"}
+site.json                  global settings
+"""
+import html, json, re, shutil, sys, urllib.parse
+from datetime import date
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from dokuwiki import Renderer, clean_id
+
+ROOT = Path(__file__).resolve().parent.parent
+WIKI, DOCS = ROOT / "wiki", ROOT / "docs"
+CFG = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
+BASE = CFG["base_url"].rstrip("/")
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+class Year:
+    def __init__(self, d):
+        self.path = d.name
+        self.dir = d
+        meta = json.loads((d / "site.json").read_text(encoding="utf-8"))
+        self.title = meta["title"]
+        self.nav_bg = meta.get("nav_bg")
+        self.pages = {}
+        for f in sorted((d / "pages").rglob("*.txt")):
+            pid = ":".join(f.relative_to(d / "pages").with_suffix("").parts)
+            self.pages[clean_id(pid)] = f
+        self.media = {}
+        if (d / "media").exists():
+            for f in (d / "media").rglob("*"):
+                if f.is_file():
+                    mid = ":".join(f.relative_to(d / "media").parts)
+                    self.media[clean_id(mid)] = f
+        self.nav_id = "navigation" if "navigation" in self.pages else ("sidebar" if "sidebar" in self.pages else None)
+
+    def page_url(self, pid):
+        if pid not in self.pages:
+            return None
+        if pid == "start":
+            return f"/{self.path}/"
+        return f"/{self.path}/" + "/".join(urllib.parse.quote(p) for p in pid.split(":")) + "/"
+
+    def media_url(self, mid):
+        if mid not in self.media:
+            return None
+        rel = self.media[mid].relative_to(self.dir / "media")
+        return f"/{self.path}/_media/" + "/".join(urllib.parse.quote(p) for p in rel.parts)
+
+
+class Ctx:
+    def __init__(self, year, pid):
+        self.y = year
+        self.ns = ":".join(pid.split(":")[:-1])
+
+    def page_url(self, pid):
+        return self.y.page_url(pid)
+
+    def media_url(self, mid):
+        return self.y.media_url(mid)
+
+    def page_title(self, pid):
+        return None
+
+    def fix_url(self, url):
+        m = re.match(r"^https?://(?:www\.)?is-candar\.org(/.*)?$", url, re.I)
+        if m:
+            path = m.group(1) or "/"
+            first = path.strip("/").split("/")[0]
+            # old absolute links to the then-current conference at the site root (e.g. /schedule/)
+            if first and first not in YEAR_PATHS and first != "conference_archive":
+                pid = clean_id(path.strip("/").replace("/", ":"))
+                if self.y.page_url(pid):
+                    return self.y.page_url(pid)
+            return path
+        return url
+
+
+YEAR_PATHS = set()
+
+CSS_LINK = '<link rel="stylesheet" href="/assets/style.css">'
+
+
+def theme_style(nav_bg):
+    """Per-conference menu colour (the old sites changed it every year); dimmed in dark mode."""
+    if not nav_bg:
+        return ""
+    dark = f"color-mix(in srgb, {nav_bg} 14%, #1d2024)"
+    return (f"<style>:root{{--side-bg:{nav_bg};--side-fg:#202020}}"
+            f"@media (prefers-color-scheme: dark){{:root:not([data-theme=\"light\"]){{--side-bg:{dark};--side-fg:inherit}}}}"
+            f":root[data-theme=\"dark\"]{{--side-bg:{dark};--side-fg:inherit}}</style>")
+
+
+def layout(title, body, nav="", banner="", home="/", site_title="CANDAR", canonical="", nav_bg=None):
+    canon = f'<link rel="canonical" href="{BASE}{canonical}">' if canonical else ""
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+{canon}
+{CSS_LINK}
+{theme_style(nav_bg)}
+</head>
+<body>
+<header class="site"><a href="{home}" class="brand">{esc(site_title)}</a>
+<span class="sub">{esc(CFG["full_name"])}</span>
+<button class="navtoggle" onclick="document.body.classList.toggle('navopen')" aria-label="Menu">&#9776;</button></header>
+{banner}
+<div class="wrap">
+<nav class="side">{nav}</nav>
+<main>{body}</main>
+</div>
+<footer>&copy; CANDAR &middot; <a href="/conference_archive/">Conference Archive</a></footer>
+</body>
+</html>
+"""
+
+
+def drop_photo_links(h):
+    # photo pages are not published
+    return re.sub(r'<a href="/[^"]*/photo[^"]*"[^>]*>(.*?)</a>', r"", h)
+
+
+def clean_nav(h):
+    h = re.sub(r'<li><a href="/[^"]*/photo[^"]*"[^>]*>[^<]*</a>\s*</li>', "", h)
+    # drop menu entries that point to pages that no longer exist (photos, hidden pages)
+    h = re.sub(r'<li><span class="wikilink-missing">[^<]*</span>\s*(?=</li>)</li>', "", h)
+    return h
+
+
+def page_heading(src, pid):
+    m = re.search(r"^\s*={2,6}(.+?)={2,6}\s*$", src, re.M)
+    return m.group(1).strip() if m else pid.split(":")[-1]
+
+
+def build_year(y, sitemap):
+    out = DOCS / y.path
+    if (y.dir / "media").exists():
+        shutil.copytree(y.dir / "media", out / "_media", dirs_exist_ok=True)
+    nav = ""
+    if y.nav_id:
+        nav = clean_nav(Renderer(Ctx(y, y.nav_id)).render(y.pages[y.nav_id].read_text(encoding="utf-8", errors="replace")))
+    banner = (f'<div class="banner">This is the archived website of {esc(y.title)}. '
+              f'For the latest CANDAR, visit <a href="/">the CANDAR home page</a>.</div>')
+    for pid, f in y.pages.items():
+        if pid in ("navigation", "sidebar") or pid.startswith("navigation_"):
+            continue
+        src = f.read_text(encoding="utf-8", errors="replace")
+        body = drop_photo_links(Renderer(Ctx(y, pid)).render(src))
+        url = y.page_url(pid)
+        title = f"{page_heading(src, pid)} [{y.title}]"
+        dst = DOCS / urllib.parse.unquote(url.strip("/")) / "index.html"
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_text(layout(title, body, nav, banner, home=f"/{y.path}/", site_title=y.title, canonical=url, nav_bg=y.nav_bg), encoding="utf-8")
+        sitemap.append(url)
+
+
+NOT_FOUND_JS = r"""
+<script>
+(function(){
+  var p = decodeURIComponent(location.pathname), q = new URLSearchParams(location.search);
+  var n = p, m;
+  if ((m = n.match(/^(.*\/)lib\/exe\/(fetch|detail)\.php$/i))) {
+    n = m[1] + (q.get('media') ? '_media/' + q.get('media') : '');
+  } else if ((m = n.match(/^(.*\/)(doku|index)\.php$/i))) {
+    n = m[1] + (q.get('id') || '');
+  }
+  n = n.replace(/\/_detail\//, '/_media/').replace(/:/g, '/').replace(/'/g, '_').replace(/ /g, '_');
+  if (!/\/_media\//.test(n)) { n = n.toLowerCase(); if (!/\/$/.test(n)) n += '/'; }
+  n = n.replace(/\/start\/$/, '/').replace(/\/{2,}/g, '/');
+  if (n !== p) location.replace(encodeURI(n) + location.hash);
+})();
+</script>"""
+
+
+def main():
+    if DOCS.exists():
+        for c in DOCS.iterdir():
+            if c.name not in ("CNAME",):
+                shutil.rmtree(c) if c.is_dir() else c.unlink()
+    DOCS.mkdir(exist_ok=True)
+    shutil.copytree(ROOT / "assets", DOCS / "assets", dirs_exist_ok=True)
+    if (ROOT / "static").is_dir():
+        shutil.copytree(ROOT / "static", DOCS, dirs_exist_ok=True)
+    (DOCS / ".nojekyll").write_text("")
+    years = [Year(d) for d in sorted(WIKI.iterdir()) if (d / "site.json").exists()]
+    YEAR_PATHS.update(y.path for y in years)
+    sitemap = []
+    for y in years:
+        build_year(y, sitemap)
+    # archive list (until the current-year site is migrated, this is also the home page)
+    order = CFG["archive_order"]
+    known = {y.path: y for y in years}
+    items = "".join(
+        f'<li><a href="/{p}/">{esc(known[p].title)}</a></li>' if p in known else f"<li>{esc(p)}</li>"
+        for p in order if p in known)
+    arch = f"<h1>Conference Archive</h1><ul class=\"years\">{items}</ul>"
+    for dst, canon in ((DOCS / "conference_archive" / "index.html", "/conference_archive/"), (DOCS / "index.html", "/")):
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_text(layout("CANDAR Conference Archive", arch, canonical=canon), encoding="utf-8")
+    sitemap[:0] = ["/", "/conference_archive/"]
+    (DOCS / "404.html").write_text(layout("Page not found", "<h1>Page not found</h1><p>The page may have moved. "
+                                   'See the <a href="/conference_archive/">conference archive</a>.</p>' + NOT_FOUND_JS), encoding="utf-8")
+    today = date.today().isoformat()
+    (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                      + "".join(f"<url><loc>{BASE}{esc(u)}</loc><lastmod>{today}</lastmod></url>\n" for u in sitemap)
+                                      + "</urlset>\n", encoding="utf-8")
+    (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    print(f"built {len(sitemap)} pages for {len(years)} conferences")
+
+
+if __name__ == "__main__":
+    main()

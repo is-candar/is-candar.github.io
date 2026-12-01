@@ -1,0 +1,69 @@
+====== Schedule ======
+
+===== Important Dates =====
+(Due to many requests, we extended the submission deadlines of abstracts and papers for CANDAR main conference. The deadlines are firm and final.)
+
+All daetes are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]] and submission must be done by 23:59PM in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+
+//-->
+</script>
+</html>
+
+
+  * CANDAR'13 abstract submission due: <del>July 1, 2013</del> <del>July 16, 2013</del><del>**July 22, 2013**</del>(closed)
+  * CANDAR'13 paper submission due: <del>July 7, 2013 </del> <del>July 23, 2013 </del> <del>**July 26, 2013**</del> (closed)
+  * Workshop(PDAA,BIR,CSA,AFCA,WANC) abstract submission due: <del> August 1, 2013</del>**August 13, 2013** (extended).
+  * Workshop(PDAA,BIR,CSA,AFCA,WANC) paper submission due: <del> August 7, 2013 </del> **August 19, 2013**(extended).
+  * Workshop(ASON) abstract submission due: <del> August 1, 2013</del> **August 17, 2013** (extended).
+  * Workshop(ASON) paper submission due: <del> August 7, 2013 </del>**August 22, 2013**(extended).
+  * CANDAR'13 author notification: September 1, 2013
+  * Workshop(excluding NCSS) author notification: September 10, 2013
+  * Final paper submission due: September 20, 2013
+  * Paper author registration due: September 25, 2013
+  * Early bird registration due: October 31, 2013
+  * NCSS paper submission due: October 25, 2013
+  * NCSS author registration due: October 25, 2013
+  * On-line registration due: November 29, 2013
+
+===== Conference Schedule =====
+
+==== December 4 (Wed) ====
+  * Technical Program (Main Conference and Workshops)
+  * Reception: [[http://www.dogoprince.co.jp/|Dogo Prince Hotel]]
+  * Buffet-style Meals: {{::reception.pdf|Menu}}(tentative)
+  * Transportation from Himegin Hall to Dogo Prince Hotel is not provided. It is about 15 minutes walk.
+{{:reception.jpg?200|}}
+
+==== December 5 (Thu) ====
+  * Technical Program (Main Conference and Workshops)
+  * Banquet: [[http://www.dogoprince.co.jp/|Dogo Prince Hotel]]
+  * Japanese Ozen style dinner: Foods are served one by one for each person.
+  * {{::banquet.pdf|Menu}}(tentative): Special Meals can be requested for those who have dietary restriction. Please see [[banquet|Special Meal Request for Banquet]].
+  * Transportation from Himegin Hall to Dogo Prince Hotel is not provided. It is about 15 minutes walk.
+{{:ozen.jpg?200|}}
+==== December 6 (Fri) ====
+  * Technical Program (Main Conference and Workshops)
+  * Excursion : Bus Tour passing through [[http://www.go-shimanami.jp/global/english/index.html|Shimanami Kaido Expressway]] to [[http://www.city.onomichi.hiroshima.jp/english/kanko/touristspots.html|Ononichi City]]
+
+==== Excursion ====
+  * Half day tour from December 6, 11:45AM.
+  * [[http://goo.gl/maps/s9MSm|Bus route of excursion plan (tentative)]]
+  * Tour includes: BBQ at [[http://www.imabari-shimanami.jp/ikiiki/|Yoshiumi Ikiikikan]], [[http://www.kousanji.or.jp/etop.htm|Kousanji museum]],[[http://www.hirayama-museum.or.jp/| Hirayama Ikuo Museum of Art]].
+  * After the tour, the bus will stop at OOhama Parking Area, JR Onomichi Station, JR Shin-Onomichi Station, Hiroshima Airport, and JR Saijo Station.
+  * Note that the bus will NOT go back to Matsuyama city. If you continue travel, it is recommended to book hotel in Onomichi City.
+  * If you need to go back to Matsuyama, you can take a public bus at Innoshima OOhashi Bus Stop ([[http://www.go-shimanami.jp/access/fukuyama.html|因島大橋BS]])　in OOhama Parking Area ([[http://www.jb-highway.co.jp/sapa/ohama_up.php|大浜PA]]). The public bus will go to JR Imabari station, from where you can go to Matsuyama by JR train or public bus.
+  * We plan to arrive JR Onomichi Station before 18:00PM and Hiroshima Airport before 19:00PM.
+  * Seafood BBQ at [[http://www.imabari-shimanami.jp/ikiiki/|Yoshiumi Ikiikikan]].(Meat (Beef, Pork, Chicken) BBQ can be provided for those who are　allergic to seafood)
+{{seafood1_1_.jpg?200}}{{seafood1_2_.jpg?200}}　
+  * [[http://www.kousanji.or.jp/etop.htm|Kousanji museum]] and [[http://www.hirayama-museum.or.jp/| Hirayama Ikuo Museum of Art]]
+{{kousanji.jpg?200}}{{hirayama.jpg?200}}
+  * Above Excursion Plan is subject to change. 

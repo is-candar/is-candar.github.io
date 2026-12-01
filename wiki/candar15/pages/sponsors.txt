@@ -1,0 +1,8 @@
+====== CANDAR 2015 Sponsors ======
+  * Sponsored by [[http://www.hiroshima-u.ac.jp/|Hiroshima University]] (Support of 500,000JPY by Program for Promoting the Enhancement of Research Universities)
+  * Technically Cosponsored by [[http://www.ieice.org/iss/cpsy/jpn/|IEICE Technical Committee on Computer Systems]]
+  * Technically Cosponsored by [[http://sigarc.ipsj.or.jp/|IPSJ Special Interest Group on System Architecture]]
+
+{{:hiroshimau.png?direct&100|Hiroshima University}}
+{{:eic.png?direct&200|IEICE}}
+[[http://www.ipsj.or.jp/english/index.html|{{:IPSJ-logo.gif?120|IPSJ}}]]

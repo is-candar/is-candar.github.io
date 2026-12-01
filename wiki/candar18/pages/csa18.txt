@@ -1,0 +1,128 @@
+====== CSA'18 ======
+**6th International Workshop on Computer Systems and Architectures (CSA'18)**
+
+To be held in conjunction with [[start|CANDAR'18]].
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in the field of computer systems and architectures.
+
+===== Topics of interest include, but are not limited to =====
+  * Computer hardware: logic circuits, memory systems, I/O systems,supercomputers, FPGA, multi-core processors, computer terminals, 
+  * VLSI computers: VLSI architectures, microcomputers, memory, SoC, NoC, multiprocessors
+  * Computer systems: Next-generation computers, parallel processing systems, grid, PC clusters, distributed systems, embedded systems, autonomous system, computer communication, operation and maintenance control, storage systems, embedded systems, IoT, industrial systems, network-connected home appliances, smart home appliances
+  * System software: operating systems, databases, language processors, compilers
+  * Application software: computer graphics, CAD, production management systems, simulation
+  * Computer networks: network interfaces, communication mechanism software, cloud computing
+  * Computing techniques: edge computing, reconfigurable computing, approximate computing, machine learning, high performance computing, real-world computing, real-time processing
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== Special Issue =====
+We plan to publish extended versions of selected papers from CANDAR'18 main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+
+
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+===== Organization =====
+==== Workshop chair====
+  * Akira Asato, Fujitsu Ltd.
+
+==== Program co-chair====
+  * Koji Nakano, Hiroshima University
+  * Takeshi Ohkawa, Utsunomiya University
+
+==== Program Committee====
+  * Takashige	Baba,	Hitachi, Ltd. Research & Development Group
+  * Julio Cezar Estrella, University of São Paulo
+  * Naoki	Fujieda,	Toyohashi University of Technology
+  * Andreas	Grapentin,	Hasso Plattner Institute
+  * Mikio	Hashimoto,	Corporate R&D Center, Toshiba Corporation
+  * Fumihiko	Ino,	Osaka University
+  * Hidetsugu	Irie,	The University of Tokyo
+  * Mutsumi	Kimura,	Ryukoku University
+  * Chung-Ta	King,	National Tsing Hua University
+  * Ryohei	Kobayashi,	University of Tsukuba
+  * Atsushi	Kubota,	Hiroshima City University
+  * Yukio	Mitsuyama,	Kochi University of Technology
+  * Shinobu	Miwa,	The University of Electro-Communications
+  * Takashi	Miyoshi,	Fujitsu Laboratories Ltd.
+  * Takefumi	Miyoshi,	e-trees.Japan, Inc.
+  * Takashi	Nakada,	Nara Institute of Science and Technology
+  * Hironori	Nakajo,	Tokyo University of Agriculture and Technology
+  * Akira	Naruse,	NVIDIA
+  * Hiroaki	Nishi,	Keio University
+  * Kazuichi	Oe,	FUJITSU LABORATORIES LTD.
+  * Shugo	Ogawa,	NEC Corporation
+  * Takatsugu	Ono,	Kyushu University
+  * Kanemitsu	Ootsu,	Utsunomiya University
+  * Max	Plauth,	Hasso Plattner Institute
+  * Ryuichi	Sakamoto,	The University of Tokyo
+  * Yukihiro	Sasagawa,	Socionext Inc.
+  * Ryota	Shioya,	Nagoya University
+  * Jubee	Tada,	Yamagata University
+  * Akimasa	Yoshida,	Meiji University
+
+
+/*
+==== Program Committee====
+  * Kazutami	Arimoto,	Okayama Prefectural University
+  * Naoki	Fujieda,	Toyohashi University of Technology
+  * Ikki	Fujiwara,	National Institute of Information and Communications Technology
+  * Hidetsugu	Irie,	the University of Tokyo
+  * Michihiro	Koibuchi,	National Institute of Informatics
+  * Atsushi	Kubota,	Hiroshima City University
+  * Yukio	Mitsuyama,	Kochi University of Technology
+  * Shinobu	Miwa,	The University of Electro-Communications
+  * Takashi	Miyoshi,	Fujitsu Laboratories Ltd.
+  * Takefumi	Miyoshi,	e-trees.Japan, Inc.
+  * Takashi	Nakada,	Nara Institute of Science and Technology
+  * Mitaro	Namiki,	Tokyo University of Agriculture and Technology
+  * Shugo	Ogawa,	NEC Corporation
+  * Takeshi	Ohkawa,	Utsunomiya University
+  * Takatsugu	Ono,	Kyushu University
+  * Kanemitsu	Ootsu,	Utsunomiya University
+  * Ryota	Shioya,	Nagoya University
+  * Jubee	Tada,	Yamagata University
+  * Shinya	Takamaeda-Yamazaki,	Hokkaido University
+  * Hiroyuki	Takizawa,	Tohoku University
+  * Akimasa	Yoshida,	Meiji University
+*/
+
+
+/*
+==== Program Committee====
+  * Kazutami	Arimoto (Okayama Prefectural University)
+  * Naoki	Fujieda	Toyohashi (University of Technology)
+  * Ikki	Fujiwara	(National Institute of Informatics)
+  * Yi	Ge (Fujitsu)
+  * Hidetsugu	Irie	(The University of Tokyo)
+  * Michihiro	Koibuchi	(National Institute of Informatics)
+  * Atsushi	Kubota	(Hiroshima City University)
+  * Yukio	Mitsuyama	(Kochi University of Technology)
+  * Shinobu	Miwa	(The University of Electro-Communications)
+  * Takashi	Miyoshi	(Fujitsu Laboratories Ltd.)
+  * Takefumi	Miyoshi	(e-trees.Japan, Inc.)
+  * Takashi	Nakada	(The University of Tokyo)
+  * Mitaro	Namiki	(Tokyo University of Agriculture and Technology)
+  * Shugo	Ogawa	(NEC Corporation)
+  * Takeshi	Ohkawa	(Utsunomiya University)
+  * Takatsugu	Ono (Osaka University)
+  * Kanemitsu	Ootsu	(Utsunomiya University)
+  * Ryota	Shioya	(Nagoya University)
+  * Jubee	Tada	(Yamagata University)
+  * Shinya	Takamaeda-Yamazaki	(Nara Institute of Science and Technology)
+  * Hiroyuki	Takizawa	(Tohoku University)
+  * Yoshiki	Yamaguchi	(University of Tsukuba)
+  * Akimasa	Yoshida	(Meiji University)
+ */

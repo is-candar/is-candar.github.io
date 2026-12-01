@@ -1,0 +1,2 @@
+{{  :icnc_blue.png?200  |start}}
+  * [[start|Home]]

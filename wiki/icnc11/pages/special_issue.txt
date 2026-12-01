@@ -1,0 +1,14 @@
+===== Special Issue =====
+
+We plan to publish extended versions of selected papers from ICNC'11 main conference and workshops in **IEICE Transactions on Information and Systems**([[http://search.ieice.org/bin/index.php?category=D&lang=E&curr=1|IEICE-ED]]) and in **International Journal of Networking and Computing**(http://ijnc.org/). Papers submitted to these special issues must have significant additional materials and improvements over ICNC'11 papers.
+
+
+===== IEICE Special Section on Parallel and Distributed Computing and Networking =====
+The IEICE Transactions on Information and Systems announces a forthcomming Special Section on Parallel and Distributed Computing and Networking to be published on December, 2012. The submission due is <del>December 22, 2011</del> <del>January 5, 2012 (extended)</del> (closed). Please see {{:2012_12_cfp_e.pdf|}} for the details.
+
+===== IJNC Special Issue on ICNC'11 =====
+ Special Issue on Selected Papers from ICNC'11
+
+Authors of ICNC'11 are invited to submit the extended version of main conference and workshop papers by <del>January 25, 2012</del> ** February 15, 2012 ** (extended). Submitted papers are reviewed, and accepted papers will be published in July 2012 issue of [[http://www.ijnc.org|IJNC]]. Please see [[http://www.ijnc.org/index.php/ijnc/announcement|the CFP]] for the details.
+
+The IJNC (International Journal of Networking and Computing) is a biannual journal that publishes peer-reviewed articles in all areas of networking and computing. It has both print and online versions. The papers in IJNC are indexed in several services including DBLP Computer Science Bibliography, Google Scholar, J-DreamII, and J-GLOBAL.

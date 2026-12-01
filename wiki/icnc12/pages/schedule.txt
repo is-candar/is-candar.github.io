@@ -1,0 +1,42 @@
+====== Schedule ======
+
+===== Important Dates =====
+  * ICNC12 abstract pre-submission due: <del> July 1, 2012 </del> <del> July 23, 2012 </del>(closed)
+  * ICNC12 paper submission due: July 30, 2012 (closed)
+  * Tutorial proposal due: August 1, 2012 (closed)
+  * Workshop paper submission due: <del> August 1, 2012 </del> August 20, 2012 (closed)
+  * ICNC12 author notification: September 1, 2012
+  * Workshop author notification: <del> September 1, 2012 </del> September 10, 2012
+  * Final Manuscript Due : September 21, 2012 (closed)
+  * Paper Author registration due: September 28, 2012 (closed)
+  * NCSS paper submission due: <del> October 25, 2012 </del> October 28, 2012 (extended)
+  * NCSS paper author registration due: November 1, 2012
+  * Advance registration due: November 1, 2012
+  * Conference: December 5-7, 2012
+
+We accept the pre-submission of the abstract. If the abstract of a paper is submitted by July 23, then the PDF of the paper can be uploaded by July 30. Please note that an author who wants to present a paper at ICNC 2012 must submit its abstract by July 23. Please see [[submission|Paper Submission]] for the details.
+
+===== Conference Schedule =====
+
+==== December 5 (Wed) ====
+  * Technical Program (Main Conference and Workshops)
+  * Reception
+
+==== December 6 (Thu) ====
+  * Technical Program (Main Conference and Workshops)
+  * Banquet
+
+==== December 7 (Fri) ====
+  * Technical Program (Main Conference and Workshops)
+  * Excursion : Orion Happy Park (Beer Brewery) and Okinawa Churaumi Aquarium 
+
+===== Excursion =====
+
+==== Orion Happy Park ====
+"Orion Beer" is the famous domestic beer brewery in Okinawa. We will visit Orion Nago Factory called [[http://www.orionbeer.co.jp/happypark/|Orion Happy Park]]　and join [[http://www.orionbeer.co.jp/happypark/tour.html|factory tour]] and tasting. ([[http://goo.gl/maps/ByR4|MAP]])
+
+{{ :orion.jpg?200 |}}
+==== Okinawa Churaumi Aquarium ====
+[[http://oki-churaumi.jp/en/index.html| Okinawa Churaumi Aquarium]] is one of the largest aquariums in Japan. It has the second largest tank in the world.([[http://goo.gl/maps/1GlJ|MAP]])
+
+{{ :churaumi.jpg?200 |}}

@@ -1,0 +1,56 @@
+====== Schedule ======
+
+===== Important Dates =====
+All dates are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]] and submission must be done by 23:59PM in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+
+//-->
+</script>
+</html>
+  * CANDAR'14 abstract submission due: <del> July 20, 2014 </del> <del>August 9, 2014</del> August 14, 2014 (closed)
+  * CANDAR'14 paper submission due: <del> July 27, 2014 </del> <del>August 16, 2014</del> August 19, 2014 (closed)
+  * Workshop (PDAA,WICS) abstract submission due: <del>August 20, 2014 </del> September 3, 2014 (closed)
+  * Workshop (PDAA,WICS) paper submission due: <del> August 27, 2014 </del> ** September 10, 2014**
+  * Workshop (ASON,AFCA,CSA,WANC) abstract submission due: <del>August 20, 2014 </del> **September 10, 2014**
+  * Workshop (ASON,AFCA,CSA,WANC) paper submission due: <del> August 27, 2014 </del> ** September 17, 2014**
+  * CANDAR'14 author notification: September 20, 2014
+  * Workshop author notification: September 30, 2014
+  * Registration open: September 30, 2014
+  * Final paper submission due: October 10, 2014
+  * Paper author registration due: October 15, 2014
+  * NCSS paper submission due: <del>November 1, 2014</del> ** November 3, 2014 **
+  * NCSS paper author registration due: <del>November 5, 2014</del> ** November 8, 2014**
+  * Advance (Early-bird) registration due: <del>November 5, 2014</del> ** November 8, 2014**
+  * On-line registration due: ** December 1, 2014 **
+
+===== Symposium Schedule =====
+==== December 10 (Wed) ====
+  * Technical Program (Main Conference and Workshops)
+  * Reception (Buffet-style meals)
+
+==== December 11 (Thu) ====
+  * Technical Program (Main Conference and Workshops)
+  * Banquet
+
+==== December 12 (Fri) ====
+  * Technical Program (Main Conference and Workshops)
+  * Excursion
+
+==== Excursion ====
+  * Half day tour from December 12 noon.
+  * We plan to go to [[http://www.nihondairakankou.com/|Nihondaira]] and [[http://en.wikipedia.org/wiki/Miho_no_Matsubara|Miho no Matsubara]].
+  * Lunch at [[http://www.kashinoichi.com/|Kashino Ichi]](Seafood Bowl and BBQ) will be served.
+  * Will go back to JR Shizuoka Station no later than 6:00PM.
+  * Above plan is tentative. Subject to change.
+
+/*
+  * We plan to go to [[http://www.nihondairakankou.com/|Nihondaira]],[[http://www.toshogu.or.jp/|Kunousan Toshogu]], and [[http://en.wikipedia.org/wiki/Miho_no_Matsubara|Miho no Matsubara]].
+*/

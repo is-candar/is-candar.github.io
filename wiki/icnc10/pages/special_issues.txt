@@ -1,0 +1,20 @@
+====== Special Issues ======
+
+We plan to publish extended versions of selected papers from ICNC'10 main conference and workshops in **IEICE Transactions on Information and Systems**([[http://search.ieice.org/bin/index.php?category=D&lang=E&curr=1|IEICE-ED]]) and **International Journal of Networking and Computing**([[http://ijnc.org/]]).
+Papers submitted to these special issues must have significant additional materials and improvements over ICNC'10 papers.
+
+===== IEICE Transactions on Information and Systems =====
+{{:cfp_eng_2011_12ed.pdf|Special Section on Parallel and Distributed Computing and Networking}}
+
+The IEICE Transactions on Information and Systems announces a forthcomming Special Section on **Parallel and Distributed Computing and Networking** to be published on **December, 2011**.
+The submission due is **December 24, 2010**.
+Please see {{:cfp_eng_2011_12ed.pdf|PDF}} for the details.
+
+===== International Journal of Networking and Computing =====
+
+**Special Issue on Selected Papers from ICNC'10**
+
+Authors of ICNC'10 are invited to submit the extended version
+of main conference and workshop papers to ** icnc10-special@icnc.info** by **January 15, 2011**.
+Submitted papers are reviewed, and accepted papers will be published
+in July 2011 issue of [[http://ijnc.org|IJNC]].

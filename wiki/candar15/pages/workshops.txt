@@ -1,0 +1,37 @@
+====== Workshops ======
+
+
+  * Paper format of all workshops (excluding WANC and NCSS): **5-7 pages** for **workshop regular paper** and **3-4 pages** for **workshop poster paper** using IEEE standard two-column format.
+  * Please see [[schedule|Schedule]] for the details of the submission due.
+
+===== ASON =====
+  * [[ASON15|8th International Workshop on Autonomous Self-Organizing Networks]]
+
+===== PDAA =====
+  * [[PDAA15|7th International Workshop on Parallel and Distributed Algorithms and Applications]]
+
+===== CSA =====
+  * [[CSA15|3rd International Workshop on Computer Systems and Architectures]]
+
+===== AFCA =====
+  * [[AFCA15|3rd International Workshop on Applications and Fundamentals of Cellular Automata]]
+
+===== WICS ====
+  * [[WICS15|2nd International Workshop on Information and Communication Security]]
+
+===== LHAM ====
+  * [[LHAM15| International Workshop on Legacy HPC Application Migration]]
+
+===== WANC=====
+  * [[WANC15|6th International Workshop on Advances in Networking and Computing]]
+  * Accept papers mainly done by students.
+  * Paper format: **4-5 pages for Short papers** and **2-3 pages for Poster papers** using IEEE two-column format
+
+===== NCSS =====
+  * [[NCSS15|5th International Workshop on Networking, Computing, Systems, and Software]]
+  * Papers will not be reviewed, and published as they are.
+  * Papers will not be published from CPS and will not be included in IEEE Xplore and CSDL.
+  * Paper format: 2-10 pages using IEEE two-column format
+===== Publication =====
+The conference and workshop (excluding NCSS) proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.

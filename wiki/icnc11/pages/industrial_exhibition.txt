@@ -1,0 +1,20 @@
+====== Industrial Exhibition ======
+
+===== TOKYO ELECTRON DEVICE LIMITED =====
+===== 東京エレクトロンデバイス株式会社 =====
+現在、大学の皆様に多く導入頂いておりますVirtex-6 ML605評価キットのボード展示を致します。また、最新28nm FPGA ７シリーズと、弊社で開発予定の７シリーズ搭載FPGA評価ボード、Spartan-6搭載のブロードバンドコネクティビティキット、各種FMCモジュールを資料でご紹介致します。
+
+また、大阪での国際会議ICNCに合わせて、XILINX：FPGA設計の技術WorkShopを実施致します。
+
+WorkShop名：XUP FPGA Design Flow
+
+　本コースでは、FPGAの設計手法を細かく説明し、演習LABに沿い設計ツール導入済みのPCとFPGA評価ボードを用いて実施します。(http://japan.xilinx.com/university/workshops/fpga-design-flow/index.htm)
+  * 日程：11月30日（水）午前11:00～18:00頃
+  * 場所：東京エレクトロンデバイス 大阪支社
+  * 地図： http://www.teldevice.co.jp/company/map07.html
+  * 定員：最大８名　★先着順
+
+お申込は、東京エレクトロンデバイス 河端まで ( kawabata.m@teldevice.co.jp )
+
+７シリーズのリリースに伴い、今後大幅にFPGA設計手法が変わる
+今、ぜひご参加下さい。

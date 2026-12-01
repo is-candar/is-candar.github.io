@@ -1,0 +1,24 @@
+===== Submission to ICNC main conference =====
+
+Papers reporting original and unpublished research results and experience are solicited. Papers will be selected based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the conference proceedings. Submissions imply the willingness of at least one author to register, attend the conference, and present the paper. 
+
+===== Paper Submission Guidelines =====
+Papers reporting original and unpublished research results and experience are solicited. Papers will be selected based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the conference proceedings. Submissions imply the willingness of at least one author to register, attend the conference, and present the paper. Authors should upload their manuscripts in the PDF.
+
+===== Paper Format =====
+It is recommended to use **IEEE standard US-letter two-column format** for conference proceedings.
+Please see [[http://www.ieee.org/web/publications/pubservices/confpub/AuthorTools/conferenceTemplates.html|Manuscript Templates for Conference Proceedings]] for the details.
+Also, please note that the final manuscript for publication must use this template.
+
+===== Submission Instruciton =====
+Papers should be submitted though **EasyChair**([[http://www.easychair.org/conferences/?conf=icnc11|EasyChair]]) by <del>June 20, 2011</del>　July 4, 2011 (extended). If an author does not have EasyChair account, it must be created. 
+When the author submit a paper, one of the three tracks must be specified:
+  * Track 1: Algorithms and Applications
+  * Track 2: Architecture and Computer System
+  * Track 3: Networking and Grid
+  * Track 4: Software and Middleware 
+
+===== Final Manuscripts =====
+Accepted papers will be given guidelines in preparing and submitting the final manuscript(s) with the notification of acceptance.
+The length of final manuscripts is ** 8 pages for regular papers** and
+** 5 pages for short papers ** using IEEE standard US-letter two-column format, where authors can purchase up to **two extra pages**.

@@ -1,0 +1,34 @@
+====== CANDAR/Workshop Best Papers ======
+
+===== CANDAR Best Paper =====
+  * Parallelization Techniques for Error Diffusion with GPU Implementations, Akihiko Kasagi, Koji Nakano and Yasuaki Ito		
+  * Power optimization considering the chip temperature of low power reconfigurable accelerator CMA-SOTB	Yu Fujita, Hayate Okuhara, Koichiro Masuyama and Hideharu Amano
+		
+===== CANDAR Outstanding Paper =====
+  * A Fast Approximate String Matching Algorithm on GPU	Lucas Saad, Jacir Bordim, Koji Nakano and Yasuaki Ito		
+  * Entropy Throttling: Towards Global Congestion Control of Interconnection Networks	Takashi Yokota, Kanemitsu Ootsu and Takeshi Ohkawa
+  * Generalized-Star Cube: A New Class of Interconnection Topology for Massively Parallel Systems, Daiki Arai and Yamin Li		
+  * TPLCR: Time-bound, Pre-Copy Live Checkpointing and Parallel Restart of Virtual Machines using Distributed Memory Servers,	Kasidit Chanchio
+  * Portable Implementation of Lattice-based Cryptography using JavaScript, Ye Yuan, Chen-Mou Cheng, Shinsaku Kiyomoto, Yutaka Miyake and Tsuyoshi Takagi
+
+===== WANC Best Paper =====
+  * Register port prediction for a banked register file	Hiroaki Kawashima, Takahiro Sasaki, Yuki Fukazawa and Toshio Kondo		
+  * A Group-Based Job Scheduling Method for Parallel Volunteer Computing, Kaworu Ochi and Masaru Fukushi		
+				
+===== PDAA Best Paper =====
+  * Bounding Dilation and Edge-Congestion of Separator-Based Graph Embeddings into Grids, Akira Matsubayashi				
+
+===== ASON　Best Paper =====
+  * Adaptive MIMO Detector for Spatial Modulation, I-Wei Lai, Hong-Wei Chen and Yuan-Hao Huang
+
+===== AFCA Best Paper=====
+  * Proper choice of spatio-temporal scale and dataset subsampling for empirical CA construction, Akane Kawaharada, Tomoyuki Miyaji and Naoto Nakano
+
+===== WICS Best Paper=====				
+  * A Behavior Authentication Method Using Wi-Fi BSSIDs around Smartphone Carried by a User, Ryosuke Kobayashi and Rie Yamaguchi		
+			
+===== LHAM Best Paper=====
+  * Migration of an Atmospheric Simulation Code to an OpenACC Platform Using the Xevolver Framework, Kazuhiko Komatsu, Ryusuke Egawa, Shoichi Hirasawa, Hiroyuki Takizawa, Ken'Ichi Itakura and Hiroaki Kobayashi
+
+===== CANDAR Best Poster Paper =====
+  * Smart Device-based Multimodal Biometric Authentication with the Function for Environment Recognition, Ryo Okabe and Yasushi Yamazaki		

@@ -1,0 +1,23 @@
+(This page is not submission site for NCSS workshop. Please see [[NCSS17]] for submission to NCSS.)
+====== Author Resources ======
+  * This page shows final manuscript submission instruction for accepted by CANDAR main symposium and workshops.
+  * Paper upload site: **[[http://www.ieeeconfpublishing.org/cpir/authorKit.asp?Facility=CPS_Nov&ERoom=CANDAR+2017|IEEE CPS Author Kit]]**  (Due: SEPTEMBER 22)
+  * Registration page: **[[Registration]]** (Due: SEPTEMBER 23)
+===== Instruction =====
+  * Please use http://www.ieee.org/conferences_events/conferences/publishing/templates.html, the latex style file and doc template for IEEE Computer Society Proceedings. Papers that does not follow IEEE Computer Society Proceedings Manuscript Formatting Guidelines and the page limitation will not be included in the proceedings.
+  * Please do not forget to add information such as authors names and affiliations omitted for double blind review. 
+  * Note that the page limitation for accepted category must be satisfied. For example, if you submitted a regular paper but it is accepted as a poster paper, the final manuscript of your paper must satisfy the page limitation of a poster paper. Please see [[paper_format_for_review|Paper Foramt]] for the page limitation of each category.
+  * Papers must be revised according to reviewers' comments and suggestions. They may be rejected if they are not revised appropriately.
+  * Upload the revised camera ready version through **[[http://www.ieeeconfpublishing.org/cpir/authorKit.asp?Facility=CPS_Nov&ERoom=CANDAR+2017|IEEE CPS Author Kit]]**.
+  * "Paper ID" is the number given by EasyChair when you submitted your paper.
+  * Please follow [[paper_format_for_review|Paper Foramt]] for the page limitation and ignore Step1: Paper Specifications in the Author Kit.
+  * If the acceptance category is not the same as the submission category and you want to decline the acceptance, please let us know by writing to organizer17@is-candar.org as soon as possible.
+  * For each paper, one Speaker registration fee must be paid. Please see [[Registration]] for the details.
+
+
+
+
+/*
+  * We do not charge for extra pages in **STEP 1** of the Author Kit.
+  * Since PDF eXpress is not available now, you may generate the PDF file of your paper by yourself and submit it without the PDF eXpress validation in **Step 5** of the Author Kit. Please check "yes" for "Have You Successfully Completed PDF eXpress Validation?" in Step 7. We will check all submitted PDF files, and in case of any problem, we contact the authors later.
+*/

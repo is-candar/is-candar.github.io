@@ -1,0 +1,24 @@
+====== Organization ======
+
+===== General chair =====
+  * Tsutomu Yoshinaga (University of Electro-Communications)
+
+===== Program chair =====
+  * Tomoaki Tsumura　(Nagoya Institute of Technology)
+
+===== Program vice-chairs =====
+  * Hidetsugu Irie (University of Electro-Communications)
+  * Yoshiaki Kakuda (Hiroshima City University)
+  * Susumu Matsumae (Saga University)
+  * Hiroyuki Sato (University of Tokyo)
+
+===== Tutorial chair =====
+  * Hideharu Amano (Keio University)
+===== Finance and Registration chair =====
+  * Yasuaki Ito (Hiroshima University)
+
+===== Publication chair =====
+  * Daisuke Takafuji (Hiroshima University)
+===== Steering co-chairs =====
+  * Satoshi Fujita (Hiroshima University)
+  * Koji Nakano (Hiroshima University)

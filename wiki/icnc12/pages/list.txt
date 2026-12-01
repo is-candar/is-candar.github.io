@@ -1,0 +1,76 @@
+====== Accepted Papers List ======
+As of 18:00PM JST, September 10
+
+===== Main Conference =====
+^  Long papers  ^^^^^
+^  Paper ID  ^  Title  ^  1st author  ^  Paper  ^  Registration  ^
+|  003  |Asynchronous Memory Machine Models with Barrier Synchronization  |Koji Nakano  |  10  |    |
+|  005  |Distributed Algorithm for Set k-Cover Problem and its Worst Case Analysis  |Satoshi Fujita  |    |    |
+|  014  |A Fast implementation of matrix-matrix product in double-double precision on NVIDIA C2050 and application to semidefinite programming  |Maho Nakata  |    |    |
+|  023  |An Efficient GPU Implementation of Ant Colony Optimization for the Traveling Salesman Problem  |Akihiro Uchida  |    |    |
+|  026  |Empirical Analysis of Periodically Bookmarked Web Pages in Social Bookmarking Systems  |Keisuke Tsunamoto  |    |    |
+|  032  |A Speed-up Technique for an Auto-Memoization Processor by Reusing Partial Results of Instruction Regions  |Kazutaka Kamimura   |    |    |
+|  040  |Mobile Agent Rendezvous on a Probabilistic Edge Evolving Ring  |Yukiko Yamauchi  |    |    |
+|  057  |Low-overhead Routing Algorithm for 3D Network-on-Chip  |Akram Ben Ahmed   |    |    |
+|  068  |High-Performance Visualization of Multi-Dimensional Gene Expression Data  |Marjan Trutschl  |    |    |
+|  070  |HiCrypt: C to CUDA translator for symmetric block ciphers  |Keisuke Iwai  |    |    |
+
+^  Regular papers  ^^^^^
+^  Paper ID  ^  Title  ^  1st author  ^  Paper  ^  Registration  ^
+|  004  |Parameter identification of nonlinear systems using a particle swarm optimization approach  |Wei-Der Chang  |  5  |  Paid  |
+|  010  |Memory Aware Dynamic Load Balancing for Network-on-Chip  |Tomoki Ishii  |    |    |
+|  013  |A faster algorithm for finding disjoint ordering of sets  |Eddie Cheng  |    |    |
+|  019  |Inter-AS Traffic Volume Reduction by Localizing Delivery for P2P Live Streaming  |Kazuki Kobayashi  |    |    |
+|  029  |An Efficient Display Method of Compressed HDR Spectral Images to RGB Display Monitors  |Michihiro Mikamo  |    |    |
+|  031  |An Automatic Host and Device Memory Allocation Method for OpenMPC  |Hiroaki Uchiyama   |    |    |
+|  033  |A Domain Specific Language and Toolchain for OpenCV Runtime Binary Acceleration using GPU  |Takaaki Miyajima  |    |    |
+|  036  |Handsfree Voice Interface for Home Network Service Using a Microphone Array Network  |Shimpei Soda  |    |    |
+|  038  |A P2P Approach to Scalable Network Booting  |Shingo Takada  |    |    |
+|  044  |Parallel Numerical Simulation of Visual Neurons for Analysis of Optical Illusion  |Akira Egashira  |    |    |
+|  049  |Finding Multi-Objective Shortest Paths using Memory-Efficient Stochastic Evolution based Algorithm  |Umair Siddiqi  |    |    |
+|  056  |Multicore based Spatial k-dominant Skyline Computation  |Md. Anisuzzaman Siddique  |    |    |
+|  060  |A Chunked File Transfer Method Dynamically Selecting One from TCP and UDP According to Network Conditions  |Junji Manabe  |    |    |
+|  061  |Skyline Queries for Spatial Objects: A Method for Selecting Spatial Objects Based on Surrounding Environments  |Chen Zhiming  |    |    |
+|  062  |Place Recommendation from Check-in Spots on Location-Based Online Social Networks  |Chen Hongbo  |    |    |
+|  063  |Using Particle Swarm Optimization for Enhancing the Hierarchical Cell Relay Routing Protocol  |Ping-Cheng Chung   |    |    |
+|  067  |A Spatial Skyline Query for a Group of Users having Different Positions  |Ma Geng  |    |    |
+
+====== Workshop papers ======
+^  Paper ID  ^  Title  ^  1st author  ^  Paper  ^  Registration  ^
+|  015  |An automated route planning for milk-run transport logistics using model checking  |Takashi Kitamura   |    |    |
+|  021  |Asynchronous P systems for graph coloring problems  |Kohei Tanaka   |  5  |  Paid  |
+|  039  |STRAIGHT: Realizing a Lightweight Large Instruction Window by using Eventually Consistent Distributed Registers  |Hidetsugu Irie  |    |    |
+|  046  |Robustness Test of Genetic Algorithm on Generating Rules for Currency Trading  |Shangkun Deng  |    |    |
+|  072  |Optimal Implementations of the Approximate String Matching on the Memory Machine Models  |Koji Nakano  |    |    |
+|  079  |An Implementation of Conflict-Free Offline Permutation on the GPU  |Akihiko Kasagi  |    |    |
+|  080  |Record Route Elimination (RRE): An Energy-Efficient Broadcast Algorithm  |Edans Sandes  |    |    |
+|  086  |Asynchronous SN P systems for sorting  |Shunsuke Aoki   |    |    |
+|  098  |Towards a Low-Power Accelerator of Many FPGAs for Stencil Computations  |Ryohei Kobayashi  |    |    |
+|  101  |A GPU-based SPH Algorithm  |Feng Xu  |    |    |
+
+====== WANC  papers ======
+^  Short papers  ^^^^^
+^  Paper ID  ^  Title  ^  1st author  ^  Paper  ^  Registration  ^
+|  028  |Evaluation of Performance Degradation in HPC Applications with VM Consolidation  |Yuya Hashimoto   |    |    |
+|  064  |Real Estate Recommender: Location Query for Selecting Spatial Objects  |Xu Jinhao  |    |    |
+|  074  |Dynamic processing slots scheduling for I/O intensive jobs of Hadoop MapReduce  |Shiori Kurazumi  |    |    |
+|  076  |Implementation and Evaluation of an Pairing-Based Anonymous Credential System with Constant-Size Proofs and Efficient Proof Generations  |Nasima Begum  |    |    |
+|  083  |Measurement of Low-Energy Processor Chip using Fing-Grain Variable Stages Pipeline Architecture  |Tomoyuki Nakabayashi  |    |    |
+|  085  |A Fast Network-on-Chip Simulator with QEMU and SystemC  |Keita Nakajima  |    |    |
+|  087  |Centralized algorithms for the connected target coverage in wireless sensor networks  |Tatsuya Shimokawa   |    |    |
+|  088  |An Efficient Thread Recombining at Program Phase Changes  |Kosuke Sobue   |    |    |
+|  089  |Ezilla Fast Deployment Cloud Toolkit with Network Infrastructure Service  |Hui-Shan Chen  |    |    |
+|  090  |Exploration of non-volatile memory management in the OS kernel  |Shogo Saito   |    |    |
+|  092  |Comparative Study of Path Prediction Method for Speculative Loop Execution  |Kazuhiro Kinkai  |    |    |
+|  093  |Proposal of Incremental Software Simulation for Reduction of Evaluation Time  |Atsushi Shina  |    |    |
+|  095  |Performance Evaluation of AODV and AOMDV with Probabilistic Relay in VANET Environments  |Radityo Anggoro  |    |    |
+
+^  Poster papers  ^^^^^
+^  Paper ID  ^  Title  ^  1st author  ^  Paper  ^  Registration  ^
+|  075  |Reduction of Power Consumption in Key-specific AES circuits  |Shunsuke Matsuoka   |    |    |
+|  077  |An Autonomous Clustering-Based Dynamic Network Gateway Selection for Heterogeneous MANETs  |Keisei Okano  |    |    |
+|  078  |A Mobile Agent Creation Mechanism for Service Collection and Dissemination in Heterogeneous MANETs  |Shuhei Ishizuka  |    |    |
+|  082  |Improve the performance of the Android operation of external human interaction device  |Naoto Ogawa   |    |    |
+|  097  |Implementation and Evaluation of modular multiplication based on Coarsely Integrated Operand Scanning  |Satoru Tamura  |    |    |
+|  100  |A Correlation Power Analysis Countermeasure for Enocoro-128 v2 using Random Switching Logic  |Hiroaki Mizuno  |    |    |
+

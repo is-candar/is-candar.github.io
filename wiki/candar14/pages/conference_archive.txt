@@ -1,0 +1,44 @@
+====== Conference Archive ======
+
+=====2013 (Matsuyama) =====
+  * December 4-6, 2013, Himegin Hall, Matsuyama, Ehime, Japan
+  * [[http://is-candar.org/candar13/|CANDAR'13 Web Page]]
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6724093|IEEE Xplore]]
+    * [[http://www.informatik.uni-trier.de/~ley/db/conf/ic-nc/candar2013.html|DBLP]]
+    * ISBN: 978-1-4799-2795-1
+    * NCSS presented papers:[[http://bncss.org/index.php/bncss/issue/view/3|BNCSS Volume 3, Number 1]]
+  * Special Issues
+    * 12 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/CANDAR13|Volume 4, Number 2, July 2014]]
+    * 12 papers: IEICE special Issue [[http://search.ieice.org/bin/index.php?category=D&lang=E&vol=E97-D&num=12|Volume E97-D, Number 12, December 2014]]
+=====2012 (Okinawa) =====
+  * December 5-7, 2012, Tiruru, Naha, Okinawa, Japan
+  * [[http://is-candar.org/icnc12/|ICNC'12 Web Page]]
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6423129|IEEE Xplore]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2012.html|DBLP]]
+    * ISBN: 978-1-4673-4624-5
+    *  NCSS presented papers:[[http://www.bncss.org/index.php/bncss/issue/view/2|BNCSS Volume 2, Number 1]]
+  * Special Issues
+    * 6 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/9|Volume 3, Number 2, July 2013]]
+    * 23 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&lang=E&vol=E96-D&num=12|Volume E96-D No.12]]
+
+===== 2011 (Osaka) =====
+  * November 30-December 2, 2011, Osaka University, Suita, Osaka, Japan
+  * [[http://is-candar.org/icnc11/|ICNC'11 Web Page]]
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6129715|IEEE Xplore]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2011.html|DBLP]]
+    * ISBN: 978-0-7695-4569-1
+    * NCSS presented papers:[[http://bncss.org/index.php/bncss/issue/view/1|BNCSS Volume 1, Number 1]]
+
+===== 2010 (Hiroshima)　=====
+  * November 17-19, 2010, Hiroshima University, Higashi Hiroshima, Japan
+  * [[http://is-candar.org/icnc10|ICNC'10 Web Page]] 
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5692177|IEEE Xplore]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2010.html|DBLP]]
+    * ISBN: 978-0-7695-4277-5
+  * Special Issues
+    * 10 papers: IJNC Special Issues [[http://www.ijnc.org/index.php/ijnc/issue/view/5|Volume 1, Number 2, July 2011]]
+    * 11　papers: IEICE Transactions on Information Systems, Special Section on Parallel and Distributed Computing and Networking [[http://search.ieice.org/bin/index.php?category=D&year=2011&vol=E94-D&num=12&lang=E&abst=|Volume E94-D No.12, December 2011]]

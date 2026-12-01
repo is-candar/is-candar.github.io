@@ -1,0 +1,5 @@
+====== Best Paper Award ======
+Two papers were selected as best papers of ICNC 11. 
+
+  * Performance Evaluation of Power-aware Multi-tree Ethernet for HPC Interconnects, Michihiro Koibuchi, Takafumi Watanabe, Atsushi Minamihata, Masahiro Nakao, Tomoyuki Hiroyasu, Hiroki Matsutani, Hideharu Amano
+  * Self-Stabilizing Small k-Dominating Sets, Stéphane Devismes, Karel Heurtefeux, Yvan Rivierre, Ajoy K. Datta, Lawrence L. Larmore

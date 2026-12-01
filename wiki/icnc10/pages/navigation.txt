@@ -1,0 +1,38 @@
+/*
+[[start|{{ :logo.png?200 |ICNC}}]]
+*/
+[[start|{{ :icnc_blue.png?240 |ICNC}}]]
+  * [[start|Home]]
+  * [[http://www.computer.org/portal/web/csdl/abs/proceedings/icnc/2010/4277/00/4277toc.htm|Proceedings]](IEEE Digital Library)
+  * [[Best Papers]]
+  * [[Program]]
+  * [[Workshops]]
+  * [[Keynotes]]
+  * [[Tutorials]]
+  * [[Registration]]
+  * [[Visa]]
+  * [[Special Issues]]
+  * [[Venue]]
+  * [[Access to Hiroshima]]
+  * [[Accommodation]]
+  * [[About Hiroshima]]
+  * [[Organizations]]
+  * [[Committees]]
+  * [[Links]]
+  * [[Contact]]
+
+/*
+  * [[Call for Workshops and Tutorials]]
+  * [[Submission]]
+  * [[Slides Archive]]
+  * [[Keynotes]]
+  * [[Tutorials]]
+  * [[Poster Printing]]
+  * [[Program]]
+  * [[Event Tickets]]
+  * [[Visa]]
+  * [[Workshops]]
+  * [[Special Issues]]
+  * [[Author Resources]]
+  * [[Accepted Papers List]]
+*/

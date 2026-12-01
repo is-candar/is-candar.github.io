@@ -1,0 +1,9 @@
+====== Call for Workshops and Tutorials ======
+
+ICNC'10 solicits proposals for **workshops and tutorials** to be organized in
+conjunction with the main conference. All papers accepted for ICNC 2010 workshops will also be published from IEEE Computer Society. We welcome proposals on topics related to on all aspects of research results, ideas, development, and application in all areas of
+parallel and distributed computing.  Please submit your proposal as an email to
+**icnc10@icnc.info**.
+For workshops, please send tentative call for papers of the workshop by **May 10, 2010**.
+For tutorials, please send the title, the abstract, and the expected duration
+(half day or full day) of the tutorial by **September 1, 2009**.

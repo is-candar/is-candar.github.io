@@ -1,0 +1,55 @@
+{{ :icnc_blue.png?240 |ICNC}}
+  * [[start|Home]]
+  * [[Best Papers]]
+  * [[Registration]]
+  * [[Program]]
+  * [[Workshops]]
+  * [[Keynote]]
+  * [[Tutorial]]
+  * [[Industrial Exhibition]]
+  * [[Special Issue]]
+  * [[Organizations]]
+  * [[Committees]]
+  * [[Venue]]
+  * [[Access]]
+  * [[Accommodation]]
+  * [[Links]]
+  * [[About Osaka]]
+  * [[Conference Archive]]
+[[http://www.ieice.org/eng/|IEICE]] Technical Committee on Computer Systems
+
+[[http://www.ieice.org/eng/|{{:ieice.png|IEICE}}]]
+
+/*
+  * [[Final Paper Submission]] (Due: September 9)
+ * [[Accepted Papers List]]
+
+
+*/
+
+
+
+
+
+/*
+[[http://www.ist.osaka-u.ac.jp/english/|{{:osaka_univ.png|}}]]
+
+
+  * [[Best Papers]]
+  * [[Program]]
+  * [[Workshops]]
+  * [[Keynotes]]
+  * [[Tutorials]]
+  * [[Registration]]
+  * [[Visa]]
+  * [[Special Issues]]
+  * [[Venue]]
+  * [[Access to Hiroshima]]
+  * [[Accommodation]]
+  * [[About Hiroshima]]
+  * [[Organizations]]
+  * [[Committees]]
+  * [[Links]]
+  * [[Contact]]
+
+*/

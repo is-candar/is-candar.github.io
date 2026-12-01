@@ -1,0 +1,43 @@
+====== Submission Instruction ======
+(This page provides instruction for CANDAR main symposium. Please see [[Workshop Submission]] for the details of workshop paper submission)
+
+**Important**: papers will be reviewed by **double blind**, so they should not contain authors names and affiliations. Papers do not follow the submission guidelines including paper format, page length, and anonymity of authors, will be rejected without review.
+
+
+
+  * Submission site:[[http://www.easychair.org/conferences/?conf=candar2016|EasyChair]] 
+  * Paper format:[[http://www.ieee.org/conferences_events/conferences/publishing/templates.html]]
+
+===== Paper Submission Guidelines =====
+Papers reporting original and unpublished research results and experience are solicited. Papers will be selected based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the conference proceedings. Submissions imply the willingness of at least one author to register, attend the symposium, and present the paper. Authors should upload the PDF their manuscript.
+Prospective authors are encouraged to submit the plain text of the abstract and the PDF of the paper through [[http://www.easychair.org/conferences/?conf=candar2016|EasyChair]]. If you do not have an EasyChair account, you must create it first.
+
+For paper submission, the author need to login EasyChair as an **author**, choose **new submission** menu, select **one of the tracks**, and then click **Continue** button.
+We accept two types of submissions: **Long Papers** (8-10 pages) and **Regular Papers** (5-7 pages).
+Once the authors submit the plain text of abstract by [[Schedule|CANDAR'16 abstract submission due]], they can upload/update the paper anytime before [[Schedule|CANDAR'16 paper submission due]].
+
+=====Double-blind review=====
+Papers should **NOT** contain **authors names and affiliations**.
+Also, in the reference list, papers by the authors should be substituted with the string "**omitted for blind review**".
+Papers do not satisfy these conditions for double-blind review may be rejected without review.
+During the review process, authors name will be hidden from reviewers.
+===== Paper Format =====
+Submitted paper must use **IEEE standard US-letter two-column format** ([[http://www.ieee.org/conferences_events/conferences/publishing/templates.html]]) for symposium proceedings.
+**Long papers** and **Regular papers** must be **8-10 pages** and **5-7 pages**.
+Papers submitted as long papers may be accepted as regular papers.
+
+
+
+===== Review as workshop papers =====
+We plan to review **papers rejected by CANDAR main symposium** as workshop papers. 
+Authors can specify if they want to be reviewed papers as workshop papers in case of rejection,
+when they submit papers.
+Such papers will be reviewed by workshop organizers and the notification will be sent by the workshop notification date.
+Note that it is not necessary to submit papers to workshops.
+Papers will be automatically redirected to workshop organizers in case of rejection.
+Also, selection of this option never affects the decision of accept/rejection for CANDAR main symposium. If papers submitted to CANDAR main symposium are accepted as workshop papers, they must be revised to meet the workshop paper page limitation.
+
+===== No Show Policy =====
+At least one author must register for each paper and deliver a talk at the symposium site.
+Papers that are not presented by the author (no-show paper) will be removed from the IEEE digital library, even if the author has paid for the registration fee. 
+

@@ -1,0 +1,62 @@
+====== AFCA'13 ======
+**1st International Workshop on Applications and Fundamentals of Cellular Automata**
+
+To be held in conjunction with [[start|CANDAR'13]], Matsuyama, Japan, December 4-6, 2013
+
+This workshop is launched in honor of Professor Morita's retirement from
+Hiroshima university in March 2013. The main goal of this workshop is to
+provide a timely forum for the discussion of new ideas in the field of
+cellular automata and unconventional computing.
+===== Topics of interest include, but are not limited to =====
+  * Theoretical and applicational aspects of cellular automata
+  *  Models of unconventional computing such as reversible computing,
+   DNA computing, and natural computing.
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+
+If you are new to EasyChair, please also refer to [[http://afcasubmission.tumblr.com|an EasyChair submission instruction page]].
+
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== Special Issue =====
+
+We plan to publish extended versions of selected papers from CANDAR'13 main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+===== Organization =====
+
+==== Workshop Chair ====
+  *Ferdinand Peper, NICT, Japan
+
+==== Program committee (alphabetical order)====
+  * Susumu Adachi, Kanazawa Institute of Technology, Japan
+  * Katsunobu Imai, Hiroshima University, Japan
+  * Shuichi Inokuchi, Kyushu University, Japan
+  * Teijiro Isokawa, University of Hyogo, Japan
+  * Chuzo Iwamoto, Hiroshima University, Japan
+  * Eisuke Kita, Nagoya University, Japan
+  * Toshihiko Komatsuzaki, Kanazawa University, Japan
+  * Jia Lee, Chongqing University, China
+  * Ferdinand Peper, NICT, Japan
+  * Victor Poupet, Universit'e Montpellier 2, France
+  * Toshihiko Shiraishi, Yokohama National University, Japan
+  * Hiroshi Umeo, Osaka Electro-Communication University, Japan
+
+==== Steering Committee ====
+  * Katsunobu Imai, Hiroshima University, Japan
+  * Ferdinand Peper, NICT, Japan
+  * Hiroshi Umeo, Osaka Electro-Communication University, Japan
+
+==== Contact ====
+ afca@ml.hiroshima-u.ac.jp

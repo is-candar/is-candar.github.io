@@ -1,0 +1,50 @@
+====== 2nd International Workshop on Advances in Networking and Computing (WANC)======
+to be held in conjunction with [[http://www.icnc.info|ICNC'11]], Osaka, Japan, November 30-December 2, 2011
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in all fields of networking and computing.
+In particular, ** we expect submissions based on research done by students**.
+
+===== Submission Instruction =====
+Prospective authors are encouraged to submit an electronic version of an original, unpublished  manuscript in PDF using [[http://www.easychair.org/conferences/?conf=wanc11|EasyChair]] by <del>July 15, 2011</del> **August 3, 2011** (extended). If you do not have an EasyChair account, you must create it first. 
+We accept two types of submissions: **Short Papers and Poster Papers**.
+Submissions should include abstract, key words, the e-mail address of  the corresponding author.
+**Short papers and Poster papers must be 4-5 pages and 2-3 pages
+using IEEE two-column format, respectively**.
+Submissions imply the willingness of at least one author to register, attend the workshop, and present the paper.
+  * Submission site:[[http://www.easychair.org/conferences/?conf=wanc11|EasyChair]] 
+  * Paper format:[[http://www.ieee.org/web/publications/pubservices/confpub/AuthorTools/conferenceTemplates.html|Manuscript Templates for Conference Proceedings]]
+
+===== Publication =====
+Accepted and presented papers will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and archived to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are arranged for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+===== Special Issues =====
+
+We plan to publish full versions of selected papers from WANC'11 in **International Journal of Networking and Computing**([[http://ijnc.org/]]).
+Papers submitted to these special issues must have significant additional materials and improvement over WANC'11 papers. 
+
+===== Important Dates =====
+   * Submission: <del>July 15, 2011</del> August 3, 2011 (extended)
+   * Notification of paper acceptance: August 20, 2011
+   * Submission of camera-ready papers: September 9, 2011
+
+===== Organizers =====
+   * Workshop co-chairs
+     * Satoshi Fujita, Hiroshima University
+     * Shuichi Ichikawa, TUT
+     * Koji Nakano, Hiroshima University
+   * Program Committee
+     * Reiji Aibara, Hiroshima University
+     * Yasuaki Ito, Hiroshima University
+     * Sayaka Kamei, Hiroshima University
+     * Kazufumi Kaneda, Hiroshima University
+     * Tetsushi Koide, Hiroshima University
+     * Tohru Kondo, Hiroshima University
+     * Hans Juergen Mattausch, Hiroshima University
+     * Yasuhiko Morimoto, Hiroshima University
+     * Kouji Nishimura, Hiroshima University
+     * Bisser Raytchev, Hiroshima University
+     * Daisuke Takafuji, Hiroshima University
+     * Toru Tamaki, Hiroshima University
+     * Satoshi Taoka, Hiroshima University
+     * Toshimasa Watanabe, Hiroshima University 

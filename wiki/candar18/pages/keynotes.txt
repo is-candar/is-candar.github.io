@@ -1,0 +1,27 @@
+====== Keynote talks ======
+
+===== CANDAR Keynote (Nov 28)  =====
+  * Speaker: ** Hideharu Amano (Keio University)**
+  * Title: Flow-in-Cloud: a multi-FPGA system for AI application
+  * Abstract: Flow-in-Cloud (FiC) is consisting of hundreds of FPGA boards each of which is connected with a power interconnection network. Since each board provides 32 full-duplexed 9.9Gbps serial links, the aggregated bandwidth is up to 316.8Gbps. The STDM (Static Time Division Multiplexing) switching is adopted for emulating future optical switch. Xilinx's cost efficient Kintex Ultrascale is used, and programmers can describe their application modules attached to the switch as HLS modules. Some CNN(Computational Neural Network) application are implemented on a system with 16 boards. HLS modules can be replaced with a dynamic reconfiguration without stopping the switch.
+
+===== CANDAR Keynote (Nov 29) =====
+  * Speaker: ** Takeaki Uno (NII)**
+  * Title: New Approaches for  Clustering Problems
+  * Abstract: Clustering Problem is one of the most fundamental problems in data mining. It partitions the data into several groups, or find groups of entities, so that the entities in a group are similar to each other, or there are sufficiently big gap between two groups. The existing methods are not good at for finding many small clusters or middle sized ones, even though some of them take very long computation time. In this talk, we show the difficulty of this kind of unsupervised problems, and a new approach so called "data polishing" that can find small clusters with high accuracy. We also propose a hierarchical clustering method by meta-clustering of usual k-means algorithms. This kind of approaches would give a new type of HPC to data analysis.
+
+===== ASON Keynote =====
+  * Speaker: ** Katsunori Yamaoka (Tokyo Institute of Technology) **
+
+===== GCA Keynote =====
+  * Speaker: ** Fumihiko Ino (Osaka University)**
+
+===== LHAM Keynote =====
+  * Speaker: ** Mitsuhisa Sato (RIKEN)**
+
+===== SUSCW Keynote =====
+  * Speaker: ** Nobuhiko Nakano (Keio University)**
+
+===== WICS Keynote =====
+  * Speaker: ** Satoshi Obana (Hosei University)**
+

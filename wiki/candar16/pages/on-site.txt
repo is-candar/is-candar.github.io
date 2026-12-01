@@ -1,0 +1,7 @@
+====== CANDAR'16 On-Site Payment Page ======
+
+You can pay:
+  * On-site registration fee (30,000JPY)
+  * Reception for registrant (4,000JPY)
+  * Reception for accompanying person (6,000JPY)
+through [[https://form.jotform.me/nakanok/candar16-on-site-payment|Paypal]].

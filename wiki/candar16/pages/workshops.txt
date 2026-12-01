@@ -1,0 +1,43 @@
+====== Workshops ======
+  * Paper format of all workshops (excluding WANC and NCSS): **5-7 pages** for **workshop regular paper** and **3-4 pages** for **workshop poster paper** using IEEE standard two-column format.
+  * Please see [[schedule|Schedule]] for the details of the submission due.
+
+===== AFCA =====
+  * [[AFCA16|4th International Workshop on Applications and Fundamentals of Cellular Automata]]
+
+
+===== ASON =====
+  * [[ASON16|9th International Workshop on Autonomous Self-Organizing Networks]]
+
+===== CSA =====
+  * [[CSA16|4th International Workshop on Computer Systems and Architectures]]
+
+===== GCA ====
+  * [[GCA16|1st International Workshop on GPU Computing and Applications]]
+
+===== LHAM ====
+  * [[LHAM16|4th International Workshop on Legacy HPC Application Migration]]
+
+===== PDAA =====
+  * [[PDAA16|8th International Workshop on Parallel and Distributed Algorithms and Applications]]
+
+===== WICS ====
+  * [[WICS16|3rd International Workshop on Information and Communication Security]]
+
+
+===== WANC=====
+  * [[WANC16|7th International Workshop on Advances in Networking and Computing]]
+  * Accept papers mainly done by students.
+  * Paper format: **4-5 pages for Short papers** and **2-3 pages for Poster papers** using IEEE two-column format
+
+===== WADA=====
+  * Workshop on Advanced Distributed Algorithms (WADA)
+  * Workshop for celebrating sixtieth birthday of Professor Wada, a speaker of [[[[Keynote_Speech#CANDAR_Keynote1| CANDAR keynote1]].
+  * Includes six invited talks.
+
+
+===== NCSS =====
+  * [[NCSS16|6th International Workshop on Networking, Computing, Systems, and Software]]
+  * Papers will not be reviewed, and published as they are.
+  * Papers will not be published from CPS and will not be included in IEEE Xplore and CSDL.
+  * Paper format: **2-10 pages** using IEEE two-column format

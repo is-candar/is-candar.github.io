@@ -1,0 +1,50 @@
+====== Author Resources ======
+/*
+**Note: IEEE PDF eXpress is not working properly now. Will let you know as soon as it works.**
+*/
+  * Final manuscript submission due:  **September 10, 2010**.
+  * Paper Author Registration due: **September 15, 2010**.
+
+All papers accepted for ICNC 2010 main conference and workshops will be published by Conference Publishing Service, and distributed to the participants on USB drives and CD-ROMs.
+
+Author Final Paper Preparation and Submission Instructions for all ICNC main conference and workshop papers is available at [[
+http://www.ieeeconfpublishing.org/cpir/AuthorKit.asp?Community=CPS&Facility=CPS_Nov&ERoom=IC%2DNC+2010|Online Author Kit]] ([[http://www.computer.org/portal/web/cscps/benefits|IEEE CPS]]).
+Final manuscript submission due is **September 10, 2010**.
+
+The submissions for WANC were required to write "(Short paper)" or "(Poster poster)" in the end of the title for the purpose of specifying the type of submission.
+However, it is NOT necessary to write "(Short paper)" or "(Poster poster)" for the final manuscript.
+Please remove them from the camera ready version.
+
+We have **two corrections** in [[
+http://www.ieeeconfpublishing.org/cpir/AuthorKit.asp?Community=CPS&Facility=CPS_Nov&ERoom=IC%2DNC+2010|Online Author Kit]].
+
+Conference ID **icnc10x** in __STEP 5__ is not correct.
+Please use **icnc2010x** instead.
+
+__STEP 1__ is not correct.
+The correct Paper Specifications are as follows:
+
+----
+__
+STEP 1__: Paper Specifications
+
+PAPER PAGE LIMIT: 
+
+  * Regular Papers: 8 pages, including all figures, tables, and references. 
+  * Short Papers: 5 pages, including all figures, tables, and references. 
+  * Workshop (UPDAS and PDAA) Papers: 5 pages, including all figures, tables, and references. 
+  * WANC Short Papers: 4 pages, including all figures, tables, and references. 
+  * WANC Poster Papers: 2 pages, including all figures, tables, and references. 
+
+PURCHASING EXTRA PAGES: 
+
+  * Regular Papers: Up to 2 extra pages may be purchased at 5,000 JPY (Japanese yen) per extra page.
+  * Short Papers: Up to 2 extra pages may be purchased at 5,000 JPY (Japanese yen) per extra page.
+  * Workshop (UPDAS and PDAA) Papers: Up to 2 extra pages may be purchased at 5,000 JPY (Japanese yen) per extra page.
+  * WANC Short Papers: Up to 1 extra page may be purchased at 5,000 JPY (Japanese yen) per extra page.
+  * WANC Poster Papers: Up to 1 extra page may be purchased at 5,000 JPY (Japanese yen) per extra page.
+
+----
+
+Please see [[registration|Registration]] for the ICNC and workshop registration. The extra page charge must be paid with the author registration.
+

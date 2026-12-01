@@ -1,0 +1,138 @@
+====== Registration ======
+
+  * The payment of registration must be done through PayPal.
+  * We have closed on-line payment for registration. (Nov 30)
+  * We have closed on-line payment for social events. (Nov 26)
+  * From the schedule of preparing individually served foods, we are not able to accept on-site payment for Banquet and Excursion. If you plan to join Banquet or Excursion, please pay for it using above link by November 25 (closed).
+
+
+/*
+  * [[http://is-candar.org/reg/CANDARSymposiumRegistration.html|Regular Registration Payment]] (PayPal)
+  * [[http://is-candar.org/reg/SocialEventRegistrationForRegistrant.html|Social Event Payment for registrants]] (PayPal)
+  * [[http://is-candar.org/reg/SocialEventRegistrationForAccompanyingPerson.html|Social Event Payment for accompanying person]] (PayPal)
+*/
+
+/*
+
+  * The payment of registration must be done through PayPal.
+  * [[http://is-candar.org/reg/CANDARSymposiumRegistration.html|NCSS Author Registration and Regular Registration]] (Early-bird, PayPal)
+  * [[http://is-candar.org/reg/SocialEventRegistrationForRegistrant.html|Social Event Registration for registrants]] (Early-bird, PayPal)
+  * [[http://is-candar.org/reg/SocialEventRegistrationForAccompanyingPerson.html|Social Event Registration for accompanying person]] (Early-bird, PayPal)
+
+*/
+
+===== Important Dates =====
+/*
+  * NCSS Author Registration Due: October 25, 2013 
+  * Early-bird Payment Due: October 25, 2013
+*/
+  * On-line Payment Due: November 25, 2013
+
+
+/*
+===== PayPal Pages =====
+  * <del>Conference Registration</del> (closed)
+  * <del>Social Event Tickets for Conference Registrant</del> (closed)
+  * <del>Social Event Tickets for Accompanying Person (of a conference registrant)</del> (closed)
+
+
+  * [[http://www.ic-nc.org/reg/ICNCConferenceRegistration.html| Conference Registration]] 
+  * [[http://www.ic-nc.org/reg/SocialEventRegistrationForRegistrant.html| Social Event Tickets for Conference Registrant]] 
+  * [[http://www.ic-nc.org/reg/SocialEventRegistrationForAccompanyingPerson.html| Social Event Tickets for Accompanying Person]] (of a conference registrant)
+
+*/
+
+Registration includes **Proceedings** and **entrance to the symposium rooms**. **Social events** (Reception, Banquet, and Excursion) **are NOT included**.
+
+One paper author registration is necessary for each paper to be published in the CANDAR 2013 Proceedings and CANDAR 2013 Program. Even if two or more papers have been accepted for an author, one paper author registration is required to each of the papers.
+
+
+We do not charge for extra pages mentioned in **STEP 1** in [[http://www.ieeeconfpublishing.org/cpir/AuthorKit.asp?Community=CPS&Facility=CPS_Dec&ERoom=CANDAR+2013|Author Kit]].
+==== CANDAR Long Paper Author Registration ====
+  * 30,000 JPY for 8-10 pages.
+
+==== CANDAR Regular Paper Author Registration ====
+  * 27,000 JPY for 5-7 pages.
+
+==== Workshop Regular Paper Author Registration(excluding WANC)  ====
+  * 27,000 JPY for 5-7 pages.
+
+==== Workshop Poster Paper Author Registration (excluding WANC)  ====
+  * 21,000 JPY for 3-4 pages.
+==== WANC Short Paper Author Registration ====
+  * 24,000 JPY for 4-5 pages.
+
+
+
+==== WANC Poster Paper Author Registration ====
+  * 21,000 JPY for 2-3 pages.
+
+==== NCSS Paper Author Registration ====
+  * 18,000 JPY for 2-10 pages.
+  * PaperID is the number given by EasyChair when a paper is submitted.
+
+==== Regular Registration ====
+  * 15,000 JPY (Early-bird payment)
+  * 20,000 JPY (On-line Payment)
+  * 25,000 JPY (On-site Payment, Cash Only)
+  * Regular registration is applied to an attendee who has no CANDAR main symposium or workshop paper, or who has a paper but another author of the paper has already registered as paper author registration for it.
+
+
+====== Social Event Tickets (Symposium Registrant) ======
+We are planning the following three social events.
+Since the symposium registration does not includes the social event tickets,
+the symposium registrants must purchase the tickets in advance to join the social events.
+The tickets must be purchased through PayPal page above.
+
+
+
+==== Reception (December 4) ====
+  * 1,000 JPY (Early-bird Payment)
+  * 2,000 JPY (On-line Payment)
+  * 4,000 JPY (On-site Payment, Cash Only)
+
+==== Banquet (December 5) ====
+  * 2,000 JPY (Early-bird Payment)
+  * 4,000 JPY (On-line Payment)
+  * We do not accept on-site payment.
+
+==== Excursion (December 6) ====
+  * 2,000 JPY (Early-bird Payment)
+  * 4,000 JPY (On-line Payment)
+  * We do not accept on-site payment.
+
+
+====== Social Event Tickets (Accompanying person) ======
+The conference registrant can purchase the social event tickets for accompanying person,
+such as parents, spouse, siblings, and children.
+These tickets are not applied to authors of the papers.
+The tickets must be purchased through PayPal page from above link.
+
+
+
+==== Reception (December 4) ====
+  * 2,000 JPY (Early-bird Payment)
+  * 3,000 JPY (On-line Payment)
+  * 4,000 JPY (On-site Payment, Cash Only)
+
+==== Banquet (December 5) ====
+  * 4,000 JPY (Early-bird Payment)
+  * 5,000 JPY (On-line Payment)
+  * We do not accept on-site payment.
+
+==== Excursion (December 6) ====
+  * 4,000 JPY (Early-bird Payment)
+  * 5,000 JPY (On-line Payment)
+  * We do not accept on-site payment.
+
+
+/*
+====== Receipt ======
+We will issue one of the following two types of receipt at the conference site.
+  * one receipt including registration and social events
+  * two separated receipts, one for registration and the other for social events
+*/
+
+
+
+

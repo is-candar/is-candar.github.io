@@ -1,0 +1,37 @@
+====== Workshops ======
+  * Paper format of all workshops (excluding WANC and NCSS): **5-7 pages** for **workshop regular paper** and **3-4 pages** for **workshop poster paper** using IEEE standard two-column format.
+  * Please see [[schedule|Schedule]] for the details of the submission due.
+
+===== AFCA =====
+  * [[AFCA17|5th International Workshop on Applications and Fundamentals of Cellular Automata]]
+
+===== ASON =====
+  * [[ASON17|10th International Workshop on Autonomous Self-Organizing Networks]]
+
+===== CSA =====
+  * [[CSA17|5th International Workshop on Computer Systems and Architectures]]
+
+===== GCA ====
+  * [[GCA17|2nd International Workshop on GPU Computing and Applications]]
+
+===== LHAM ====
+  * [[LHAM17|5th International Workshop on Legacy HPC Application Migration]]
+
+===== PDAA =====
+  * [[PDAA17|9th International Workshop on Parallel and Distributed Algorithms and Applications]]
+
+===== WICS ====
+  * [[WICS17|4th International Workshop on Information and Communication Security]]
+
+
+===== WANC=====
+  * [[WANC17|8th International Workshop on Advances in Networking and Computing]]
+  * Accept papers mainly done by students.
+  * Paper format: **4-5 pages for Short papers** and **2-3 pages for Poster papers** using IEEE two-column format
+
+
+===== NCSS =====
+  * [[NCSS17|6th International Workshop on Networking, Computing, Systems, and Software]]
+  * Papers will not be reviewed, and published as they are.
+  * Papers will not be published from CPS and will not be included in IEEE Xplore and CSDL.
+  * Paper format: **2-10 pages** using IEEE two-column format

@@ -1,0 +1,182 @@
+====== Accepted Papers ======
+  * A list of accepted papers with
+    * Pages: total pages of the final manuscript uploaded
+    * Speaker: Speaker name registered by speaker registration.
+  * Updated manually by organizers.
+  * As of 9:00, September 29 (JST).
+  * Please write organizer16@is-candar.org if you find something incorrect in this list.
+
+=== CANDAR Long Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  7  |Tight Bounds for Two-Hop Delivery in Homogeneous P2P Video Streaming Systems|  8  |Hironori	Ando|
+|  24  |LOREN: A Scalable Routing Method for Layout-conscious Random Topologies|  10  |Ryuta Kawano|
+|  36  |A Self-optimizing Routing Algorithm in a 3-dimensional Virtual Grid Network|  9  |Yonghwan Kim|
+|  40  |An Estimate of the Complexity of the Section Finding Problem on Algebraic Surfaces|  9  |Shinya Okumura|
+|  43  |parEC - A Parallelizing Erasure Coding Approach to support large scale cloud storage sytems|
+|  63  |CPRtree: A Tree-based Checkpointing Architecture for Heterogeneous FPGA Computing|  10  |Hoang Gia Vu|
+|  75  |Topology-Aware Data Aggregation for High Performance Collective MPI-IO on a Multi-Core Cluster System|  10  |Yuichi Tsujita| 
+|  82  |A Cost-effective and Scalable Merge Sorter Tree on FPGAs|  10  |Takuma Usui|
+|  83  |Accelerating BLAST Computation on an FPGA-enhanced PC Cluster|  10  |Masato Yoshimi|
+
+=== CANDAR Regular Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  5  |A Semantic Dataflow Logger Connecting Java Objects and Database Rows and Columns|  7  |Toshio Ito|
+|  11  |On the Tightness of Deterministic Identity-Based Signatures|  6  |Naoto Yanai|
+|  22  |Parallelized Side-Channel Attack Resisted Scalar Multiplication Using q-Based Addition-Subtraction k-chains|  7  |Vorapong Suppakitpaisarn|
+|  23  |Performance Comparison of CGRA and Mobile GPU for Light-field Image Processing|  7  |Yuttakon Yuttakonkit|
+|  25  |Towards Ideal Hop Counts in Interconnection Networks with Arbitrary Size|  7  |Michihiro Koibuchi|
+|  26  |Set-to-Set Disjoint Paths in Tori|  7  |Antoine Bossard|
+|  28  |Performance Evaluation of Multiuser Digital Color Shift Keying using Pseudo-Noise code with on-off signaling|  7  |Fuminori Sato|
+|  32  |On-the-fly data compression/decompression mechanism  with ExpEther|  7  |HIDEKI SHIMURA|
+|  33  |Formulation of Energy Consumption in WSNs with Progress-Based Nearest Forwarding Policy|  7  |Sho Sasaki|
+|  34  |Automated Dataset Preparation from Web Resources with Tool Kayur|  7  |Alexander Kohan|
+|  37  |Energy Efficient Processing of Fine-Grained Loads in Heterogeneous Server Farms|  7  |Joerg Lenhardt|
+|  38  |Performance Evaluation of VM-Based Intrusion Tolerant Systems with Poisson Arrivals|  7  |Junjun Zheng|
+|  45  |An Effective Page Padding Method for RAM Buffer Algorithms to Enhance the SSD Endurance|  7  |Eri Ogawa|
+|  51  |Finite Computational Structures and Implementations|  7  |Attila Egri-Nagy|
+|  67  |A Concurrency Control in Hardware Transactional Memory considering Execution Path Variation|  7  |Anju HIROTA|
+|  73  |A Light-weight Content Distribution Scheme for Cooperative Caching in Telco-CDNs|  7  |Takuma Nakajima|
+|  85  |Vertical Packet Switching Elevator Network Using Inductive Coupling ThruChip Interface|  7  |Akio Nomura|
+|  90  |Cold Boot Attack Methods for the Discrete Logarithm Problem|  7  |Jason Ying|
+
+=== AFCA Regular Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  103  |Construction a simple Self-Reproduction model in Asynchronous Cellular Automata|  |
+|  110  |Synchronizing the Squad with (Almost) Arbitrary Cut Ratio|  7  |Jean-Baptiste Yunes|
+|  130  |Pattern Formation and Computation by Autonomous Chemical Reaction Diffusion Model Inspired by Celluar Automaton|  7  |Ibuki Kawamata|
+|  141  |Particle Complexity of Universal Finite Number-Conserving Cellular Automata|  6  |Katsunobu Imai|
+|  142  |Universal 2-State 24-Neighborhood Asynchronous Cellular Automaton  with Inner-Independent Open Rule|  7  |Susumu	Adachi|
+|  145  |On the ergodicity of one-dimensional linear cellular automata with additive error|  7  |Masato Takei|
+|  151  |On limiting measures for a class of one-dimensional linear cellular automata|  7  |Masato Takei|
+|  159  |Cellular Automaton Modelling of SDP System and its Applications in 1D Traffic Flow|  6  |Akiyasu Tomoeda|
+|  165  |Computation based on signal randomly fluctuation in asychorounous cellular automata|  5  |Wen-Li Xu|
+
+=== AFCA Poster Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  108  |Zeta function of a class of subshifts of Dyck shift|  4  |Takao Namiki|
+|  124  |The Firing Squad Synchronization Problem on higher-dimensional CA with multiple updating cycles|  4  |Luca Manzoni|
+|  152  |An Asynchronous Updating Scheme for a Cellular Logic Memory Array|  4  |Teijiro Isokawa|
+
+=== ASON Regular Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  9  |Deterministic Construction of Artificial Scale-Free Networks with Designated Maximum Degree|  7  |Naoki Takeuchi|
+|  18  |Polling-Based P2P File Sharing with High Success Rate and Low Communication Cost|  7  |Kouhei Ootani|
+|  59  |A Channel Assignment Extension of Active Access-Point Configuration Algorithm for Elastic WLAN System under Limited Channels|  7  |Md. Selim Al Mamun|
+|  96  |A Minimax Approach for Access-Point Setup Optimization Using Throughput Measurements in IEEE802.11n Wireless Networks|  7  |Kyaw Soe Lwin|
+|  102  |A Minimum Contention Window Control Method for Lowest Priority Based Collision History of Wireless LAN|  7  |Tomoki Hanzawa|
+|  116  |On Sensor Fusion for Location-based Recommender Systems|  6  |Juergen Dunkel|
+|  118  |Performance Evaluation of Participatory Sensing Scheme using Delay Tolerant Networking|  6  |Hiro Onishi|
+|  119  |Workflow Support based Mobile Data Stream Management System|  6  |Yukikazu Nakamoto|
+|  122  |Information Dissemination Scheme Using Mobile Agents in Autonomous Clustering-based Heterogeneous Wireless Networks|  7  |Takeshi Hashimoto|
+|  132  |Improving Consistency of Parallel Emulation for Multi-hop Wireless Ad-hoc Network|  5  |Timothy Girry Kale|
+|  140  |Impact of Fluctuating Goals on Adaptability of Evolvable VNF Placement Method|  7  |Mari Otokura|
+|  161  |On Availability and Energy Consumption of the Fast Connection Establishment Method by Using Bluetooth Classic and Bluetooth Low Energy|  5  |Nobuhiro Kajikawa|
+
+=== ASON Poster Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  106  |Communication Link Switching Method Based on Destination IP Address for Power Savings|  4  |Masato Nishiguchi|
+
+
+=== CSA Regular Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  12  |Last Path Caching: A Simple Way to Remove Redundant Memory Accesses of Path ORAM|  7  |Naoki Fujieda|
+|  15  |Introducing PSO for Optimal Packet Scheduling of Collective Communication|  7  |Takashi Yokota|
+|  20  |File Placing Control for Improving the I/O Performance of Hadoop in Virtualized Environment|  6  |Kenji Nakashima|
+|  41  |PGASUS: A Framework for C++ Application Development on NUMA Architectures|  7  |Max Plauth,Wieland Hagen|
+|  42  |CPU Meets VR: A Scalable 3D Representation of Manycores for Behavior Analysis|  6  |Hiromasa Kato|
+|  50  |Towards Automating Multi-dimensional Data Decomposition for Executing a Single-GPU Code on a Multi-GPU System|  7  |Ryotaro Sakai|
+|  56  |Stop the World: A Lightweight Runtime Power-Capping Mechanism for FPGAs|  7  |Keisuke Fujimoto|
+|  64  |A Rapid Verification Framework for Developing Multi-core Processor|  7  |Kouki Kayamuro|
+|  68  |Hardware Supported Marking for common Garbage Collections|  7  |Shinji KAWAMURA|
+|  70  |FPGA-based real-time object tracking using a particle filter with stream architecture|  7  |Akane Tahara|
+|  71  |Exploiting Bloom Filters for Saving Power Consumption of Auto-Memoization Processor|  7  |Masayoshi FUJII|
+|  79  |Evaluation of Task Mapping on Multicore Neural Network Accelerators|  7  |Satoshi SHINDO|
+|  115  |FPGA-based Annealing Processor for Ising Model|  7  |Chihiro Yoshimura|
+|  134  |Implementing Breath-First Search on a compact supercomputer Suiren|  7  |Hideharu Amano|
+
+=== CSA Poster Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  30  |A Cost and Performance Analytical Model for Large-scale On-chip Interconnection Networks|  4  |Takanori Kurihara|
+|  72  |Feasibility study for building hybrid storage system consisting of non-volatile DIMM and SSD|  4  |Kazuichi Oe|
+|  77  |A Power Estimation Method for Mesh-based Photonic NoC Routing Algorithms|  3  |Michael Meyer|
+|  117  |A Serial Booth Multiplier Using Ring Oscillator|  4  |Daichi Okamoto|
+|  120  |Toward Database Refactoring Support Tool|  4  |kohei hamaji|
+
+=== GCA Regular Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  44  |GPU-Accelerated Bulk Computation of the Eigenvalue Problem for Many Small Real Non-symmetric Matrices|  7  |Hiroki Tokura|
+|  92  |Performance Evaluation of Parallelizing Algorithm using Spanning Tree for Stream-based Computing|  7  |Guyue Wang|
+|  125  |Accelerating Ant Colony Optimization for the Vertex Coloring Problem on the GPU|  7  |Ryouhei Murooka|
+|  144  |A Memory-Access-Efficient Implementation of the Approximate String Matching Algorithm on GPU|  7  |Jacir Bordim|
+|  160  |How to Speed Up CUDA-WSat-PcL by 5x|  7  |Heng Liu|
+
+=== GCA Poster Paper ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  128  |Experimental Evaluation of a GPU-based Frequent Subgraph Miner using Synthetic Databases|  4  |Tatsuya Toki|
+
+=== LHAM Regular Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  78  |The Importance of Dynamic Load Balancing among OpenMP Thread Teams for Irregular Workloads|  7  |Xiong Xiao|
+|  94  |Towards performance portability through locality-awareness for applications using one-sided communication primitives|  7  |Huan Zhou|
+|  121  |A User-Defined Code Transformation Approach to Overlapping MPI Communication with Computation|  7  |Yasuharu Hayashi|
+|  148  |A software system supporting XML-based source-to-source code transformations on Fortran programs|  7  |Reiji	Suda|
+|  164  |A Directive Generation Approach Using User-defined Rules|  7  |Kazuhiko Komatsu|
+
+=== LHAM Poster Paper ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  146  |A case study of the running time fluctuation of application|  4  |Kiyoshi Kumahata|
+
+=== PDAA Regular Papesr ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  19  |Prediction of Future Loads using Neural Networks for Energy-Efficient Computing|  7  |Stefan Jannevers|
+|  53  |A mapping heuristic for minimizing message latency in massively distributed MCTS|  7  |Alonso Gragera|
+|  123  |An asynchronous P system for MAX-SAT|  7  |Junichiro Imatomi|
+|  137  |On the Complexity of Distributed Wake-Up|  6  |Nicola Santoro|
+|  150  |An MPI-based Framework for Processing Spatial Vector Data on Heterogeneous Distributed Systems|  5  |Kouichi Araki|
+|  155  |A hardware sorter for almost sorted sequences, with FPGA implementations|  7  |Naoaki Harada|
+
+=== PDAA Poster Paper ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  105  |Collaborative Development Environment in Peer-to-Peer Networks|  4  |Martin  Thodi|
+
+=== WICS Regular Paper ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  27  |Evaluation of Latch-based PUFs Implemented on 40nm ASICs|  7  |Naoya Torii|
+|  31  |Isomorphic Mapping for Ate-based Pairing over KSS Curve of Embedding Degree 18|  6  |Md. Al-Amin  Khandaker|
+|  47  |Cheating Detectable Secret Sharing Scheme Suitable for Implementation|  6  |Hidetaka Hoshino|
+|  48  |A Password-Protected Secret Sharing based on Kurosawa-Desmedt Hybrid Encryption|  7  |Takahiro Arai|
+|  61  |Auto and Cross Correlation of Well Balanced Sequence Over Odd Characteristic Field|  6  |MD ARSHAD ALI|
+|  89  |Decryption of Frequent Password Hashes in Rainbow Tables|  7  |Jason Ying|
+|  101  |SQL Injection Attack Detection Method using Expectation Criterion|  6  |Linghuan Xiao|
+|  111  |Process mining meets malware evolution : a study of the behavior of malicious code|  7  |Marta Cimitile|
+|  114  |Lightweight Hashing Using Lesamnta-LW Compression Function Mode and MDP Domain Extension|  7  |Shoichi Hirose|
+|  127  |Implementation of a Revocable Group Signature Scheme with Compact Revocation List Using Accumulator|  6  |Toru Nakanishi|
+|  136  |Memory access monitoring and disguising of process information to avoid attacks to essential services|  7  |Masaya Sato|
+
+=== WICS Poster Paper ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  139  |Biometric Bit String Generation from Handwritten Signatures on a Smart Device|  4  |Taiki Sowa|
+
+=== WANC Short Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  35  |Service Identification by Packet Inspection based on N-grams in Multiple Connections|  5  |Masaki Hara|
+|  52  |An Interconnection Network Exploiting Trade-off Between Routing Table Size and Path Length|  5  |Truong Thao Nguyen|
+|  60  |Data Protection for Cross-Border Live Migration in Multi-Cloud Environment|  5  |Yuichi Hashi|
+|  91  |On The Performance Evaluation of Multi-Channel MAC Protocols|  5  |
+|  95  |Automatic Generation of Temporal Feature Vectors with Application to Tourism Recommender Systems|  5  |Guan-Shen Fang|
+|  129  |Design and implementation of an application state migration mechanism between Android devices|  5  |Kohei Sato|
+|  133  |Fork Bomb Attack Mitigation by Process Resource Quarantine|  5  |Gaku Nakagawa|
+
+=== WANC Poster Papers ===
+^  Paper ID  ^  Title  ^  Pages  ^  Speaker  ^
+|  10  |Proposal of Lambda Architecture Adoption for Real Time Predictive Maintenance|  3  |Yoji Yamato|
+|  16  |An Associative Classification Approach for the Prediction of Imbalance Data|
+|  17  |A Hierarchical Routing Approach for Wireless Sensor Networks|
+|  21  |A Study on Object Lifetime in GC of Android Applications|  3  |Shintaro Hamanaka|
+|  100  |A hotel recommendation system based on reviews: What do you attach importance to?|  3  |Koji Takuma|
+|  126  |An Evaluation of the Parallella Architecture for the Convex Hull Computation|  3  |Keisuke Nakata|
+|  138  |Initial Study of Reconfigurable Neural Network Accelerators|  3  |Momoka Ohba|
+
+/*
+|  131  |A Fast Hybrid Approach for Stream Compaction on GPUs|  7  |Janche Sang|
+*/

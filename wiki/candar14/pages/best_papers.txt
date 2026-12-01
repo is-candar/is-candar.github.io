@@ -1,0 +1,15 @@
+====== CANDAR Best Papers ======
+  * On Hypercube Routing and Fault Tolerance with Bit Constraint, Antoine Bossard and Keiichi Kaneko
+  * Unified Performance Profiling of an Entire Virtualized Environment, Masao Yamamoto, Miyuki Ono, Kohta Nakashima and Akira Hirai
+
+====== CSA Best Paper ======
+  * A hybrid storage system composed of On-The-Fly Automated Storage Tiering (OTF-AST) and caching,	Kazuichi Oe and Koji Okamura
+
+====== ASON Best Paper ======
+  * Performance Analysis of Fixed Node Assisted Opportunistic Routing for Ad Hoc Networks	Tatsuya Shirai, Taku Yamazaki, Ryo Yamamoto, Takumi Miyoshi and Yoshiaki Tanaka
+
+====== PDAA Best Paper ======
+  * A Collision-Free Contention Protocol Based on Pulse/Tone Signals	Marcos Fagundes Caetano, Jacir Bordim, Luca Bedogni and Luciano Bononi
+
+====== WICS Best Paper ======
+  * Parallelization of QUAD Stream Cipher using Linear Recurring Sequences on Graphics Processing Units	Satoshi Tanaka, Chen-Mou Cheng, Takanori Yasuda and Kouichi Sakurai

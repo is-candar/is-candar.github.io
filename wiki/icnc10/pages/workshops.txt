@@ -1,0 +1,24 @@
+====== Workshops ======
+Following workshops will be held in conjunction with ICNC2010. See each workshop web page for the details. Please see each workshop web page for the details and the latest information.
+
+=====UPDAS=====
+  * [[http://comp.is.uec.ac.jp/updas/|2nd Workshop on Ultra Performance and Dependable Acceleration Systems]]
+  * Submission: 6 pages by ** July 10, 2010 **.
+
+=====PDAA=====
+  * [[http://www.cs.hiroshima-u.ac.jp/pdaa/|2nd International Workshop on Parallel and Distributed Algorithms and Applications]]
+  * Submission: 6 pages by <del>July 10, 2010</del> ** July 25, 2010 **(extended).
+
+/*
+=====CAUC=====
+  * [[http://cauc2010.andes.cic.unb.br/|Workshop on Challenges on Ad Hoc and Ubiquitous Computing]]
+  * Submission: 8 pages by <del>July 10, 2010</del> ** July 25, 2010 **
+*/
+
+=====WANC=====
+  * [[wanc|International Workshop on Advances in Networking and Computing]]
+  * Submission: 4 pages for short paper and 2 pages for poster paper  by <del>July 10, 2010</del> ** July 25, 2010 **(extended)
+
+=====DNSA=====
+  * [[http://cezanne.ics.es.osaka-u.ac.jp/~t-tutiya/DNSA2010/|Workshop on Dependability of Network Software Applications]]
+  * Submission: 2 pages by <del>August 25, 2010</del> **September, 15 2010** (extended).

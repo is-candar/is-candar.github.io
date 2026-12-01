@@ -1,0 +1,33 @@
+====== CANDAR 2017 Sponsors ======
+
+=====Gold Sponsor =====
+  * [[http://www.hiroshima-u.ac.jp/|Hiroshima University]] (Support of 500,000JPY by Program for Promoting the Enhancement of Research Universities)
+  * [[http://www.nii.ac.jp/|NII]] (Support of Graph Golf Notebook)
+  * JST CREST/SPPEXA "Xevolver Project" (An Evolutionary Approach to Construction of a Software Development Environment for Massively Parallel Heterogeneous Systems)
+
+{{:hiroshimau.png?direct&100|Hiroshima University}}
+{{:nii.png?direct&180|NII}}
+
+=====Silver Sponsor =====
+  * Osaka Electro-Communication University (Support of 140,000JPY by Program for Promoting the Enhancement of International Research Exchanges)
+  * Fujitsu Ltd.
+
+{{:dentsudai.gif?direct&300|Osaka Electro-Communication University}}
+{{:symbol_mark_rgb_red.gif?250|Fujitsu Ltd.}}
+=====Sponsor =====
+  * ADT
+  * Yahoo Japan Corporation
+
+{{:ADT.png?direct&320|Yahoo Japan}}
+{{:yahoo-logo.png?direct&300|Yahoo Japan}}
+=====Technical Cosponsor ======
+  * [[http://www.ieice.org/iss/cpsy/jpn/|IEICE Technical Committee on Computer Systems]]
+  * [[http://sigarc.ipsj.or.jp/|IPSJ Special Interest Group on System Architecture]]
+  * [[https://sigpro.ipsj.or.jp/|IPSJ Special Interest Group on Programming]]
+
+
+
+
+{{:eic.png?direct&180|IEICE}}
+{{:IPSJ-logo.gif?100|IPSJ}}
+

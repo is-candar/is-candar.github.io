@@ -1,0 +1,38 @@
+====== Keynote speaker registration ======
+
+====== Paper Upload (Due: Oct 10) ======
+If you want to publish a paper based on your talk in the Proceedings distributed at the symposium site, please upload your paper through EasyChair by **October 10**. You can use any format, but it is recommended to use IEEE 2-column format. The page limit is 10 pages in A4 size. If the paper is not uploaded, only the abstract of your paper is included in the Proceedings.
+
+会場で配布されるプロシーディングにご講演内容に関する論文を掲載されたい場合は，EasyChairから**10月10日**までにアップロードしてください．フォーマットはなんでもかまいませんが，なるべくIEEEの2カラムフォーマットでお願いします．上限A4サイズ１０ページです．もし，アップロードされない場合は，アブストラクトのみ掲載します．
+
+  * Upload site: [[http://www.easychair.org/conferences/?conf=candar2017|EasyChair]] (Please select keynote paper track)
+
+====== Social Event Registration (Due: Oct 15)  ======
+Keynote speakers are invited to join social events (reception, banquet, farewell party).
+Please register to join these events from the link below by **October 15**.
+
+基調講演者は３つのイベント（reception, banquet, farewell party）に無料ご招待です．
+下のリンクからどのイベントに参加するか**10月15日**までにご登録ください．
+
+  * https://form.jotform.me/nakanok/candar17-keynote-event-registration  (Can select English/Japanese Languages)
+
+====== Social Event Registration for Accompanying Person  ======
+If you plan to travel with your family and want to join social events with him/her, please register through
+
+  * https://form.jotform.me/nakanok/candar17-social-event-accompanying
+
+We are very sorry that we are not able to support your family because we are running CANDAR with small budget.
+
+ご家族と旅行され，一緒にイベントに参加されたい場合は，申し訳ありませんが，
+
+  * https://form.jotform.me/nakanok/candar17-social-event-accompanying
+
+からお申し込みください．CANDARは低予算の会議ですので，ご理解をお願いします．
+
+====== Bank Transfer for honorarium (Due: Nov 15)  ======
+The link below is to register bank account for honorarium payment of Japanese keynote speakers.
+The honorarium for foreign keynote speaker is given by cash at the symposium site, so please ignore this section.
+
+日本人の基調講演者の方の講演謝金は銀行振込にてお支払しますので，下記のリンクから振込先を**11月15日**までにお知らせください．
+
+  * https://form.jotform.me/nakanok/candar17-keynote-payment

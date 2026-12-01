@@ -1,0 +1,57 @@
+
+====== BIR'13 ======
+
+**1st International Workshop on BioImage Recognition**
+
+To be held in conjunction with [[start|CANDAR'13]], Matsuyama, Japan, December 4-6, 2013
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in the field of Machine Learning for BioImage Recognition. The workshop is meant to promote research on applications of Machine Learning for BioImag Recognition. We are convinced that the workshop will be conducive to open and mutually beneficial exchanges of ideas between the participants of these areas.
+
+
+
+===== Topics of interest include, but are not limited to =====
+  * BioImage Recognition Algorithms
+  * Image Processing Algorishtms for Bio-Medical Image Analysis
+  * Machine Learning Algorithms for BioImage Recognition
+  * Paralell and Distributed Computing for Machine Learning of Large-scale Data
+  * Pattern Recognition Algorithms for Large-scale Data
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]]
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== Special Issue =====
+
+We plan to publish extended versions of selected papers from CANDAR'13 main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+===== Organizers =====
+
+==== Workshop co-chairs ====
+  * Takio Kurita (Hiroshima University, Japan)
+  * Hideo Yokota (RIKEN, Japan)
+
+==== Program Committee ====
+  * Kazuhiro Fukui (University of Tsukuba)
+  * Kazuhiro Hotta (Meijo Univesity)
+  * Bisser Raytchev (Hiroshima Univesity)
+  * 	Akinobu	Shimizu (Tokyo University of Agriculture and Technology)
+  * Satoru Takahashi (Kagawa University)
+  * Takashi Takahashi (Ryukoku University)
+  * Toru Tamaki (Hiroshima University)
+  * Seiichi Uchida (Kyusyu University)
+  * Shin Yoshizawa (RIKEN)
+
+
+
+===== Contact =====
+Please do not hesitate to write bia13@ml.hiroshima-u.ac.jp

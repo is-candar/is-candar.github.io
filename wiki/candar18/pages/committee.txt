@@ -1,0 +1,177 @@
+====== CANDAR main symposium Committee=====
+
+=====Track 1=====
+  *Jens	Breitbart,	Bosch CC-DA
+  * Amlan	Chatterjee,	California State University, Dominguez Hills
+  * Gianlorenzo	D'Angelo,	Gran Sasso Science Institute (GSSI)
+  * Stéphane	Devismes,	VERIMAG UMR 5104
+  * Man	Duhu,	Hiroshima University
+  * Martti	Forsell,	VTT
+  * Masaru	Fukushi,	Yamaguchi University
+  * Sheikh	Ghafoor,	TTU
+  * Jing	Gong,	KTH Royal Institute of Technology
+  * Teofilo	Gonzalez,	University of California, Santa Barbara
+  * Qianping	Gu,	Simon Fraser University
+  * Chuzo	Iwamoto,	Hiroshima University
+  * Xiaohong	Jiang,	Future University Hakodate, Japan
+  * Hirotsugu	Kakugawa,	Osaka University
+  * Sayaka	Kamei,	Department of Information Engineering, Graduate School of Engineering, Hiroshima University
+  * Yosuke	Kikuchi,	Tsuyama National College of Technology
+  * Yonghwan	Kim,	Nagoya Institute of Technology
+  * Anissa	Lamani,	EISTI
+  * Jörg	Lenhardt,	FernUniversität in Hagen, PWTI
+  * Yamin	Li,	Hosei University
+  * Ami	Marowka,	Bar-Ilan University
+  * Gabriele	Mencagli,	University of Pisa
+  * Eiji	Miyano,	Kyushu Institute of Technology
+  * Hiroaki	Mukaidani,	Hiroshima University
+  * Takayuki	Nagoya,	Department of Information Systems, Tottori University of Environmental Studies
+  * Kazuhiko	Ohno,	Mie University
+  * Hirotaka	Ono,	Nagoya University
+  * Fukuhito	Ooshita,	NAIST
+  * Tomonobu	Ozaki,	Nihon University
+  * Max	Plauth,	Hasso Plattner Institute
+  * Jonas	Posner,	Uni Kassel
+  * Victor	Poupet,	Université Montpellier 2
+  * Gokarna	Sharma,	Kent State University
+  * Pradip	Srimani,	Clemson University
+  * Daisuke	Takafuji,	Hiroshima University
+  * Yasuhiko	Takenaga,	The University of Electro-Communications
+  * Jerry	Trahan,	Louisiana State University, Baton Rouge
+  * Shingo	Yamaguchi,	Yamaguchi University
+  * Hiroshi	Yamamoto,	Nagaoka University of Technology
+  * Jiangtao	Yin,	University of Massachusetts Amherst
+
+
+=====Track 2=====
+  * Eishi	Arima,	The University of Tokyo
+  * Costas	Busch,	Lousiana State University
+  * Tatsuhiro	Chiba,	IBM Research - Tokyo
+  * Naoki	Fujieda,	Toyohashi University of Technology
+  * Masahiro	Goshima,	Information Systems Architecture Science Research Division, National Institute of Informatics
+  * Shoichi	Hirasawa,	Tohoku University
+  * Hidetsugu	Irie,	The University of Tokyo
+  * Hyeran	Jeon,	San Jose State University
+  * Kise	Kenji,	Tokyo Institute of Technology
+  * Sumeet S.	Kumar,	Delft University of Technology
+  * Shinobu	Miwa,	The University of Electro-Communications
+  * Takashi	Nakada,	Nara Institute of Science and Technology
+  * Yasuhiko	Nakashima,	NAIST
+  * Hiroaki	Nishi,	Keio University
+  * Shugo	Ogawa,	NEC Corporation
+  * Takeshi	Ohkawa,	Utsunomiya University
+  * Kanemitsu	Ootsu,	Utsunomiya University
+  * Yasunori	Osana,	University of the Ryukyus
+  * Ioannis	Papaefsfathiou,	Technical University of Crete
+  * Max	Plauth,	Hasso Plattner Institute
+  * Lavanya	Ramapantulu,	International Institute of Information Technology, Hyderabad
+  * Masayuki	Sato,	Tohoku University
+  * Shimpei	Sato,	Tokyo Institute of Technology
+  * Yukinori	Sato,	Toyohashi University of Technology
+  * Ryota	Shioya,	Nagoya University
+  * Hideki	Takase,	Kyoto University
+  * Tomoaki	Tsumura,	Nagoya Institute of Technology
+  * Shinichi	Yamagiwa,	University of Tsukuba
+  * Yoshiki	Yamaguchi,	University of Tsukuba
+  * Hayato	Yamaki,	The University of Electro-Communications
+  * Takashi	Yokota,	Utsunomiya University
+
+
+=====Track 3=====
+  *Masaki	Aida,	Tokyo Metropolitan University
+  *Mehdi	Assefi,	Department of Computer Science, University of Georgia
+  *Jacir	Bordim,	University of Brasília (UnB)
+  *Nobuo	Funabiki,	Okayama University
+  *Shigemi	Ishida,	Kyushu University
+  *Atsushi	Ito,	Utsunomiya University
+  *Chung-Ta	King,	National Tsing Hua University
+  *Hisashi	Koga,	The University of Electro-Communications
+  *Yoshifumi	Manabe,	Kogakuin University
+  *Pietro	Manzoni,	Universitat Politècnica de València
+  *Takumi	Miyoshi,	Shibaura Institute of Technology
+  *Hiroaki	Morino,	Shibaura Insitute of Technology
+  *Yukikazu	Nakamoto,	University of Hyogo
+  *Yuusuke	Nakano	NTT
+  *Hidenori	Nakazato,	waseda University
+  *Yoshihiro	Niitsu,	Shibaura Institute of Technology
+  *Hiroyasu	Obata,	Hiroshima City University
+  *Satoshi	Ohzahata,	The University of Electro-Communications
+  *Hiraku	Okada,	Nagoya University
+  *Hani	Salah,	Palestine Polytechnic University
+  *Iwens	Sene-Junior,	Universidade Federal de Goias
+  *Rafael Brundo,	Uriarte	IMT Institute for Advanced Studies Lucca
+  *Eiji	Utsunomiya,	KDDI R&D Laboratories, Inc.
+  *Xiaoyan	Wang,	Ibaraki University
+  *Bai	Xuefeng,	Mazda
+
+=====Track 4=====
+  * Thiago	Andrade,	INESC TEC
+  * Taufik	Djatna,	Industrial System Engineering DAT--Bogor Agric Univ Indonesia
+  * Sofia	Fernandes	Laboratory of Artificial Intelligence and Decision Support
+  * Ken-Ichi	Fukui,	Osaka University
+  * Takayasu	Fushimi,	Tokyo University of Technology
+  * Joao	Gama,	University of Porto
+  * Soyeon	Han,	University of Tasmania
+  * Shuichi	Ichikawa,	Toyohashi University of Technology
+  * Akihiro	Inokuchi,	Kwansei Gakuin University
+  * Atsushi	Kanai,	HOSEI University
+  * Byeong-Ho	Kang,	University of Tasmania
+  * Toru	Kobayashi,	Nagasaki University
+  * Ming	Li,	Nanjing University
+  * Lei	Ma,	The University of Tokyo
+  * Takashi	Matsubara,	Kobe University
+  * Yasuhiko	Morimoto,	Hiroshima University
+  * Takeshi	Morita,	Keio University
+  * Hidemoto	Nakada,	National Institute of Advanced Industrial Science and Technology (AIST)
+  * Takeshi	Nanri,	Kyushu University
+  * Takahiro	Nishigaki,	Aoyama Gakuin University
+  * Rita	Nogueira,	INESC TEC
+  * Kazunori	Ogata,	IBM Research - Tokyo
+  * Takeshi	Oishi,	The University of Tokyo
+  * Yoshiaki	Okubo,	Hokkaido University
+  * Yoshihiro	Oyama,	University of Tsukuba
+  * Tomonobu	Ozaki,	Nihon University
+  * Krishna Reddy,	Polepalli	IIIT-H
+  * Shinichi	Shirakawa,	Yokohama National University
+  * Md. Anisuzzaman	Siddique,	University of Rajshahi
+  * Ricardo	Sousa,	LIAAD/INESC
+  * Shigeaki	Tanimoto,	CHIBA INSTITUTE OF TECHNOLOGY
+  * Alexandre	Termier,	Université de Rennes 1
+  * Nariyoshi	Yamai,	Tokyo University of Agriculture and Technology
+  * Noriyasu	Yamamoto,	Fukuoka Institute of Technology
+  * Wenli	Yang,	University of Tasmania
+  * Tetsuya	Yoshida,	Nara Women's University
+  * Yuya	Yoshikawa,	STAIR Lab, Chiba Institute of Technology
+
+=====Track 5=====
+
+  * Hiroaki	Anada,	Information Technologies and Nanotechnologies
+  * Thomas	Austin,	San Jose State University
+  * Chen-Mou	Cheng,	Osaka University
+  * Franco	Chiaraluce,	Università Politecnica delle Marche
+  * Masayuki	Fukumitsu,	Hokkaido Information University
+  * Shoichi	Hirose,	University of Fukui
+  * Masaki	Inamura,	Tokyo Denki University
+  * Kengo	Iokibe,	Okayama University
+  * Yuichi	Komano,	Toshiba Corporation
+  * Kenichi Kourai, Kyushu Institute of Technology
+  * Minoru	Kuribayashi,	Okayama University
+  * Yoshifumi	Manabe,	Kogakuin University
+  * Mamoru	Mimura,	National Defense Academy
+  * Takaaki	Mizuki,	Tohoku University
+  * Sumio	Morioka,	Interstellar Technologies Inc.
+  * Toshihiro	Ohigashi,	Tokai University
+  * Tetsushi	Ohki,	Shizuoka University
+  * Katsuyuki	Okeya,	Hitachi High-Technologies Corporation
+  * Kazumasa	Omote,	University of Tsukuba
+  * Ryuichi	Sakai,	Osaka Electro-Communication University
+  * Kouichi	Sakurai,	Kyushu University
+  * Hwajeong	Seo, Hansung University	
+  * Yoshiaki	Shiraishi,	Kobe University
+  * Masaaki	Shirase,	Future University Hakodate
+  * Yuji	Suga,	Internet Initiative Japan Inc.
+  * Vorapong	Suppakitpaisarn,	The University of Tokyo
+  * Kenichi	Takahashi,	Tottori University
+  * Satoshi	Uehara,	The University of Kitakyushu
+  * Lihua	Wang,	Kobe University
+  * Naoto	Yanai,	Osaka University

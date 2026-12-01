@@ -1,0 +1,80 @@
+====== GCA'16 ======
+
+** The First International Workshop on GPU Computing and Applications **
+To be held in conjunction with [[start|CANDAR'16]], Higashi-Hiroshima, Hiroshima, Japan, November 22-25, 2016. 
+
+Built for massive parallelism, General Purpose computing on Graphic Processing Unit (GPGPU) has superseded 
+high-performance CPU in a number of important tasks, including computer graphics, physics calculations, 
+encryption/decryption and scientific computations. 
+The goal of this workshop is to provide a forum to discuss and evaluate emerging techniques, 
+platforms and applications capable of harvesting the power of current GPGPUs.  
+
+The GCA workshop seeks for high-quality papers on a number of topics, including but not limited to: 
+  * GPU applications
+  * Computer graphics on GPUs
+  * GPU compilation
+  * GPU programming environments
+  * GPU power efficiency
+  * GPU architectures
+  * GPU theoretical computing models
+  * GPU benchmarking/measurements
+  * GPU embedded systems
+  * Multi-GPU systems
+  * GPU cluster
+  * Heterogeneous GPU platforms
+  * CPU-GPU cooperation
+  * CUDA/OpenCL/OpenACC
+
+===== Paper format =====
+  * Regular paper: 5--7 pages
+  * Poster paper: 3--4 pages
+
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== Special Issue =====
+We plan to publish extended versions of selected papers from CANDAR'16 main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+
+
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due. 
+
+
+===== Organizers =====
+==== Workshop co-chairs ====
+  *  Jacir L. Bordim (University of Brasilia)
+  *  Yasuaki Ito (Hiroshima University)
+
+==== Program Committee ====
+  * Tingxing Dong (Advanced Micro Devices, Inc.)
+  * Toshio Endo (Tokyo Institute of Technology)
+  * Holger Fröning (University of Heidelberg)
+  * Tsutomu Inamoto (Ehime University)
+  * Fumihiko Ino (Osaka University)
+  * Takashi Ishida (Tokyo Institute of Technology)
+  * Keisuke Iwai (National Defense Academy)
+  * Krzysztof Kaczmarski (Warsaw University of Technology)
+  * Atsushi Koike (Tohoku University)
+  * Marcus Vinicius Lamar (University of Brasilia)
+  * Daichi Mukunoki (RIKEN)
+  * Morikazu Nakamura (University of the Ryukyus)
+  * Kazuhiro Ohkura (Hiroshima University)
+  * Kazuhiko Ohno (Mie University)
+  * Satoshi Ohshima (The University of Tokyo)
+  * Kanemitsu Ootsu (Utsunomiya University)
+  * Hiroyuki Sato (The University of Tokyo)
+  * Bertil Schmidt (University Mainz)
+  * Yuichiro Shibata (Nagasaki University)
+  * Takashi Shimokawabe (Tokyo Institute of Technology)
+  * Daisuke Takahashi (University of Tsukuba)
+  * Tomoaki Tsumura (Nagoya Institute of Technology)
+  * Cristina Nader Vasconcelos (Universidade Federal Fluminense)
+  * Cheng Wang (University of Houston)
+  * Takayoshi Yamashita (Chubu University)
+  * Peter A. Yoon (Trinity College)
+  * TBA

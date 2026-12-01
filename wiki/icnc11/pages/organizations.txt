@@ -1,0 +1,26 @@
+====== Organizations ======
+
+===== General Chair =====
+  * Toshimitsu Masuzawa, Osaka University
+
+===== Program Chair =====
+  * Satoshi Fujita, Hiroshima University
+
+===== Program Vice-chairs =====
+  * Xin Han, Dalian University of Technology
+  * Teruaki Kitasuka, Kumamoto University
+  * Pangfeng Liu, National Taiwan University
+  * Tomoaki Tsumura, Nagoya Institute of Technology
+
+===== Workshops and Tutorials Chair =====
+  * Shuichi Ichikawa, Toyohashi University of Technology
+===== Local Arrangement Chair =====
+  * Tatsuhiro Tsuchiya, Osaka University
+
+===== Registration and Finance Chair =====
+  * Yasuaki Ito, Hiroshima University
+
+===== Publication Chair ======
+  * Sayaka Kamei, Hiroshima University
+===== Steering Chair =====
+  * Koji Nakano, Hiroshima University

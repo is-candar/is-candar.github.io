@@ -1,0 +1,97 @@
+====== Submission Instruction ======
+(This page provides instruction for CANDAR main symposium. Please see [[workshops|Workshops]] for the details of workshop paper submission)
+
+**Important**: papers will be reviewed by **double blind**, so they should not contain authors names and affiliations. Papers do not follow the submission guidelines including paper format, page length, and anonymity of authors, will be rejected without review.
+
+
+
+  * Submission site:[[http://www.easychair.org/conferences/?conf=candar2015|EasyChair]] 
+  * Paper format:[[http://www.ieee.org/conferences_events/conferences/publishing/templates.html]]
+
+===== Paper Submission Guidelines =====
+Papers reporting original and unpublished research results and experience are solicited. Papers will be selected based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the conference proceedings. Submissions imply the willingness of at least one author to register, attend the symposium, and present the paper. Authors should upload their manuscripts in the PDF.
+Prospective authors are encouraged to submit the plain text of the abstract and the PDF of the paper through [[http://www.easychair.org/conferences/?conf=candar2015|EasyChair]]. If you do not have an EasyChair account, you must create it first.
+
+For paper submission, you need to login EasyChair as an **author**, choose **new submission** menu, select **one of the four tracks**, and then click **Continue** button.
+We accept two types of submissions: **Long Papers** (8-10 pages) and **Regular Papers** (5-7 pages).
+When the authors submit the abstracts but want to submit the papers later, they should select **Abstract Only** check box and submit **the plain text of the abstract**. Once the authors submit the abstract by the workshop abstract submission due, they can upload/update the paper anytime before the paper submission due.
+
+=====Double-blind review=====
+Papers should **NOT** contain **authors names and affiliations**.
+Also, in the reference list, papers by the authors should be substituted with the string "**omitted for blind review**".
+Papers do not satisfy these conditions for double-blind review may be rejected without review.
+During the review process, authors name will be hidden from reviewers.
+
+===== Paper Format =====
+Submitted paper must use **IEEE standard US-letter two-column format** ([[http://www.ieee.org/conferences_events/conferences/publishing/templates.html]]) for symposium proceedings.
+**Long papers** and **Regular papers** must be **8-10 pages** and **5-7 pages**.
+Papers submitted as long papers may be accepted as regular papers.
+
+=====Abstract pre-submission=====
+
+**The plain text of the abstract** must be submitted by **[[schedule|CANDAR'15 abstract submission due]]**.
+After that, **the PDF of the paper** must be submitted by **[[schedule|CANDAR'15 paper submission due]]**.
+Also, the authors can submit both the abstract and the paper at the same time **[[schedule|CANDAR'15 abstract submission due]]**.
+The reviewers of papers will be selected based on the submitted abstracts.
+
+
+
+
+
+
+
+===== Review as workshop papers =====
+We plan to review **papers rejected by CANDAR main symposium** as workshop papers. 
+Authors can specify if they want to be reviewed papers as workshop papers in case of rejection,
+when they submit papers.
+Such papers will be reviewed by workshop organizers and the notification will be sent by the workshop notification date.
+Note that it is not necessary to submit papers to workshops.
+Papers will be automatically redirected to workshop organizers in case of rejection.
+Also, selection of this option never affects the decision of accept/rejection for CANDAR main symposium. If papers submitted to CANDAR main symposium are accepted as workshop papers, they must be revised to meet the workshop paper page limitation.
+
+===== No Show Policy =====
+At least one author must register for each paper, and deliver a talk at the symposium site.
+Papers that do not presented by the author (no-show paper) will be removed from the IEEE digital library, even if the author has paid 
+for the registration fee. 
+[[No Show]]
+
+/*
+Since [[ncss14|NCSS]] workshop is not peer-reviewed and the camera-ready final version must be submitted, rejected papers are not redirected. Authors should resubmit the paper if they want to present it at NCSS workshop.
+*/
+
+
+/*
+===== Paper Submission Guidelines =====
+Papers reporting original and unpublished research results and experience are solicited. Papers will be selected based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the conference proceedings. Submissions imply the willingness of at least one author to register, attend the conference, and present the paper. Authors should upload their manuscripts in the PDF.
+
+===== Paper Format =====
+Submitted paper must use **IEEE standard US-letter two-column format** for conference proceedings.
+Please see download {{:8.5x11_paper_size_kit.zip|}} for the templates and LaTeX style files.
+
+===== Submission Instruciton =====
+The PDF of papers should be submitted though **EasyChair**([[http://www.easychair.org/conferences/?conf=candar2014|EasyChair]]). If an author does not have EasyChair account, it must be created.
+
+When the author submit a paper/abstract, one of the three tracks must be specified:
+  * Track 1: Algorithms and Applications
+  * Track 2: Architecture and Computer System
+  * Track 3: Networking and Grid
+  * Track 4: Software and Middleware 
+Also, one of the two categories must be specified:
+  * Long paper: 8-10 pages
+  * Regular paper: 5-7 pages
+After the submission, you can update the PDF of your paper at anytime until July 30, 2014. 
+
+===== Abstract Pre-Submission =====
+We also accept pre-submission of abstract. If the plain text of abstract of a paper is submitted by **July 20, 2014**, the PDF of the paper for review can be uploaded/updated later, by **July 27, 2014**. For pre-submission of abstract, authors should select "Abstract Only" check box when it is submitted through Easychair.
+
+If the PDF file of the paper is not uploaded by July 27, 2014, the submission is automatically rejected. If an author pre-submits the abstract, the referees of the paper will be selected based on the submitted abstract. Hence, the submitted abstract must clearly state the contents and the results of the paper that will be submitted later.
+
+Note that, the PDF of a paper cannot be submitted if the abstract is not submitted by the pre-submission due. If the abstract is submitted by the pre-submission deadline, the PDF file of the paper can be uploaded/updated anytime until July 27, 2014.
+
+===== Final Manuscripts =====
+Accepted papers will be given guidelines in preparing and submitting the final manuscript(s) with the notification of acceptance.
+The length of final manuscripts will be 8 pages for long papers and
+5 pages for regular papers using IEEE standard US-letter two-column format, where authors can purchase up to two extra pages.
+Please note that papers submitted as long papers may be accepted as regular papers.
+
+*/

@@ -1,0 +1,28 @@
+====== Organization ======
+
+
+===== General co-chair =====
+  * Xiaohong	Jiang	(Future University Hakodate)
+  * Koji Nakano (Hiroshima University)
+  * Yasuhiko Nakashima (NAIST)
+
+===== Program co-Chairs =====
+  * Jacir Bordim (University of Brasília)
+  * Satoshi Fujita (Hiroshima University)
+
+===== Program Vice-Chairs (Track Chairs) =====
+  * Track 1: Akihiro Fujiwara (Kyushu Institute of Technology)
+  * Track 2: Michihiro	Koibuchi (National Institute of Informatics)
+  * Track 3: Yoshiaki Kakuda (Hiroshima City University)
+  * Track 4: Hiroyuki Sato (University of Tokyo)
+  * Track 5: Toru Nakanishi (Hiroshima University)
+
+===== Registration and Finance Chair =====
+  * Yasuaki Ito (Hiroshima University)
+
+===== Publication Chair =====
+  * Daisuke Takafuji (Hiroshima University)
+
+===== Steering co-chair =====
+  * Satoshi Fujita (Hiroshima University)
+  * Koji Nakano (Hiroshima University)

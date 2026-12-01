@@ -1,0 +1,83 @@
+====== NCSS'13 ======
+**The 3rd International Workshop on Networking, Computing, Systems, and Software
+**
+To be held in conjunction with [[start|CANDAR'13]], Matsuyama, Japan, December 4-6, 2013
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in the field of networking, computing, systems, and software. We accept original and unpublished work. We also accept:
+  * position papers,
+  * undergoing work,
+  * preliminary version of a paper, and
+  * extended version of previously published paper.
+
+This workshop is **non-refereed**, so all submitted papers will be accepted for publication and presentation **as long as they are well-formatted technical papers in the area of computing and networking**. The authors are responsible for the originality, significance, clarity, and quality of the papers. The submitted papers will be published as they are. It is recommended to append
+"(preliminary version)" or "(extended version)" to the title of the paper if it is preliminary version or extended version.
+
+===== Paper format guidelines =====
+  * Submitted papers must be the PDF using **IEEE standard US-letter two-column format**. Please see [[http://www.ieee.org/web/publications/pubservices/confpub/AuthorTools/conferenceTemplates.html|Manuscript Templates for Conference Proceedings]] for the details.
+  * Title, Authors, Affiliation, Address, Abstract, Keywords must be written in **English**.
+  * The body of the paper can be written in **any language** including English, Japanese, Chinese, Korean, etc.
+  * If you want to include the non-English version of Title, Authors, etc, they must be written in the footnote of the first page.
+  * The length of the paper must be 2-10 pages.
+  * The PDF file should not have page numbers.
+  * The PDF file should not be protected for copying, editing and printing.
+  * Papers that do not follow these guidelines will not be accepted. 
+===== Publication =====
+  * Proceedings including all papers will be published and distributed at the CANDAR'13 conference site. 
+  * All papers presented at the workshop site will also be published in [[http://www.bncss.org/|The Bulletin of Networking, Computing, Systems, and Software]] (ISSN 2186-5140).
+  * Note that papers of NCSS will **NOT be published through CPS**, and thus they are **NOT included in CS digital library**.
+
+===== Presentation ======
+  * Submissions imply the willingness of at least one author to register, attend the conference, and present the paper. 
+  * Authors can select **oral presentation** or **poster presentation**.
+  * Presentation must be made in English.
+
+===== Registration ======
+  * One NCSS author registration is necessary for each paper to be published in the Proceedings and the Program.
+===== Submission Instruction =====
+  * Papers should be submitted though [[http://www.easychair.org/conferences/?conf=candar2013|EasyChair]] by the NCSS paper submission due.
+  * You may upload the new version anytime until the submission due date. 
+  * If an author does not have EasyChair account, it must be created.
+  * For paper submission, you need to login EasyChair as an “author”, choose “new submission” menu. Submissions should include abstract, key words, the e-mail address of the corresponding author.
+  * Authors must select **oral presentation** or **poster presentation** when papers are submitted.
+  * Submitted papers will be published as they are.
+
+===== Important dates =====
+Please see [[schedule|Schedule]] for the submission due.
+
+
+/*
+
+===== List of Papers ====
+  * Please confirm the status of the manuscript submission and the paper author registration.
+  * As of 1:00PM JST, October 28
+
+
+^  Paper ID  ^  Title  ^  Paper  ^ Presentation ^ Registration  ^
+|  178  | A Novel Approach for Optimal File Allocation in Memory and obtaining an improved version of Memory Mapping Technique |  4  |Poster|   |
+|  181  | Towards Fast Deploying the Coordinated Storage, Computing, and Networking Cloud Service: the Ezilla Toolkit |  7  | Oral |  Paid  |
+|  182  | Pedestrian Tracking based on Hybrid Structure Filters |  4  | Poster |  Paid  |
+|  183  | Evaluation of Effects of Exercises on Elderly Arthritics by Automatic Thermal Image Analysis |  5  | Poster |    |
+|  184  | Traffic Adaptive Priority Assignment Scheme for Congestion in IEEE 802.15.4 Networks |  4  | Poster |  Paid  |
+|  185  | Implementation of Tree Arbiter for FPGA and Metastability Analysis |   7  | Oral |  Paid  |
+|  186  | Image scrambling on a "mesh-of-tori" architecture |  9  | Oral |  Paid  |
+|  187  | Proposal of framework for developing the device driver of the Android |  2  | Oral  |  Paid  |
+|  188  | RFID Technology Combined with IoT Application in Medical Nursing System |  5  | Oral  |  Paid  |
+|  189  | Neural Network Parallel Algorithm for Missile Interceptor Allocation Problem |  4  | Poster  |  Paid  |
+|  190  | High-Speed Implementation of Encryption Circuit using a High-Level Synthesis Tool |  4  | Poster |  Paid  |
+|  191  | Extending a Social Network Service on a Visualization Cloud Service for Deep-Sea Drilled Core Database |  5  | Poster |  Paid  |
+|  192  | Sport support system using realtime audio feedback |  5  | Poster |  Paid  |
+|  193  | Performance Study of Non-blocking Collective Communication Implementations Toward Adaptive Selection |  4  | Oral |  Paid  |
+|  194  | Abnormal Web Traffic Detection Using Connection Graph |  6  | Poster |  Paid  |
+|  195  | Single Frame Super Resolution using Reconstruction Method |  2  | Poster |  Paid  |
+|  196  | A Study on Optimal Parameter Estimation of Bilateral Filter Using Distribution Distance |  2  | Poster |  Paid  |
+|  197  | Topology Aware Performance Prediction of Collective Communication Algorithms on Multi-Dimensional Mesh/Torus |  5  | Oral |  Paid  |
+|  198  | A Survey on the Application of Soft Computing, Datamining and Swarm Intelligence for Stock Market Forecasting |  6  | Oral | |
+|  199  | Fast image component labeling on the GPU (Preliminary version) |  5  | Poster |  Paid  |
+|  200  | A Novel Approach for Segmenting the Lateral Ventricle from CT Brain Image via Active Contour without Edge |  6  | Oral |  Paid  |
+|  201  | Detection and Prohibition of NAT for Network User Authentication Gateway System ``Opengate" |  6  | Poster |  Paid  |
+|  202  | Comparison of GPU Implementations of Row-wise and Column-wise Fundamental Algorithms |  5  | Poster |  Paid  |
+|  203  | Designing a New Memory Management Unit for Hybrid Memory |  2  | Poster |  Paid  |
+|  204  | Test Methodology for Real-Time Operating System |  3  | Oral |  Paid  |
+|  205  | Proposal of Less Trap Architecture with Better Cache Utilization |  3  | Poster |  Paid  |
+
+*/

@@ -1,0 +1,67 @@
+====== Schedule ======
+
+===== Important Dates =====
+All dates are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]] and submission must be done by 23:59PM in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+
+//-->
+</script>
+</html>
+  * CANDAR'15 abstract submission due: <del> July 15</del> **August 5, 2015** (Closed)
+  * CANDAR'15 paper submission due: <del> July 20</del> ** August 10, 2015** (Extended)
+  * Workshop abstract submission due: <del> August 15</del><del> August 30</del> **September 4, 2015** (Extended)
+  * Workshop paper submission due:  <del> August 20</del> <del> September 4</del> **September 9, 2015** (Extended)
+  * CANDAR'15 author notification: <del> September 15</del> **September 20, 2015**
+  * Workshop author notification: <del>September 25</del> October 1, 2015
+  * Registration open: October 1, 2015
+  * Final paper submission due: October 9, 2015
+  * Paper author registration due: October 14, 2015
+  * NCSS paper submission due: <del> November 1, 2015 </del> **November 3, 2015** (extended)
+  * NCSS paper author registration due: November 5, 2015
+  * Advance (Early-bird) registration due: November 5, 2015
+  * On-line registration due: December 1, 2015
+===== Symposium Schedule =====
+  * Tentative Plan, Subject to Change
+
+==== December 8 (Tue) ====
+  * Registration
+  * Informal discussion
+
+==== December 9 (Wed) ====
+  * Technical Program (Main Conference and Workshops)
+  * Reception (Hokkaido style BBQ)
+
+==== December 10 (Thu) ====
+  * Technical Program (Main Conference and Workshops)
+  * Banquet (Stand-up dinner party)
+
+==== December 11 (Fri) ====
+  * Technical Program (Workshops)
+  * Excursion (Half-day bus tour)
+
+===== Social Events =====
+  * Tentative plan. Subject to chage.
+  * The number of available seats for each event is limited. Arranged first-come-first-serve basis of payment, while we expect about 200 registrants for symposium/workshops totally.
+==== Reception ====
+  * [[http://www.kirinbeer-en.co.jp/info_nakajima.html|Kirin Beer Garden]] (Honkan, close to Nakashima Kouen Subway station)
+  * Hokkaido Style BBQ (Lamb+Seafood+Vegetable). It is not possible to provide special meal such as vegetarian.
+  * Access: [[https://goo.gl/maps/fg5kRJXSXfH2|Google Map]]
+  * Transportation will not be provided.
+==== Banquet ====
+  * [[http://www.sora-scc.jp/guide/restaurant.html|Restaurant SORA]] (In Sapporo Convention Center, next to the conference venue)
+  * Variety of foods are provided.
+
+==== Excursion ====
+  * A half day bus tour: leaving symposium venue around 13:00 PM
+  * [[http://www.nikka.com/eng/distilleries/yoichi/index.html|YOICHI Distillery]]:Famous for NHK TV drama [[https://www.nhk-ondemand.jp/program/P201400118400000/|Massan]]
+  * Free time at [[http://otaru.gr.jp/welcome_en/|Otaru City]]
+  * Beer party at [[http://otarubeer.com/jp/%E5%B0%8F%E6%A8%BD%E5%80%89%E5%BA%ABno-1-2|Otaru Beer Brewery]]
+  * Will go back to Sapporo city late at night (around 23:00PM)

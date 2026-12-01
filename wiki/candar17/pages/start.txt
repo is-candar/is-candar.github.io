@@ -1,0 +1,146 @@
+{{:hakkouda.jpg?200|}}{{:mebuta.jpg?200|}}{{:hirosakijo.jpg?200|}}
+
+
+====== CANDAR'17 ======
+
+===== The Fifth International Symposium on Computing and Networking =====
+
+Aomori, Japan, November 19-22, 2017
+
+  * Technically Cosponsored by [[http://www.ieice.org/iss/cpsy/jpn/|IEICE Technical Committee on Computer Systems]]
+  * Technically Cosponsored by [[http://sigarc.ipsj.or.jp/|IPSJ Special Interest Group on System Architecture]]
+  * Technically Cosponsored by [[https://sigpro.ipsj.or.jp/|IPSJ Special Interest Group on Programming]]
+
+=====Venue=====
+
+[[http://www.aomori-kanko.or.jp/web/|Aomori Prefecture Tourist Center(ASPAM)]]
+
+===== Aomori Information =====
+
+[[http://www.en-aomori.com/|Aomori Sightseeing Guide]]
+
+
+===== Introduction =====
+Following the success of past ICNC conferences [[http://is-candar.org/icnc10/|2010 in Hiroshima]], [[http://is-candar.org/icnc11/|2011 in Osaka]], and [[http://is-candar.org/icnc12/|2012 in Okinawa]], and CANDAR symposiums [[http://is-candar.org/candar13/|2013 in Matsuyama]], [[http://is-candar.org/candar14/|2014 in Shizuoka]], [[http://is-candar.org/candar15/|2015 in Sapporo]], [[http://is-candar.org/candar16/|2016 in Hiroshima]],
+CANDAR 2017 will be held in Aomori, Japan. CANDAR 2017 will serve as a forum for exchanging the latest findings and experiences ranging from theoretical research to practical system development in all aspects of computing and networking including parallel and distributed systems, algorithms, architectures, and applications. In addition to technical sessions consisting of contributed papers, the symposium will include invited presentations, a poster session, tutorials, and workshops. We believe that participants will get new ideas and insight of computing and networking. CANDAR'17 will be held in Aomori, Japan, from November 19-22, 2017. 
+
+
+===== Publication =====
+The symposium and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+
+===== Scope and Interests =====
+The symposium invites papers on all aspects of parallel and distributed computing and networking, and their applications. Topics of interest include, but are not limited to: 
+
+
+Track1: Algorithms and Applications
+  * Randomized Algorithms and Probabilistic Methods
+  * Scientific Computing and Numeric Algorithms
+  * Approximation and Optimization Algorithms
+  * Image Processing and Computer Graphics
+  * Dependable Computing and Reliability
+  * Data Mining and Information Retrieval
+  * Real-time Systems and Applications
+  * Parallel and Distributed Algorithms
+  * Intelligent Systems and Computing
+  * Green Computing and Networking
+  * Stochastic Modeling and Analysis
+  * Software and System Verification
+  * Wired and Wireless Networking
+  * Performance Evaluation
+  * Multicore and Multithreaded Computing
+  * Scheduling and Load Balancing
+  * Theoretical Foundations for Big Data
+
+Track 2:Architecture and Computer System
+  * Processor Architectures
+  * Instruction, Thread, and Data-level Parallelism
+  * Multi/Many-core Architectures
+  * Power Efficient Architectures
+  * Accelerators
+  * Reconfigurable Architectures
+  * CUDA/GPGPU
+  * Network-on-chip
+  * Emerging Devices and Their Effect
+  * Embedded Systems
+  * Dependable Systems
+  * Parallel/High-performance Systems
+  * Application Specific Systems
+  * Storage Systems
+  * Architectures/Systems for Emerging Applications
+  * Edge Computing
+  * Near Data Processing
+  * Machine Learning Acceleration
+  *Software/Hardware Co-Design
+
+Track 3: Networking and Grid
+  * Interconnection networks
+  * Ubiquitous computing systems
+  * Grid computing systems
+  * Resource allocation and management
+  * Cloud computing
+  * P2P networks
+  * Content delivery networks
+  * Wireless networks and mobile computing
+  * Ad-hoc and sensor networks
+  * Optical networks
+  * Access control and authorization
+  * Security protocols
+  * Cognitive Computing and Networking
+  * Opportunist Spectrum Allocation and Sensing
+  * QoS and Multimedia Computing
+  * Green Communications and Networking
+  * Vehicle Communications
+  * Network Architecture 
+  * Network Algorithms and Performance Evaluation
+  * Network Software
+  * Future Internet and Internet of Things
+  * Self-Organizing Networks
+
+Track 4: Software and Middleware
+  * Software System Architecture
+  * Web Services and SOA
+  * REST
+  * Internet/Distributed Computing
+  * Information Fusion
+  * Middleware Architecture
+  * Internet Middleware
+  * Access Control Technologies
+  * Information Filtering and Recommendation
+  * Component based Technologies
+  * Agent Technologies
+  * BYOD Technologies
+  * System Software
+  * Programming Language Processors
+  * Runtime Environment
+  * Operating Systems
+  * VM Technologies
+  * Software Tools
+  * Distributed Data and Knowledge based Systems
+  * Geographic Information Systems
+  * Simulation and Visualization
+  * Machine Learning
+
+Track 5: Information and Communication Security
+  * Authentication
+  * Block and Stream Ciphers
+  * Biometrics
+  * Cryptanalysis
+  * Cryptographic Protocols
+  * Digital Signatures
+  * Efficient Implementations
+  * Hash Functions
+  * Network Security
+  * Privacy Enhancement
+  * Public Key Cryptosystems
+  * System Security
+
+
+
+
+===== Inquiry =====
+Please do not hesitate to write to organizer17@is-candar.org 

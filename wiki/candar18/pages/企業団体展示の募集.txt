@@ -1,0 +1,3 @@
+====== 企業団体スポンサーの募集 ======
+  * This page shows call for sponsorship of CANDAR symposium. Please write to organizer18@is-candar.org if you are interested in the sponsorship.
+  * CANDARでは企業団体スポンサーを募集しています．詳しくは{{candar_sponsors.pdf}}を御覧ください．

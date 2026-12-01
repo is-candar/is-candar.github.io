@@ -1,0 +1,29 @@
+======Workshops ======
+
+===== PDAA=====
+  * [[PDAA12|4th International Workshop on Parallel and Distributed Algorithms and Applications]]
+  * Submission due: <del> August 1, 2012 </del> August 20, 2012 (extended) 
+  * Paper format: 5-7 pages using IEEE two-column format.
+
+
+===== WANC=====
+
+  * [[WANC12|3rd International Workshop on Advances in Networking and Computing]]
+  * Submission due: <del> August 1, 2012 </del> August 20, 2012 (extended)
+  * Paper format: 4-5 pages for Short papers and 2-3 pages for Poster papers using IEEE two-column format
+
+===== CMPP =====
+  * [[http://www.streamcomputing.jp/CMPP2012|2nd International Workshop on Challenges on Massively Parallel Processors]]
+  * Submission due:  <del> August 1, 2012 </del> August 20, 2012 (extended)
+  * Paper format: 5-7 pages using IEEE two-column format.
+
+===== NCSS =====
+  * [[NCSS12|2nd International Workshop on Networking, Computing, Systems, and Software]]
+  * Submission due: <del> October 25, 2012 </del> October 28, 2012 (extended)
+  * Paper format: 2-10 pages using IEEE two-column format
+
+
+
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.

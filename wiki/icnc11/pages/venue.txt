@@ -1,0 +1,5 @@
+====== Venue ======
+[[http://www.osaka-u.ac.jp/en/|Osaka University]] is the venue of the symposium.
+Technical sessions will be held at [[https://55099zzwd.coop.osaka-u.ac.jp/convention/|the Convention Center]] and [[http://www.ist.osaka-u.ac.jp/english/|the Graduate School of Information Science and Technology]] on [[http://www.osaka-u.ac.jp/en/access/suita.html|the Suita campus]] of the university.
+
+{{:suita-map.png?400}}

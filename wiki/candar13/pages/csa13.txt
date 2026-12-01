@@ -1,0 +1,69 @@
+
+====== CSA'13 ======
+**1st International Workshop on Computer Systems and Architectures (CSA'13)**
+
+
+To be held in conjunction with [[start|CANDAR'13]], Matsuyama, Japan, December 4-6, 2013
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in the field of computer systems and applications.
+
+===== Topics of interest include, but are not limited to =====
+  * Computer hardware: logic circuits, memory systems, I/O systems, computer terminals, super computers, GPGPU, multi-core processors
+  * VLSI computers: VLSI architectures, microcomputers, memory, SoC, multiprocessors
+  * Computer systems: Next-generation computers, parallel processing systems, grid, PC clusters, distributed systems, embedded systems, autonomous system, computer communication, operation and maintenance control, real-time processing, real-world computing, storage systems
+  * System software: operating systems, databases, language processors, editors
+  * Application software: computer graphics, CAD, production management systems, simulation
+  * Computer networks: network interfaces, communication mechanism software, cloud computing
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== Special Issue =====
+
+We plan to publish extended versions of selected papers from CANDAR'13 main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+===== Inquiry =====
+Please do not hesitate to write to csa13@is-candar.org
+
+===== Organization =====
+==== Workshop co-chairs====
+  * Akira Asato (Fujitsu)
+  * Yasuhiko Nakajima (NAIST)
+
+==== Program co-chairs====
+  * Hiroaki Inoue (NEC)
+  * Hidetsugu Irie (University of Electro-Communications)
+  * Koji Nakano (Hiroshima University)
+  * Takeshi Ohkawa (Utsunomiya University)
+
+==== Program Committee ====
+  * Sayaka Akioka (Meiji University)
+  * Hideharu	Amano (Keio University)
+  * Kazutami	Arimoto (Okayama Prefectural University)
+  * 	Mikio	Hashimoto (Toshiba Corporation)
+  * Michihiro	Koibuchi (National Institute of Informatics)
+  * Morihiro	Kuga (Kumamoto University)
+  * Yukio	Mitsuyama (Kochi University of Technology)
+  * Takefumi	Miyoshi (e-trees.Japan, Inc.)
+  * Hiroaki	Nishi (Keio University)
+  * Yuichi	Okuyama (The University of Aizu)
+  * Kanemitsu	Ootsu (Utsunomiya University)
+  * Toshinori	Sueyoshi (Kumamoto University)
+  * Ryota Shiota (Nagoya University)
+  * Toyotaro	Suzumura (Tokyo Institute of Technology/IBM)
+  * Jubee	Tada (Yamagata University)
+  * 	Eiichi	Takahashi (AIST)
+  * Yoshiki	Yamaguchi (University of Tsukuba)
+  * Akimasa Yoshida (Meiji University)
+  * Tsutomu Yoshinaga (University of Electro-Communications)

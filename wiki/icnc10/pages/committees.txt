@@ -1,0 +1,60 @@
+===== Program Committee (Tentative)=====
+
+==== Track 1: Algorithms and Applications ====
+  * **Program vice chair:** Hirotsugu Kakugawa, Osaka University
+  * Jacir L. Bordim, University of Brasilia, Brazil
+  * Akihiro Fujiwara, Kyushu Institute of Technology, Japan
+  * Teofilo F. Gonzalez, UC Santa Babara, USA
+  * Chuzo Iwamoto, Hiroshima University, Japan
+  * Yamin Li, Hosei University, Japan
+  * Hirotaka Ono, Kyushu University, Japan
+  * Shietung Peng, Hosei University, Japan
+  * Frode Eika Sanenes, Oslo Inst. of Tech., Norway
+  * Ami Marowka, Bar-Ilan University, Israel
+  * Loris Marchal, Ecole Normale Superieure de Lyon, France
+  * Susumu Matsumae, Saga University, Japan
+  * Eiji Miyano, Kyushu Institute of Technology, Japan
+  * Lucia Draque Penso, TU Ilmenau, Germany
+  * Wei Sun, NEC, Japan
+  * Michal Wozniak, Wroclaw University of Technology, Poland
+  * Chao-Tung Yang, Tunghai University, Taiwan
+  * Bora Ucar, Ecole Normale Superieure de Lyon, France
+  * Jingyuan Zhang, University of Alabama, USA
+  * Muhammad Khurram Khan, King Saud University, Saudi Arabia
+
+==== Track 2: Computer System ====
+  * **Program vice chair:** Takashi Yokota, Utsunomiya University, Japan
+  * Hideharu Amano, Keio University, Japan
+  * Masahiro Goshima, University of Tokyo, Japan
+  * Minyi Guo, Shanghai Jiao Tong University, China
+  * Atsushi Hori, University of Tokyo, Japan
+  * Hidetsugu Irie, University of Tokyo, Japan
+  * Kenji Kise, Tokyo Institute of Technology, Japan
+  * Hai Jin, Huazhong University of Science and Technology, China
+  * Masahiro Iida, Kumamoto University,  Japan
+  * Laurent Lefevre, INRIA, University of Lyon, France
+  * Shin-ichiro Mori, University of Fukui, Japan
+  * Hidemoto Nakada, National Institute of Advanced Industrial Science and Technology, Japan
+  * Hiroyuki Sato, The University of Tokyo, Japan
+  * Yuichiro Shibata, Nagasaki University, Japan
+  * Anthony Sulistio, Hochschule Furtwangen University, Germany
+  * Daisuke Takahashi, University of Tsukuba, Japan
+  * Osamu Tatebe, University of Tsukuba, Japan
+  * Tomoaki Tsumura, Nagoya Institute of Technology, Japan
+  * Lizhe Wang, Rochester Institute of Technology, USA
+  * Shinichi Yamagiwa, Kochi University of Technology, Japan
+
+==== Track 3: Network & Communication ====
+  * **Program vice chair:** Toshio Hirotsu, Hosei University
+  * Hirotake Abe, Osaka University, Japan
+  * Osamu Akashi, NTT Laboratories, Japan
+  * Tzung-Shi Chen, National University of Tainan, Taiwan
+  * Kou Fujimoto Tokyo Denki University
+  * Hung-Chang Hsiao, National Cheng-Kung University, Taiwan
+  * Taiji Kimura, JPNIC, Japan
+  * Michihiro Koibuchi, National Institute of Informatics, Japan
+  * Michiko Izumi, Nara Institute of Science and Technology
+  * Hung Nguyen, University of Adelaide, Australia
+  * Yasuo Okabe, Kyoto University, Japan
+  * Kazuyuki Shudo, Tokyo Institute of Technology
+  * Shigeaki Tagashira, Kyushu University, Japan

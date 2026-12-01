@@ -1,0 +1,449 @@
+====== Program ======
+
+ICNC conference and workshops will be held in (1) Graduate School of Information Science and Technology, Osaka University and (2) Osaka University Convention Center. They are adjacent to each other.
+===== November 30 (Wed) =====
+  * Place: Graduate School of Information Science and Technology, Osaka University
+  * [[Tutorial|Tutorials]]
+  * Reception
+
+===== December 1 (Thu) =====
+  * Place: Osaka University　Convention Center
+  * [[Keynote]]
+  * [[program#icnc_paper_list|ICNC main conference]]
+  * [[program#workshop_on_frontiers_of_distributed_computing_wfdc|WFDC]] (Workshop on Frontiers of Distributed Computing)
+  * [[NCSS]] (International Workshop on Networking, Computing, Systems, and Software) 
+  * Banquet
+
+===== December 2 (Fri) =====
+  * Place: Osaka University　Convention Center
+  * [[http://comp.is.uec.ac.jp/updas/|UPDAS]] (3rd Workshop on Ultra Performance and Dependable Acceleration Systems)
+  * [[pdaa11|PDAA]] (3rd International Workshop on Parallel and Distributed Algorithms and Applications)
+  * [[wanc11|WANC]] (2nd International Workshop on Advances in Networking and Computing)
+  * [[http://www.streamcomputing.jp/index.php?CMPP2011|CMPP]] (1st International Workshop on Challenges on Massively Parallel Processors)
+  * [[NCSS]] (International Workshop on Networking, Computing, Systems, and Software) 
+
+
+===== Schedule (Tentative) =====
+  * All oral presentation will be of 25 minutes duration, which includes a 20-minute presentation and 5-minute question and discussion time. 
+  * The dimension of the poster board is 118cm(height) X 87cm(width).
+===== November 30 (Wed) =====
+
+  * Place: Graduate School of Information Science and Technology, Osaka University
+  * Registration: 12:45-17:30
+
+^ Time ^ Room ^ Event ^
+| 13:15-14:15 | [[#Room_A110|Room A110]] | [[tutorial#tutorial_1|Tutorial1]] |
+| 14:15-15:15 | [[#Room_A110|Room A110]]| [[tutorial#tutorial_2|Tutorial2]] |
+| Break |  |  |
+| 15:30-16:30 | [[#Room_A110|Room A110]] | [[tutorial#tutorial_3|Tutorial3]] |
+| 16:30-17:30 | [[#Room_A110|Room A110]] | [[tutorial#tutorial_4|Tutorial4]] |
+| 17:45-      | Lobby | Reception |
+
+=== Room A110 ===
+ Room A110 is located in the floor of Graduate School of Information Science and Technology.
+===== December 1 (Thu) =====
+
+  * Place: Osaka University　Convention Center
+  * Registration: 8:45- 17:10
+
+^ Time ^ Room ^ Event ^
+| 9:15-9:25  |RoomB| Welcome |
+| 9:25-10:25 |RoomB| [[Keynote]] |
+| Break |  |  |
+| 10:40-11:30 |RoomB| [[#ICNC1]] |
+| |RoomC| [[#WFDC1]] |
+| Lunch |  |  |
+| 12:30-13:45 |RoomB| [[#ICNC2]] |
+| |RoomC| [[#WFDC2]] |
+| |RoomD| [[#NCSS1]] |
+| Break |||
+| 14:00-15:15 |RoomB| [[#ICNC3]] |
+| |RoomC| [[#WFDC3]] |
+| |RoomD| [[#NCSS2]] |
+| Break |||
+| 15:30-17:10 |RoomB| [[#ICNC4]] |
+| |RoomC| [[#ICNC5]] |
+| |RoomD| [[#NCSS3]] |
+| 17:25- | Cafeteria Takumi | Banquet |
+===== December 2 (Fri) =====
+/*
+Registration: 9:30-18:30
+*/
+
+  * Place: Osaka University　Convention Center
+  * Registration: 9:00- 14:30
+
+^ Time ^ Room ^ Event ^
+| 9:35-10:25 |RoomB| [[#WANC1]] |
+| |RoomC| [[#PDAA1]] |
+| |RoomD| [[#UPDAS1]] |
+| Break | | |
+| 10:40-11:30|RoomB| [[#WANC2]] |
+| |RoomC| [[#PDAA2]] |
+| |RoomD| [[#UPDAS2]] |
+| Lunch |  |  |
+| 12:10-13:00|RoomA| [[#POSTER|Poster]] ([[#WANC_POSTER|WANC]],[[#NCSS_POSTER|NCSS]]) |
+| Break |  |  |
+| 13:15-14:30|RoomB| [[#WANC3]] |
+| |RoomC| [[#PDAA3]] |
+| |RoomD| [[#CMPP1]] |
+| Break | | |
+| 14:45-16:00 |RoomB| [[#WANC4]] |
+| |RoomC| [[#PDAA4]] |
+| |RoomD| [[#CMPP2]] |
+
+====== ICNC paper list ======
+
+===== ICNC main conference =====
+
+==== ICNC1  ====
+  * Chair: Teruaki Kitasuka
+  * Vegeta: An Implementation and Evaluation of Development-support Middleware on Multiple OpenCL Platform, Akihiro Shitara, Tetsuya Nakahama, Masahiro Yamada, Toshiaki Kamata, Yuri Nishikawa, Masato Yoshimi, Hideharu Amano
+  * Automatic Vectorization by Runtime Binary Translation, Takashi Nakamura, Satoshi Miki, Shuichi Oikawa
+
+==== ICNC2 ====
+  * Chair: Tsutomu Yoshinaga
+  * Performance Evaluation of Power-aware Multi-tree Ethernet for HPC Interconnects, Michihiro Koibuchi, Takafumi Watanabe, Atsushi Minamihata, Masahiro Nakao, Tomoyuki Hiroyasu, Hiroki Matsutani, Hideharu Amano
+  * A RWA Algorithm Based on A New Performance Evaluation Metric for WDM Networks, Lucas De Melo Guimarães, Alex Rodrigo De Oliveira, Marcos Fagundes Caetano, Jacir Luiz Bordim
+  * Density of Multipoint Relays in Dense Wireless Multi-hop Networks, Teruaki Kitasuka, Shigeaki Tagashira
+
+==== ICNC3 ====
+  * Chair: Hironori Nakajo
+  * CCCPO: Robust Prefetcher Optimization Technique Based on Cache Convection, Hidetsugu Irie, Takefumi Miyoshi	Goki Honjo, Kei Hiraki, Tsutomu Yoshinaga
+  * A GPU Implementation of Computing Euclidean Distance Map with Efficient Memory Access, Duhu Man, Kenji Uda, Yasuaki Ito, Koji Nakano
+  * Fast and Accurate Template Matching using Pixel Rearrangement on the GPU, Akihiro Uchida, Yasuaki Ito, Koji Nakano
+
+==== ICNC4====
+  * Chair: Michihiko Koibuchi
+  * An Algorithm to Remove Asynchronous ROMs in Circuits with Cycles, Md. Nazrul Islam Mondal, Koji Nakano, Yasuaki Ito
+  * Optimization of Regular Expression processing circuit for NIDS on FPGA, Hieu Tran Trung, Thinh Tran Ngoc, Vu Tran Huy, Shigenori Tomiyama
+  * An implementation of Handshake Join on FPGA, Yasin Oge, Takefumi Miyoshi, Hideyuki Kawashima, Tsutomu Yoshinaga
+  * The Parallel FDFM Processor Core Approach for Neural Networks, Yuki Ago, Atsuo Inoue, Koji Nakano, Yasuaki Ito
+
+==== ICNC5 ====
+  * Chair: Jacir Bordim
+  * Hierarchical Dual-Net: A Flexible Interconnection Network and its Routing Algorithm, Yamin Li, Shietung Peng, Wanming Chu
+  * Fast and reliable route maintenance protocols for WSN with crash and intermittent failures, Sayaka Kamei, Takashi Nagai, Satoshi Fujita
+  * Self-Stabilizing Small k-Dominating Sets, Stéphane Devismes, Karel Heurtefeux, Yvan Rivierre, Ajoy K. Datta, Lawrence L. Larmore
+  * An Optimal Power Management for Stationary Multiprocessor Systems, Wei Sun, Tomoyoshi Sugawara
+
+
+
+/*
+===== ICNC Regular Papers =====
+Self-Stabilizing Small k-Dominating Sets,
+Stéphane Devismes, Karel Heurtefeux, Yvan Rivierre, Ajoy K. Datta, and Lawrence L. Larmore
+
+Fast and reliable route maintenance protocols for WSN with crash and intermittent failures,
+Sayaka Kamei, Takashi Nagai, and Satoshi Fujita
+
+Performance Evaluation of Power-aware Multi-tree Ethernet for HPC Interconnects,
+Michihiro Koibuchi, Takafumi Watanabe, Atsushi Minamihata, Masahiro Nakao, Tomoyuki Hiroyasu, Hiroki Matsutani, and Hideharu Amano
+
+Hierarchical Dual-Net: A Flexible Interconnection Network and its Routing Algorithm,
+Yamin Li, Shietung Peng, and Wanming Chu
+
+A GPU Implementation of Computing Euclidean Distance Map with Efficient Memory Access,
+Duhu Man, Kenji Uda, Yasuaki Ito, and Koji Nakano
+
+An Algorithm to Remove Asynchronous ROMs in Circuits with Cycles,
+Md. Nazrul Islam Mondal, Koji Nakano, and Yasuaki Ito
+
+Automatic Vectorization by Runtime Binary Translation,
+Takashi Nakamura, Satoshi Miki, and Shuichi Oikawa
+
+An Implementation of Handshake Join on FPGA,
+Yasin Oge, Takefumi Miyoshi, Hideyuki Kawashima, and Tsutomu Yoshinaga
+
+Optimization of Regular Expression processing circuit for NIDS on FPGA,
+Hieu Tran Trung, Thinh Tran Ngoc, Vu Tran Huy, and Shigenori Tomiyama
+*/
+/*
+===== ICNC Short Papers =====
+
+The Parallel FDFM Processor Core Approach for Neural Networks,
+Yuki Ago, Atsuo Inoue, Koji Nakano, and Yasuaki Ito
+
+A RWA Algorithm Based on A New Performance Evaluation Metric for WDM Networks,
+Lucas De Melo Guimarães, Alex Rodrigo De Oliveira, Marcos Fagundes Caetano, and Jacir Luiz Bordim	
+
+CCCPO: Robust Prefetcher Optimization Technique Based on Cache Convection,
+Hidetsugu Irie, Takefumi Miyoshi, Goki Honjo, Kei Hiraki, and Tsutomu Yoshinaga		
+
+Density of Multipoint Relays in Dense Wireless Multi-hop Networks,
+Teruaki Kitasuka and Shigeaki Tagashira
+
+Vegeta: An Implementation and Evaluation of Development-support Middleware on Multiple OpenCL Platform,
+Akihiro Shitara, Tetsuya Nakahama, Masahiro Yamada, Toshiaki Kamata, Yuri Nishikawa, Masato Yoshimi, and Hideharu Amano
+
+An Optimal Power Management for Stationary Multiprocessor Systems,
+Wei Sun and Tomoyoshi Sugawara
+
+Fast and Accurate Template Matching using Pixel Rearrangement on the GPU,
+Akihiro Uchida, Yasuaki Ito, and Koji Nakano
+*/
+
+===== Workshop on Frontiers of Distributed Computing (WFDC) =====
+==== WFDC1 ====
+  * Chair: Koichi Wada
+  * Self-stabilization in unstable network environments, Toshimitsu Masuzawa, Hirotsugu Kakugawa
+  * Design and Communication Complexity of Self-stabilizing Protocols Resilient to Byzantine Faults, Yukiko Yamauchi
+
+==== WFDC2 ====
+  * Chair: Yukiko Yamauchi
+  * Probability and Computation, Shuji Kijima
+  * Integral transforms that preserve Schur convexity with an application to occupancy problem with collisions, Toshio Nakata
+  * Fast Random Walks on Finite Graphs and Graph Topological Information, Hirotaka Ono
+
+==== WFDC3 ====
+  * Chair: Hirotaka Ono
+  * Distributed Algorithms for Cooperative Mobile Robots: A survey, Samia Souissi, Taisuke Izumi, and Koichi Wada
+  * Exploration and Surveillance in Multi-Robots Networks, François Bonnet and Xavier Défago
+
+===== Third International Workshop on Parallel and Distributed Algorithms and Applications(PDAA) =====
+ 
+==== PDAA1 ====
+  * Chair: Naoshi Sakamoto
+  * Sorting on Skip Chains, Ajoy K. Datta, Lawrence L. Larmore, and Stéphane Devismes
+  * Multi-resource Allocation with Unknown Participants, Ajoy K. Datta, Lawrence L. Larmore, Stéphane Devismes, François Kawala, and Maria Potop-Butucaru
+
+==== PDAA2 ====
+  * Chair: Pablo Lamilla Alvarez
+  * Privacy Aware Parallel Computation of Skyline Sets Queries from Distributed Databases, Mohammad Shamsul Arefin and Yasuhiko Morimoto
+  * An O(n) Time-Complexity Matrix Transpose on Torus Array Processors, Abhijeet A. Ravankar and Stanislav G. Sedukhin 
+
+==== PDAA3 ====
+  * Chair: Akihiro Fujiwara
+  * High Performance Symmetric Block Ciphers on CUDA, Naoki Nishikawa, Keisuke Iwai, and Takakazu Kurokawa
+  * Multi-GPU Acceleration of Optical Flow Computation in Visual Functional Simulation, Junichi Ohmura, Akira Egashira, Shunji Satoh, Takefumi Miyoshi, Hidetsugu Irie, and Tsutomu Yoshinaga
+  * Clock Number Reduction Abstraction on CEGAR Loop Approach to Timed Automaton, Kozo Okano, Behzad Bordbar, and Takeshi Nagaoka 
+
+==== PDAA4 ====
+  * Chair: Kozo Okano
+  * Coding-Based Contention Forwarding Protocol for Cyber-Physical Systems, Cheng-Yi Liu, Yin-Jun Chen, Chi-Hsuan Wang, Chih-Wei Hsu, and Sheng-Tzong Cheng
+  * Asynchronous P systems for arithmetic operations and factorization, Takayuki Murakawa and Akihiro Fujiwara 
+
+===== Second International Workshop on Advances in Networking and Computing (WANC) =====
+
+==== WANC1====
+  * Chair: Wei Sun
+  * Bounded Model Checking of Concurrent Systems with Unbounded Integer Variables, Hiroyuki Inoue, Tatsuhiro Tsuchiya, and Tohru Kikuno 
+  * Constructing Test Sets for Pair-Wise Testing: A SAT-Based Approach, Toru Nanba, Tatsuhiro Tsuchiya, and Tohru Kikuno 
+
+==== WANC2====
+  * Chair: Shuichi Oikawa
+  * An Input Buffer Architecture for On-Chip Routers, Chu Van Thiem and Shigeru Oyanagi
+  * A Twitter Service for School Event, Yosuke Jimbo, Masaki Kohana, and Shusuke Okamoto 
+
+==== WANC3====
+  * Chair: Katsunobu Imai
+  * On Computing Broadcasting Trees in Wireless Mesh Networks, Chao Peng, Linhua Jiang, Haibin Cai, Shengwei Gao, and Masugi Inoue 
+  * Evaluation of Mobile Agent-Based Service Dissemination Schemes in MANETs, Takeshi Hashimoto, Tomoyuki Ohta, and Yoshiaki Kakuda 
+  * Fault Tolerant Clustering in Dense Wireless Sensor Networks, Akshaye Dhawan, Neal Shukla, Cassandra Chapman, and Stephan Hennion 
+
+==== WANC4====
+  * Chair: Yoshiaki Kakuda
+  *Quantitative Comparison of Survivability Models for Wireless Ad Hoc Networks, Zhipeng Yi and Tadashi Dohi 
+  *Probabilistic Packet Scheduling Scheme for Hybrid Push-Pull P2P Live Streaming Protocols, Bahaa Aldeen Alghazawy and Satoshi Fujita
+
+==== POSTER====
+  * Chair: Koji Nakano
+=== WANC POSTER ===
+  *A Study on Improving Power-Consumption Performance Ratio in GPGPU Computing, Tsubasa Matsumoto, Saneyasu Yamaguchi, and Tota Sakai
+  *A Transferring Protocol with Local Information on an Ad-hoc Sensor Network, Dansaku Nakayama, Naoshi Sakamoto, and Katsunobu Imai
+  *On the Effect of the Order of Test Cases in the Modified Exponential Software Reliability Growth Mode, Kei Okumura, Hiroyuki Okamura and Tadashi Dohi
+  *Fairness Analysis among Modern TCP Congestioin Avoidance Algorithms using Actual TCP Implementation and Actual Network Equipments, Ryo Oura and Saneyasu Yamaguchi
+  *Utilization of a SIMD unit in the OS Kernel, Shogo Saito and Shuichi Oikawa
+  *File Diffusion Time as Function of Peer Speed Distribution in BitTorrent-like Networks with Super-seed Mode, Seiya Shimooka, Junichi Funasaka, and Kenji Ishida
+  *Autonomous Resource Management Scheme Based on Grid Market Equilibrium, Xi Xie and Satoshi Fujita
+
+=== NCSS POSTER ===
+  * The fault tolerant connected sensor cover algorithm for discrete targets, Koji Kawachi and Akihiro Fujiwara
+  * Availability of DMB channels for EV charging, Junghoon Lee, Gyung-Leen Park and Ho-Young Kwak
+  * An Intelligent Database System implemented for E-government, Shu-Hsien Liao and Shao-Ling Lu
+===== Third Workshop on Ultra Performance and Dependable Acceleration Systems (UPDAS) =====
+
+====UPDAS1====
+  * Chair: Yuichiro Shibata
+  * Input Entry Integration for an Auto-Memoization Processor, Ryosuke Oda, Tatsuhiro Yamada, Tomoki Ikegaya, Tomoaki Tsumura, Hiroshi Matsuo, and Yasuhiko Nakashima
+  * A Partitioning Method of Cooperative Caching with Hit Frequency Counters for Many-Core Processors, Naoki Fujieda and Kenji Kise
+
+====UPDAS2====
+  * Chair: Takefumi Miyoshi
+  * Proposal of Auto MPI Expansion Tool for Cell Broadband Engine Cluster, Tetsuya Nakahama, Masahiro Yamada, Masato Yoshimi, and Hideharu Amano
+  * Reconfigurable Android with an FPGA Accelerator for the Future Embedded Devices, Hironori Nakajo, Keisuke Koike, Atsushi Ohta, Kohta Ohshima, and Kaori Fujinami
+
+===== First International Workshop on Challenges on Massively Parallel Processors  (CMPP) =====
+
+==== CMPP1 ====
+  * Chair: Shinichi Yamagiwa
+  * Performance Impact Applying Compression Format to Sparse Matrix on Kernel Polynomial Method Using GPU, Shixun Zhang, Shinichi Yamagiwa, Masahiko Okumura and Seiji Yunoki
+  * Accelerating the Dynamic Programming for the Matrix Chain Product on the GPU, Kazufumi Nishida, Yasuaki Ito, and Koji Nakano
+  * Fast Ellipse Detection Algorithm using Hough Transform on the GPU, Yasuaki Ito, Kouhei Ogawa, and Koji Nakano
+
+==== CMPP2 ====
+  * Chair: Koichi Wada
+  * An Efficient Streaming Star Network for Multi-core Parallel DSP Processor, Jian Wang, Joar Sohl, Andreas Karlsson and Dake Liu
+  * Prototyping GPU-based Cloud System for IODP Core Image Database, Takaaki Nishiyama, Shinichi Yamagiwa, and Toshio Hisamitsu
+  * Improving Stream Buffer Management of Stream-based Computing Platform on GPU, Masahiro Arai, Koichi Wada, and Shinichi Yamagiwa
+
+
+===== First International Workshop on Networking, Computing, Systems, and Software (NCSS) =====
+
+==== NCSS1 ====
+  * Chair: Duhu Man
+  * A Simplified Algorithm for Augmenting Edge-Connectivity by One with Bipartition Constraints, Tadachika Oki, Satoshi Taoka and Toshimasa Watanabe
+  * Robot Mapping Using k-means Clustering of Laser Range Sensor Data, Ankit Ravankar, Yohei Hoshino, Takanori Emaru and Yukinori Kobayashi
+  * Evaluating Memory Size for Energy Efficient Sorting, Cheng-Jen Tang, Hui-Chin He, Miau-Ru Dai and Chi-Cheng Chuang
+
+==== NCSS2 ====
+  * Chair: Md. Nazrul Islam Mondal
+  * Evaluating Energy Efficiency of Data Centers with Generating Cost and Service Demand, Cheng-Jen Tang, Miau-Ru Dai, Hui-Chin He and Chi-Cheng Chuang
+  * Hybrid Automata Theoretic Specification and Verification of CPU-DRP Embedded Systems, Ryo Yanase, Shota Minami and Satoshi Yamane
+  * A Study of Performances Considering Communications on a GPU Cluster, Takahito Kawakami and Shinichi Yamagiwa
+
+==== NCSS3 ====
+  * Chair: Ankit Ravankar
+  * A NPR System for Generating Floral Patterns based on L-System, Yu-Sheng Chen, Jie Shie and Lieu-Hen Chen
+  * Describe Building use L-System and Generate Maze, Jie Shie, Di-Hua Wu and Lieu-Hen Chen
+  * Applying Fuzzy Data Mining for an Application CRM, Wang Chien-Hua and Pang Chin-Tzong
+  * Mining Fuzzy Association Rules Using Data Mining Techniques, Pang Chin-Tzong, Wang Chien-Hua and Chou Meng-Ying
+
+/*
+Exploration and Surveillance in Multi-Robots Networks,
+François Bonnet and Xavier Défago
+
+Probability and Computation,
+Shuji Kijima
+
+Self-stabilization in unstable network environments,
+Toshimitsu Masuzawa, Hirotsugu Kakugawa
+
+Integral transforms that preserve Schur convexity with an application to occupancy problem with collisions,
+Toshio Nakata
+
+Fast Random Walks on Finite Graphs and Graph Topological Information,
+Hirotaka Ono
+
+Distributed Algorithms for Cooperative Mobile Robots: A survey,
+Samia Souissi, Taisuke Izumi, and Koichi Wada
+
+Design and Communication Complexity of Self-stabilizing Protocols Resilient to Byzantine Faults,
+Yukiko Yamauchi
+*/
+
+
+
+
+/*
+
+===== Third International Workshop on Parallel and Distributed Algorithms and Applications (PDAA) =====
+
+
+Privacy Aware Parallel Computation of Skyline Sets Queries from Distributed Databases,
+Mohammad Shamsul Arefin and Yasuhiko Morimoto
+
+Sorting on Skip Chains,
+Ajoy K. Datta, Lawrence L. Larmore, and Stéphane Devismes
+
+Multi-resource Allocation with Unknown Participants,
+Ajoy K. Datta, Lawrence L. Larmore, Stéphane Devismes, François Kawala, and Maria Potop-Butucaru
+
+Coding-Based Contention Forwarding Protocol for Cyber-Physical Systems,
+Cheng-Yi Liu, Yin-Jun Chen, Chi-Hsuan Wang, Chih-Wei Hsu, and Sheng-Tzong Cheng
+
+Asynchronous P systems for arithmetic operations and factorization,
+Takayuki Murakawa and Akihiro Fujiwara
+
+High Performance Symmetric Block Ciphers on CUDA,
+Naoki Nishikawa, Keisuke Iwai, and Takakazu Kurokawa
+
+Multi-GPU Acceleration of Optical Flow Computation in Visual Functional Simulation,
+Junichi Ohmura, Akira Egashira, Shunji Satoh, Takefumi Miyoshi, Hidetsugu Irie, and Tsutomu Yoshinaga
+
+Clock Number Reduction Abstraction on CEGAR Loop Approach to Timed Automaton,
+Kozo Okano, Behzad Bordbar, and Takeshi Nagaoka
+
+An O(n) Time-Complexity Matrix Transpose on Torus Array Processors,
+Abhijeet A. Ravankar and Stanislav G. Sedukhin
+*/
+
+/*
+===== Second International Workshop on Advances in Networking and Computing (WANC) =====
+
+==== WANC Short Papers ====
+
+
+Probabilistic Packet Scheduling Scheme for Hybrid Push-Pull P2P Live Streaming Protocols,
+Bahaa Aldeen Alghazawy and Satoshi Fujita
+
+Fault Tolerant Clustering in Dense Wireless Sensor Networks,
+Akshaye Dhawan, Neal Shukla, Cassandra Chapman, and Stephan Hennion
+
+Evaluation of Mobile Agent-Based Service Dissemination Schemes in MANETs,
+Takeshi Hashimoto, Tomoyuki Ohta, and Yoshiaki Kakuda
+
+Bounded Model Checking of Concurrent Systems with Unbounded Integer Variables,
+Hiroyuki Inoue, Tatsuhiro Tsuchiya, and Tohru Kikuno
+
+A Twitter Service for School Event,
+Yosuke Jimbo, Masaki Kohana, and Shusuke Okamoto
+
+Constructing Test Sets for Pair-Wise Testing: A SAT-Based Approach,
+Toru Nanba, Tatsuhiro Tsuchiya, and Tohru Kikuno
+
+On Computing Broadcasting Trees in Wireless Mesh Networks
+Chao Peng, Linhua Jiang, Haibin Cai, Shengwei Gao, and Masugi Inoue
+
+An Input Buffer Architecture for On-Chip Routers,
+Chu Van Thiem and Shigeru Oyanagi
+
+Quantitative Comparison of Survivability Models for Wireless Ad Hoc Networks,
+Zhipeng Yi and Tadashi Dohi
+
+==== WANC Poster Papers ====
+
+A Study on Improving Power-Consumption Performance Ratio in GPGPU Computing,
+Tsubasa Matsumoto, Saneyasu Yamaguchi, and Tota Sakai
+
+A Transferring Protocol with Local Information on an Ad-hoc Sensor Network,
+Dansaku Nakayama, Naoshi Sakamoto, and Katsunobu Imai
+
+On the Effect of the Order of Test Cases in the Modified Exponential Software Reliability Growth Mode,
+Kei Okumura, Hiroyuki Okamura and Tadashi Dohi
+
+Fairness Analysis among Modern TCP Congestioin Avoidance Algorithms using Actual TCP Implementation and Actual Network Equipments,
+Ryo Oura and Saneyasu Yamaguchi
+
+Utilization of a SIMD unit in the OS Kernel,
+Shogo Saito and Shuichi Oikawa
+
+File Diffusion Time as Function of Peer Speed Distribution in BitTorrent-like Networks with Super-seed Mode,
+Seiya Shimooka, Junichi Funasaka, and Kenji Ishida
+
+Autonomous Resource Management Scheme Based on Grid Market Equilibrium,
+Xi Xie and Satoshi Fujita
+*/
+
+/*
+===== First International Workshop on Challenges on Massively Parallel Processors  (CMPP) =====
+
+Improving Stream Buffer Management of Stream-based Computing Platform on GPU,
+Masahiro Arai, Koichi Wada, and Shinichi Yamagiwa
+
+Fast Ellipse Detection Algorithm using Hough Transform on the GPU,
+Yasuaki Ito, Kouhei Ogawa, and Koji Nakano
+
+Accelerating the Dynamic Programming for the Matrix Chain Product on the GPU,
+Kazufumi Nishida, Yasuaki Ito, and Koji Nakano
+
+Prototyping GPU-based Cloud System for IODP Core Image Database,
+Takaaki Nishiyama, Shinichi Yamagiwa, and Toshio Hisamitsu
+
+An Efficient Streaming Star Network for Multi-core Parallel DSP Processor,
+Jian Wang, Joar Sohl, Andreas Karlsson and Dake Liu
+
+Performance Impact Applying Compression Format to Sparse Matrix on Kernel Polynomial Method Using GPU,
+Shixun Zhang, Shinichi Yamagiwa, Masahiko Okumura and Seiji Yunoki
+
+*/

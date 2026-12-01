@@ -1,0 +1,108 @@
+
+{{:shurijyo.jpg?200 |}}
+
+====== ICNC'12 ======
+**The Third International Conference on Networking and Computing**
+
+**Okinawa, Japan, December 5-7, 2012**
+
+http://www.ic-nc.org/
+
+
+Technically Cosponsored by [[http://www.ieice.org/iss/cpsy/jpn/|IEICE Technical Committee on Computer Systems]].
+
+===== Venue =====
+The conference will be held at Tiruru　(Okinawa Gender Equality Center) in Naha City, Okinawa Prefecture, Japan.
+Please see [[Venue]] for the details.
+
+
+===== Introduction =====
+
+International Conference on Networking and Computing will serve as a forum for scientists and engineers of academy and industry around the world to exchange and discuss the latest research findings in all aspects of networking and computing including parallel and distributed systems, architectures, and applications. In addition to technical sessions consisting of contributed papers, the conference will include invited presentations, a poster session, tutorials, and workshops. We believe that participants will get new ideas and research results of networking and computing. Following ICNC'10 in Hiroshima, ICNC'11 in Osaka, the Third International Conference on Networking and Computing will be held in Okinawa from December 5-7, 2012. 
+
+Okinawa is one of Japan's southern prefectures, which consists of hundreds of the Ryukyu Islands in a chain over 1,000 kilometers long extending southwest from Japan's main island to Taiwan. Unlike other parts of Japan, Okinawa has unique culture influenced by China. In particular, foods, textile, architectural structure　vary from traditional Japanese. Okinawa has a UNESCO Word Heritage site called "Gusuku Sites and Related Properties of the Kingdom of Ryukyu." Please see [[http://www.visitokinawa.jp/|Okinawa Tourist Information]] for the details of Okinawa tourism.
+
+===== Scope and Interests =====
+The conference invites papers on all aspects of parallel and distributed computing and networking, and their applications. Topics of interest include, but are not limited to: 
+
+Track1: Algorithms and Applications
+  * Randomized algorithms and probabilistic methods
+  * Scientific computing and numeric algorithms
+  * Approximation and optimization algorithms
+  * Image processing and computer graphics
+  * Dependable computing and reliability
+  * Data mining and information retrieval
+  * Real-time systems and applications
+  * Parallel and distributed algorithms
+  * Intelligent systems and computing
+  * Green computing and networking
+  * Stochastic modeling and analysis
+  * Software and system verification
+  * Wired and wireless networking
+  * Performance evaluation
+
+Track 2:Architecture and Computer System
+  * Parallel systems and architectures
+  * Embedded systems
+  * Dependable systems
+  * Reconfigurable systems
+  * Application specific systems
+  * Network-on-chip
+  * Parallel/High-performance computing
+  * CUDA/GPGPU
+  * Cluster computing
+  * Storage systems
+
+Track 3: Networking and Grid
+  * Interconnection networks
+  * Ubiquitous computing systems
+  * Grid computing systems
+  * Resource allocation and management
+  * Cloud computing
+  * P2P networks
+  * Content delivery networks
+  * Wireless networks and mobile computing
+  * Ad-hoc and sensor networks
+  * Optical networks
+  * Access control and authorization
+  * Security protocols
+  * Cognitive Computing and Networking
+  * Opportunist Spectrum Allocation and Sensing
+  * QoS and Multimedia Computing
+  * Green Communications and Networking
+  * Vehicle Communications
+  * Network Architecture 
+  * Network Algorithms and Performance Evaluation
+  * Future Internet and Internet of Things
+
+Track 4: Software and Middleware
+  * Distributed data and knowledge based systems
+  * Internet computing
+  * Web services
+  * Information Filtering and Recommendation
+  * Information Fusion
+  * Geographic Information System
+  * Agent technologies
+  * Programming languages
+  * Operating systems
+  * Software tools and environments
+  * Component-based and Technology
+  * Simulation and visualization
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg|}}
+
+===== Paper Submission =====
+
+Papers reporting original and unpublished research results and experience are solicited. Papers will be selected based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the conference proceedings and they are required to assign copyright to IEEE.  Submissions imply the willingness of at least one author to register, attend the conference, and present the paper. Please see [[Submission]] for the details. 
+
+===== Important Dates =====
+ Please see [[schedule|Schedule]].
+===== Inquiry =====
+Please do not hesitate to write to icnc12@ic-nc.org
+
+{{ :eastasia.jpg |}}
+
+{{like>}}

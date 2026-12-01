@@ -1,0 +1,69 @@
+======WICS'14======
+
+** 1st International Workshop on Information and Communication Security **
+
+To be held in conjunction with [[start|CANDAR'14]], Shizuoka, Japan, December 10-12, 2014.
+
+The main goal of this workshop is to provide a timely forum for the
+exchange and dissemination of new ideas, techniques and research in
+the field of information and communication security.
+
+===== Topics of interest include, but are not limited to =====
+  * Authentication
+  * Block and Stream Ciphers
+  * Biometrics
+  * Cryptanalysis
+  * Cryptographic Protocols
+  * Digital Signatures
+  * Efficient Implementations
+  * Hash Functions
+  * Network Security
+  * Privacy Enhancement
+  * Public Key Cryptosystems
+  * System Security
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== WICS Keynote =====
+  * Speaker: **Katsuyuki Takashima** (Mitsubishi Electric)
+  * Title: **Recent Progress on Functional Encryption**
+  * Please see [[Invited Talks#WICS Keynote]].
+
+===== Special Issue =====
+We plan to publish extended versions of selected papers from CANDAR'14 main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+
+===== Organizing Committee =====
+==== Workshop co-chairs ====
+  * Toru Nakanishi (Hiroshima University, Japan)
+  * Yasuyuki Nogami (Okayama University, Japan)
+
+====Program Committee====
+  * Chen-Mou	Cheng (Kyushu University)
+  * Koji	Chida (NTT)
+  * Shoichi	Hirose (University of Fukui)
+  * Kengo	Iokibe (Okayama University)
+  * 	Keiichi	Iwamura (Tokyo University of Science)
+  * Sumio	Morioka (NEC Europe)
+  * Satoshi	Obana (Hosei University)
+  * Toshihiro	Ohigashi (Hiroshima University)
+  * Katsuyuki	Okeya (Hitachi)
+  * Yumi	Sakemi (Fujitsu Laboratories)
+  * Yoshiaki	Shiraishi (Kobe University)
+  * Masaaki	Shirase (Future University Hakodate)
+  * Masakazu	Soshi (Hiroshima City University)
+  * Satoshi	Uehara (University of Kitakyushu)
+  *Lihua	Wang (NICT)

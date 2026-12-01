@@ -1,0 +1,96 @@
+
+[[start|{{ hiroshima.png?480 |ICNC'10}}]]
+/*
+{{ icnc.png?480 |ICNC'10}}
+{{hiroshima2.png?480|Hiroshima}}
+*/
+====== ICNC'10 ======
+**The First International Conference on Networking and Computing**
+
+**Higashi Hiroshima, Japan, November 17-19, 2010**
+
+http://www.icnc.info/
+
+=====Introduction=====
+The second decade of the 21st century is the beginning of golden age of parallel and distributed systems and computing. For example, parallel processing systems such as multicore processors and GPUs are supplied at a reasonably low cost. Also, the cloud computing offers various service though the high-bandwidth Internet infrastructure. We are now facing a paradigm shift by these new networking and computing environments.
+
+International Conference on Networking and Computing will serve as a forum for scientists and engineers of academy and industry around the world to exchange and discuss the latest research findings in all aspects of networking and computing including parallel and distributed systems, architectures, and applications. In addition to technical sessions consisting of contributed papers, the conference will include invited presentations, a poster session, tutorials, and workshops. We believe that participants will get new ideas and research results of networking and computing.
+
+The First International Conference on Networking and Computing will be held at Hiroshima University from November 17-19, 2010. Hiroshima has two world heritage sites, Itsukushima Shrine and Atomic Bomb Dorm. The mid November is the best season to visit Itsukushima Shrine. The visitors can enjoy autumn leaves and autumn colors around the Shrine.
+
+=====Scope and Interests=====
+The conference invites papers on all aspects of parallel and
+distributed computing and networking, and their applications. Topics
+of interest include, but are not limited to:
+
+1. Algorithms and Applications
+  * Parallel/distributed algorithms
+  * Hardware algorithms
+  * Data mining and web mining algorithms
+  * Image processing and computer graphics
+  * Network routing and communication algorithms
+  * Bioinformatics
+  * Intelligent computing and neural networks
+  * Privacy preserving computation
+  * Applied cryptography
+  * Database security
+  * Security protocols
+
+2. Computer Systems
+  * Parallel/distributed architectures 
+  * Cluster computing
+  * Grid computing systems
+  * Cloud computing
+  * Multicore computing
+  * CUDA/GPGPU
+  * PVM/MPI
+  * Supercomputing
+  * Heterogeneous and multimedia systems
+  * High-performance scientific computing
+  * FPGA and reconfigurable architecture
+  * RFID
+  * Embedded systems
+
+3. Network and Communication  
+  * Interconnection networks 
+  * Distributed data and knowledge based systems
+  * Distributed system/network security
+  * Reliability and fault-tolerance
+  * Trusted systems
+  * Ubiquitous computing systems
+  * P2P networks
+  * Content delivery networks
+  * Wireless networks and mobile computing
+  * Ad-hoc and sensor networks
+  * Optical networks
+  * Access control and authorization
+
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and archived to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are arranged for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecs_cps_publish_only.jpg|}}
+
+===== Paper Submission =====
+====Submission to ICNC main conference====
+Papers reporting original and unpublished research results and experience are solicited. Papers will be selected based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the conference proceedings.  Submissions imply the willingness of at least one author to register, attend the conference, and present the paper. Please see [[Submission]] for the details.
+
+====Submission to Workshop papers====
+We have five workshops held conjunction with ICNC 10. Submission due is on July 10 or later. Please see [[Workshops]] for the details.
+
+===== Important Dates =====
+  * **Workshop proposal due**: <del>May 10, 2010</del>
+  * **ICNC10 Paper submission due**: <del>June 28, 2010</del> (Closed)
+  * **Workshops paper submission due**: July 2010 (See [[workshops|Workshops]] for the details)
+  * **Author notification**: August 15, 2010
+  * **Tutorial proposal due**: September 1, 2010
+  * **PDF eXpress available for use**: August 27, 2010
+  * **Camera-ready version due**: September 10, 2010
+  * **Author registration due**: September 15, 2010
+  * **Conference**: November 17-19, 2010
+
+===== Inquiry =====
+Please do not hesitate to write to icnc11@icnc.info
+
+[[http://www.hiroshima-u.ac.jp/|{{:hirohsima-u.jpg|Hiroshima University}}]]
+

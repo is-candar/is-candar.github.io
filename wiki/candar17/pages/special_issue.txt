@@ -1,0 +1,14 @@
+====== Special Issue ======
+
+We plan to publish extended versions of selected papers from CANDAR main symposium and workshops in **IEICE Transactions on Information and Systems**([[http://search.ieice.org/bin/index.php?category=D&lang=E&curr=1|IEICE-ED]]) and in **International Journal of Networking and Computing**(http://ijnc.org/). Papers submitted to these special issues must have significant additional materials and improvements over CANDAR papers.
+
+
+===== IEICE Special Section on Parallel and Distributed Computing and Networking  =====
+We plan to publish the extended version of CANDAR main symposium and workshop papers in IEICE Special Section  on Parallel and Distributed Computing and Networking. 
+
+===== IJNC Special Issue on CANDAR'17  =====
+Special Issue on Selected Papers from CANDAR'17
+
+Authors of CANDAR　symposium are invited to submit the extended version of main conference and workshop papers. Submitted papers are reviewed, and accepted papers will be published in July 2018 issue of IJNC. The details of submission instruction will be sent to authors of selected papers.
+
+The IJNC (International Journal of Networking and Computing) is a biannual journal that publishes peer-reviewed articles in all areas of networking and computing. It has both print and online versions. The papers in IJNC are indexed in several services including DBLP Computer Science Bibliography, Google Scholar, Arnetminer, J-DreamII, and J-GLOBAL. 

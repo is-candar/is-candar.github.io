@@ -1,0 +1,59 @@
+====== WANC'16 ======
+
+**7th International Workshop on Advances in Networking and Computing**
+
+To be held in conjunction with [[start|CANDAR'16]], Hiroshima, Japan, November 22-25, 2016
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in all fields of networking and computing.
+In particular, ** we expect submissions based on research done by students**.
+
+
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+
+
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== Special Issue =====
+
+We plan to publish extended versions of selected papers from CANDAR main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+
+==== Workshop co-chairs ====
+  * Shuichi	Ichikawa (Toyohashi University of Technology)
+  * Takashi	Yokota (Utsunomiya University)
+
+==== Program Committee====
+  * Urska Cvek       (Louisiana State University in Shreveport)
+  * Naoki	Fujieda	(Toyohashi University of Technology)
+  * Masahiro	Fujii	(Utsunomiya University)
+  * Hiroshi	Fujiwara	(Shinshu University)
+  * Michihiro	Horie	(IBM Research - Tokyo)
+  * Keisuke	Iwai (National Defense Academy)
+  * Yoshiaki	Katayama	(Nagoya Institute of Technology)
+  * Ryotaro	Kobayashi	(Toyohashi University of Technology)
+  * Michihiro	Koibuchi	(National Institute of Informatics)
+  * Yasuyuki	Miura	(Shonan Institute of Technology)
+  * Yuichi	Miyaji	(Toyohashi university of technology)
+  * Takeshi	Ohkawa	(Utsunomiya University)
+  * Ren	Ohmura	(Toyohashi University of Technology)
+  * Kanemitsu	Ootsu	(Utsunomiya University)
+  * Hiroyuki	Sato	(The University of Tokyo)
+  * Hiroyuki	Sato	(Iwate Prefectural University)
+  * Shimpei	Sato	(Tokyo Institute of Technology)
+  * Ryota	Shioya	(Nagoya University)
+  * Shigeaki	Tagashira (Kansai University)
+  * Shinya	Takamaeda-Yamazaki	(Nara Institute of Science and Technology)
+  * Marjan  Trutschl (Louisiana State University in Shreveport)
+  * Tomoaki	Tsumura	(Nagoya Institute of Technology)
+  * Minoru	Uehara	(Toyo University)
+  * Masato	Yoshimi	(University of Electro-Communications)
+  * TBA
+  * [1],[2] Different persons of the same spelling
+

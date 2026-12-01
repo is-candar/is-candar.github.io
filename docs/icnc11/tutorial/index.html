@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutorials [ICNC&#x27;11]</title>
+<link rel="canonical" href="https://is-candar.org/icnc11/tutorial/">
+<link rel="stylesheet" href="/assets/style.css">
+<style>:root{--side-bg:#FDEADA;--side-fg:#202020}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--side-bg:color-mix(in srgb, #FDEADA 14%, #1d2024);--side-fg:inherit}}:root[data-theme="dark"]{--side-bg:color-mix(in srgb, #FDEADA 14%, #1d2024);--side-fg:inherit}</style>
+</head>
+<body>
+<header class="site"><a href="/icnc11/" class="brand">ICNC&#x27;11</a>
+<span class="sub">International Symposium on Computing and Networking</span>
+<button class="navtoggle" onclick="document.body.classList.toggle('navopen')" aria-label="Menu">&#9776;</button></header>
+<div class="banner">This is the archived website of ICNC&#x27;11. For the latest CANDAR, visit <a href="/">the CANDAR home page</a>.</div>
+<div class="wrap">
+<nav class="side"><p><a href="/icnc11/_media/icnc_blue.png" class="media"><img src="/icnc11/_media/icnc_blue.png" alt="ICNC" title="ICNC" class="mediaright" loading="lazy"></a></p>
+<ul><li><a href="/icnc11/">Home</a></li><li><a href="/icnc11/best_papers/">Best Papers</a></li><li><a href="/icnc11/registration/">Registration</a></li><li><a href="/icnc11/program/">Program</a></li><li><a href="/icnc11/workshops/">Workshops</a></li><li><a href="/icnc11/keynote/">Keynote</a></li><li><a href="/icnc11/tutorial/">Tutorial</a></li><li><a href="/icnc11/industrial_exhibition/">Industrial Exhibition</a></li><li><a href="/icnc11/special_issue/">Special Issue</a></li><li><a href="/icnc11/organizations/">Organizations</a></li><li><a href="/icnc11/committees/">Committees</a></li><li><a href="/icnc11/venue/">Venue</a></li><li><a href="/icnc11/access/">Access</a></li><li><a href="/icnc11/accommodation/">Accommodation</a></li><li><a href="/icnc11/links/">Links</a></li><li><a href="/icnc11/about_osaka/">About Osaka</a></li><li><a href="/icnc11/conference_archive/">Conference Archive</a></li></ul>
+<p><a href="http://www.ieice.org/eng/" class="ext" target="_blank" rel="noopener">IEICE</a> Technical Committee on Computer Systems</p>
+<p><a href="http://www.ieice.org/eng/" class="ext" target="_blank" rel="noopener"><a href="/icnc11/_media/ieice.png" class="media"><img src="/icnc11/_media/ieice.png" alt="IEICE" title="IEICE" loading="lazy"></a></a></p></nav>
+<main><h1 id="tutorials">Tutorials</h1>
+<h2 id="chair">Chair</h2>
+<p><strong> Shinichi Yamagiwa </strong> (Kochi University of Technology)</p>
+<h2 id="tutorial_1">Tutorial 1</h2>
+<p>Title: <strong> TSUBAME2.0: A Petascale GPU-accelerated Supercomputer </strong></p>
+<p>Speaker : <strong>Toshio Endo</strong> (Tokyo Institute of Technology, Japan)</p>
+<p>Abstract: General-purpose graphics processing unit (GPGPU) computing technology is becoming attractive and popular because of its superior power-performance ratio. By using this technology, Tokyo Institute of Technology has installed a new petascale supercomputer, called TSUBAME2.0 in November 2010. This system includes 4,224 NVIDIA Tesla M2050 GPUs distributed over 1,408 computing nodes, and enjoys peak performance of 2.4 Petaflops, which became No.4 supercomputer in the world as of 2010. While users can utilize this system as a large Linux cluster by running CPU parallel programs, they can largely accelerate the performance with GPGPU technology. The area of accelerated applications on TSUBAME2.0 includes weather simulation, earthquake simulation, molecular dynamics application and DNA analysis, etc. TSUBAME2.0 also adopts other technologies to achieve “green” petascale supercomputer that accommodates real large scale applications, including 7PB shared storage, solid state drives (SSD) as local storage, and modular cooling system racks.</p>
+<h2 id="tutorial_2">Tutorial 2</h2>
+<p>Title: <strong> Invitation to OpenCL</strong></p>
+<p>Speaker : <strong>Pablo Lamilla Alvarez</strong> (Kochi University of Technology, Japan)</p>
+<p>Abstract: The recent advancement in GPU technology has attracted researchers who need intensive computing to the GPU-based computing (GPGPU) field because of its high and inexpensive performance. However, GPGPU programming platforms are traditionally vendor- or hardware-specific, which complicate the access to the computer power of heterogeneous processors from a single host. The recently released OpenCL is expected to become a standard for massively parallel heterogeneous processors. This tutorial introduces the OpenCL, explaining the characteristics of the environment and describing in detail the basic structure of OpenCL program. The tutorial also presents and evaluates various techniques to improve the performance of OpenCL applications.</p>
+<h2 id="tutorial_3">Tutorial 3</h2>
+<p>Title: <strong> All about RICC: RIKEN Integrated Cluster of Clusters </strong></p>
+<p>Speaker: <strong>Maho Nakata</strong> (RIKEN, Japan)</p>
+<p>Abstract: This is an introduction to RIKEN's supercomputer RICC (RIKEN
+Integrated Cluster of Clusters) that has been in operation since
+August 2009. Its total performance is 93.3TFlops, which was
+ranked 40th in the top 500 supercomputers, and was the fastest PC
+cluster system in August 2009. One of the motivations for RICC
+was to create an environment for programmers to develop software for
+the next generation's supercomputer systems that may be massively
+parallelized using GPUs. RICC can run computational jobs on 8192
+cores. This number can be increased with GPU accelerators.  This super
+parallel PC clusters consists of 1024 nodes where each node contains 8
+cores, 12G bytes memory, and 500G bytes of storage.  These cores are
+interconnected via InfiniBand.</p>
+<h2 id="tutorial_4">Tutorial 4</h2>
+<p>Title: <strong> Virtualized Development and Testing of Embedded Cluster Computing </strong></p>
+<p>Speaker :<strong>Ian Vince McLoughlin</strong>　(Nanyang Technological University, Singapore)</p>
+<p>Abstract: Embedded cluster computing is a growing and interesting field that may significantly increase in importance within the next decade.  It is the intersection of distributed or parallel computing with embedded systems; usually characterised by small, inexpensive and low power compute elements. It is one of the driving technologies behind terms such as ubiquitous and pervasive computing, ambient intelligence and computing everywhere.</p>
+<p>In thus tutorial, we consider the development of such systems,in particular embedded Beowulf-style clusters: collections of asynchronous embedded computers running the Linux operating system. We look at the development difficulties in building these with reference to one of the earliest examples of such systems, using ARM processors, built for fault-tolerant low-power computing in space. We consider the issues faced by software and hardware teams during prototyping, development, testing, integration and validation of these types of systems. The QEMU dynamic code translation emulator will then be introduced as a useful tool in the development of embedded clusters, with real-world examples given of its use and performance analysis.</p></main>
+</div>
+<footer>&copy; CANDAR &middot; <a href="/conference_archive/">Conference Archive</a></footer>
+</body>
+</html>

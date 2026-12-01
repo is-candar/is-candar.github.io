@@ -1,0 +1,24 @@
+
+[[start|{{ :icnc_blue.png?240 |ICNC}}]]
+
+  * [[start|Home]]
+  * [[Venue]]
+  * [[Schedule]]
+  * [[Program]]
+  * [[Best Papers]]
+  * [[Workshops]]
+  * [[Invited Talks]]
+  * [[Organization]]
+  * [[Committee]]
+  * [[Registration]]
+  * [[Travel to Okinawa]]
+  * [[Okinawa Tourist Spots]]
+  * [[Accommodation]]
+  * [[Special Issue]]
+  * [[Visa]]
+  * [[Links]]
+  * [[Conference Archive]]
+
+/*
+  * [[Author Resources]]
+*/

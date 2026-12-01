@@ -1,0 +1,34 @@
+====== Submission Instruction ======
+
+(This page provides instruction for CANDAR main symposium. Please see [[workshops|Workshops]] for the details of workshop paper submission)
+
+Prospective authors are encouraged to submit the plain text of the abstract and the PDF of the paper through [[http://www.easychair.org/conferences/?conf=candar2013|EasyChair]]. If you do not have an EasyChair account, you must create it first.
+
+**The plain text of the abstract** must be submitted by **[[submission|the abstract submission due]]**.
+After that, **the PDF of the paper** must be submitted by **[[submission|the paper submission due]]**.
+Also, the authors can submit both the abstract and the paper at the same time by the abstract submission due.
+The reviewers of papers will be selected based on the submitted abstracts.
+
+For paper submission, you need to login EasyChair as an **author**, choose **new submission** menu, select **one of the four tracks**, and then click **Continue** button.
+We accept two types of submissions: **Long Papers** (8-10 pages) and **Regular Papers** (5-7 pages).
+When the authors submit the abstracts but want to submit the papers later, they should select **Abstract Only** check box and submit **the plain text of the abstract**. Once the authors submit the abstract by the workshop abstract submission due, they can upload/update the paper anytime before the paper submission due.
+
+===== Review as workshop papers =====
+We plan to review **papers rejected by CANDAR main symposium** as workshop papers. For this purpose, we use **topics** option of **EasyChair** to select the authors' preference. Such papers will be reviewed by workshop organizers and the notification will be sent by the workshop notification date.
+
+For example, if authors of a paper submitted to the CANDAR main conference want to be considered as a workshop regular paper in case of rejection, they must select "**Workshop Regular**" as a topic. Authors can select following options:
+  * [[workshops|Workshop]] Regular (5-7 pages)
+  * [[workshops|Workshop]] Poster (3-4 pages)
+  * [[wanc13|WANC]] Short (4-5 pages)
+  * [[wanc13|WANC]] Poster (2-3 pages)
+Author can select multiple options. Please see [[workshops|Workshops]] for the details of workshops. "Workshop Regular" and "Workshop Poster" correspond to those of PDAA, BIR, CSA, ASON, and AFCA workshops. Papers rejected by the CANDAR main conference will be reviewed for selected options. Note that it is not necessary to submit papers to workshops. Papers will be automatically redirected to workshop organizers in case of rejection. Also, selection of this option never affects the decision of accept/rejection for CANDAR main symposium. If papers submitted to CANDAR'13 are accepted as workshop papers, they must be revised to meet the page limitation.
+
+Since [[ncss13|NCSS]] workshop is not peer-reviewed and the camera-ready final version must be submitted, rejected papers are not redirected. Authors should resubmit the paper if they want to present it at NCSS workshop.
+
+===== Page Limitation =====
+**Long papers** and **Regular papers** must be **8-10 pages** and **5-7 pages**
+using IEEE two-column format, respectively.
+Papers submitted as long papers may be accepted as regular papers.
+Submissions imply the willingness of at least one author to register, attend the symposium, and present the paper.
+  * Submission site:[[http://www.easychair.org/conferences/?conf=candar2013|EasyChair]] 
+  * Paper format:[[http://www.ieee.org/web/publications/pubservices/confpub/AuthorTools/conferenceTemplates.html|Manuscript Templates for Conference Proceedings]]

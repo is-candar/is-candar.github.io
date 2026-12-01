@@ -1,0 +1,102 @@
+/*
+Note: Due to the power maintenance, this web server will be down from August 27 (SAT) 17:00 JST to August 28 (SUN) 19:00 JST.
+*/
+
+[[start|{{ osaka.png?480 |ICNC'11}}]]
+
+====== ICNC'11 ======
+**The Second International Conference on Networking and Computing**
+
+**Osaka, Japan, November 30 -- December 2, 2011**
+
+http://www.icnc.info/
+
+Technically Cosponsored by [[http://www.ieice.org/eng/|IEICE]] Technical Committee on Computer Systems
+
+In cooperation with Graduate School of Information Science and Technology, Osaka University
+===== Introduction =====
+
+International Conference on Networking and Computing (ICNC) will serve as a forum for scientists and engineers of academy and industry around the world to exchange and discuss the latest research findings in all aspects of networking and computing including parallel and distributed systems, architectures, and applications. In addition to technical sessions consisting of contributed papers, the conference will include invited presentations, a poster session, tutorials, and workshops. We believe that participants will get new ideas and research results of networking and computing. Following ICNC'10 in Hiroshima, the Second International Conference on Networking and Computing will be held in Osaka from November 30-December 2, 2011. 
+
+Osaka is the second largest city in Japan. Its metropolitan area is highly ranked in the world, with nearly 18 million people. The tourist attractions include: Osaka Aquarium Kaiyukan (famous for the world's second-largest aquarium tank), Universal Studios Japan, Osaka Castle Park, Shitennō-ji(the oldest buddhist temple in Japan, established in 593 AD), etc. Also, other famous tourist cities, Kyoto, Nara, and Kobe are only 30-minute distance by local train.
+===== Scope and Interests =====
+The conference invites papers on all aspects of parallel and distributed computing and networking, and their applications. Topics of interest include, but are not limited to: 
+
+Track1: Algorithms and Applications
+  * Parallel/distributed algorithms
+  * Network algorithms
+  * Hardware algorithms
+  * Data mining and web mining algorithms
+  * Image processing and computer graphics
+  * Network routing and communication algorithms
+  * Bioinformatics
+  * Intelligent computing and neural networks
+  * Reliability and fault-tolerance
+  * Trusted systems
+  * Database security
+
+Track 2:Architecture and Computer System
+  * Parallel systems and architectures
+  * Embedded systems
+  * Dependable systems
+  * Reconfigurable systems
+  * Application specific systems
+  * Network-on-chip
+  * Parallel/High-performance computing
+  * CUDA/GPGPU
+  * Cluster computing
+  * Storage systems
+
+Track 3: Networking and Grid
+  * Interconnection networks
+  * Ubiquitous computing systems
+  * Grid computing systems
+  * Resource allocation and management
+  * Cloud computing
+  * P2P networks
+  * Content delivery networks
+  * Wireless networks and mobile computing
+  * Ad-hoc and sensor networks
+  * Optical networks
+  * Access control and authorization
+  * Security protocols
+
+Track 4: Software and Middleware
+  * Distributed data and knowledge based systems
+  * Formal methods and programming languages
+  * Internet computing
+  * Agent technologies
+  * Operating systems
+  * Software tools and environments
+  * Parallelizing compilers
+  * Web services
+  * Component-based and Technology
+  * Simulation and visualization
+
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and archived to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are arranged for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecs_cps_publish_only.jpg|}}
+
+===== Paper Submission =====
+
+====Submission to ICNC main conference====
+Papers reporting original and unpublished research results and experience are solicited. Papers will be selected based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the conference proceedings and they are required to assign copyright to IEEE.  Submissions imply the willingness of at least one author to register, attend the conference, and present the paper. Please see [[Submission]] for the details.
+
+====Submission to Workshops ====
+We have five workshops held conjunction with ICNC 11. Submission due is on July 10 or later. Please see [[Workshops]] for the details.
+
+===== Important Dates =====
+  * **Workshop proposal due**: <del>May 30, 2011</del> (closed)
+  * **ICNC11 Paper submission due**: <del> July 4, 2011 </del> (closed)
+  * **Workshops paper submission due**: <del> August 3, 2011 </del>(closed) (See [[workshops|Workshops]] for the details)
+  * **Author notification**: <del> August 20, 2011 </del>
+  * **Final Manuscript Due **: <del> September 9, 2011 </del>
+  * **Paper Author registration due**: <del> September 15, 2011 </del>
+  * ** [[ncss|NCSS workshop]] paper submission due**: <del> October 25, 2011</del> (closed)
+  * **Advance registration due**: October 30, 2011
+  * **Conference**: November 30-December 2, 2011
+
+===== Inquiry =====
+Please do not hesitate to write to icnc11@icnc.info

@@ -1,0 +1,38 @@
+====== Best/Outstanding Papers ======
+
+=====CANDAR Best Paper=====
+  * Ryuta Kawano, Hiroshi Nakahara, Ikki Fujiwara, Hiroki Matsutani, Michihiro Koibuchi, Hideharu Amano, Koibuchi and Hideharu, LOREN: A Scalable Routing Method for Layout-Conscious Random Topologies
+
+=====CANDAR Outstanding Papers=====
+  * Shinya Okumura, Koichiro Akiyama, Tsuyoshi Takagi, An Estimate of the Complexity of the Section Finding Problem on Algebraic Surfaces
+  * Takuma Nakajima, Masato Yoshimi, Celimuge Wu, Tsutomu Yoshinaga, A Light-Weight Content Distribution Scheme for Cooperative Caching in Telco-CDNs
+  * Sho Sasaki, Yuichi Miyaji, Hideyuki Uehara, Formulation of Energy Consumption in WSNs with Progress-Based Nearest Forwarding Policy
+  * Yuichi Tsujita, Atsushi Hori, Toyohisa Kameyama, Yutaka Ishikawa, Topology-Aware Data Aggregation for High Performance Collective MPI-IO on a Multi-Core Cluster System
+  * Naoto Yanai, On the Tightness of Deterministic Identity-Based Signatures
+
+=====Workshop Best Poster Paper=====
+  * Takao Namiki, Ken Saito, Zeta Function of a Class of Subshifts of Dyck Shift
+
+=====AFCA Best Paper=====
+  * Masato Takei, On limiting Measures for a Class of One-Dimensional Linear Cellular Automata
+
+=====ASON Best Paper =====
+  * Hiro Onishi, Takuya Asaka, Performance Evaluation of Participatory Sensing Scheme using Delay Tolerant Networking
+
+=====  CSA Best Paper =====
+  * Takuji Mitsuishi, Takahiro Kaneda, Sunao Torii, Hideharu Amano, Implementing Breadth-First Search on a Compact Supercomputer Suiren
+
+===== GCA Best Paper =====
+  * Vernon Rego, Janche Sang, Chansu Yu, A Fast Hybrid Approach for Stream Compaction on GPUs
+
+=====  LHAM Best Paper =====
+  * Huan Zhou and José Gracia, Towards performance portability through locality-awareness for applications using one-sided communication primitives
+
+===== PDAA Best Paper =====
+  * Naoaki Harada, Naoyuki Matsumoto, Koji Nakano, Yasuaki Ito, A Hardware Sorter for Almost Sorted Sequences, with FPGA Implementations
+
+===== WICS Best	Paper =====
+  * Asraf Akhimullah, Shoichi Hirose, Lightweight Hashing Using Lesamnta-LW Compression Function Mode and MDP Domain Extension
+
+===== WANC Best Paper ===== 
+  * Guan-Shen Fang, Sayaka Kamei, Satoshi Fujita, Automatic Generation of Temporal Feature Vectors with Application to Tourism Recommender Systems

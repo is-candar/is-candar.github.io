@@ -1,0 +1,79 @@
+====== 3rd International Workshop on Advances in Networking and Computing (WANC)======
+to be held in conjunction with [[http://www.ic-nc.org|ICNC'12]], Okinawa, Japan, December 5-7, 2012
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in all fields of networking and computing.
+In particular, ** we expect submissions based on research done by students**.
+
+===== Submission Instruction =====
+Prospective authors are encouraged to submit an electronic version of an original, unpublished  manuscript in PDF using [[http://www.easychair.org/conferences/?conf=icnc2012|EasyChair]] by **August 20, 2012**. If you do not have an EasyChair account, you must create it first. 
+For paper submission, you need to login EasyChair as an “author”, choose “new submission” menu, select track “WANC”, and then press “Continue” button.
+We accept two types of submissions: **Short Papers and Poster Papers**.
+Submissions should include abstract, key words, the e-mail address of  the corresponding author.
+**Short papers and Poster papers must be 4-5 pages and 2-3 pages
+using IEEE two-column format, respectively**.
+Papers submitted as short papers may be accepted as poster papers.
+Submissions imply the willingness of at least one author to register, attend the workshop, and present the paper.
+  * Submission site:[[http://www.easychair.org/conferences/?conf=icnc2012|EasyChair]] 
+  * Paper format:[[http://www.ieee.org/web/publications/pubservices/confpub/AuthorTools/conferenceTemplates.html|Manuscript Templates for Conference Proceedings]]
+
+===== Publication =====
+Accepted and presented papers will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+===== Special Issues =====
+
+We plan to publish full versions of selected papers from WANC'11 in **International Journal of Networking and Computing**([[http://ijnc.org/]]).
+Papers submitted to these special issues must have significant additional materials and improvement over WANC'12 papers. 
+
+===== Important Dates =====
+   * Submission:  <del> August 1, 2012 </del> August 20, 2012 (extended)
+   * Notification of paper acceptance: <del> September 1, 2012</del> September 10, 2012
+   * Submission of camera-ready papers: September 21, 2012
+
+===== Organizers =====
+   * Workshop chair
+     * Shuichi Ichikawa (Toyohashi University of Technology, Japan)
+   * Program Committee
+     * Fumihiko Ino (Osaka University, Japan)
+     * Yasushi Inoguchi (JAIST, Japan)
+     * Hiroaki	Inoue (NEC, Japan)
+     * Keisuke	Iwai (National Defense Academy, Japan)
+     * Yoshiaki Katayama (Nagoya Institute of Technology, Japan)
+     * Ryotaro	Kobayashi (Toyohashi University of Technology, Japan)
+     * Michihiro Koibuchi (National Institute of Informatics)
+     * Takefumi	Miyoshi (E-trees Japan Inc., Japan)
+     * Hironori	Nakajo (Tokyo University of Agriculture and Technology, Japan)
+     * Takeshi	Ohkawa (Utsunomiya University, Japan)
+     * Ren Ohmura (Toyohashi University of Technology, Japan)
+     * Hiroyuki	Sato (University of Tokyo, Japan)
+     * Shigeaki	Tagashira (Kansai University, Japan)
+     * Tomoaki Tsumura (Nagoya Institute of Technology, Japan)
+     * Hideyuki Uehara (Toyohashi University of Technology, Japan)
+     * Kyoji Umemura (Toyohashi University of Technology, Japan)
+     * Masahiro	Watanabe (Fujitsu, Japan)
+     * Takashi	Yokota (Utsunomiya University, Japan)
+
+===== Contact =====
+Please do not hesitate to write wanc12@cs.hiroshima-u.ac.jp
+
+/*
+     * Koji Nakano, Hiroshima University
+   * Program Committee
+     * Reiji Aibara, Hiroshima University
+     * Yasuaki Ito, Hiroshima University
+     * Sayaka Kamei, Hiroshima University
+     * Kazufumi Kaneda, Hiroshima University
+     * Tetsushi Koide, Hiroshima University
+     * Tohru Kondo, Hiroshima University
+     * Hans Juergen Mattausch, Hiroshima University
+     * Yasuhiko Morimoto, Hiroshima University
+     * Kouji Nishimura, Hiroshima University
+     * Bisser Raytchev, Hiroshima University
+     * Daisuke Takafuji, Hiroshima University
+     * Toru Tamaki, Hiroshima University
+     * Satoshi Taoka, Hiroshima University
+     * Toshimasa Watanabe, Hiroshima University 
+*/
+
+===== Links =====
+  * [[http://www.ic-nc.org/icnc11/wanc11/|WANC11]]
+  * [[http://www.ic-nc.org/icnc10/wanc/|WANC10]]

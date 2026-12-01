@@ -1,0 +1,91 @@
+====== 4th International Workshop on Parallel and Distributed Algorithms and Applications (PDAA) ======
+to be held in conjunction with [[http://www.ic-nc.org/|ICNC'12]], Okinawa, Japan, December 5-7, 2012
+
+**Bridging Theory and Practice in Parallel and Distributed Computing**
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in the field of parallel and distributed algorithms and applications.
+The workshop is meant to bridge research of theory and practice in all aspects of parallel and distributed computing.
+We are convinced that the workshop atmosphere will be conducive to open and mutually beneficial exchanges of ideas between the participants of these areas.
+
+
+===== Topics of interest include, but are not limited to =====
+=== Theory and Algorithms===
+Parallel and distributed algorithms, Hardware algorithms, Graph-theoretic concepts in parallel and distributed computing, Geometric and graph algorithms, Complexity theory in parallel and  distributed computing, Parallel and distributed computing models, Network routing and communication algorithms, Combinatorial algorithms, Randomized and approximation techniques, Cellular Automata
+
+=== Parallel and Distributed Computing ===
+DNA Computing, Membrane Computing, Quantum Computing, Internet Computing, Wireless networks and mobile computing,  Internet computing, Reconfigurable Computing, Internet Computing, Optical Computing
+
+=== Practical Aspects and Applications ===
+Parallel computing systems, Supercomputing, Cluster computing, Grid Computing, Parallel/distributed architectures, P-to-P networks, Performance analysis and simulation, PVM/MPI, CUDA/GPGPU, Multi-core processors, Programmable logic arrays, Reconfigurable Architectures, Image Processing, Security Issues
+
+===== Submission Instruction =====
+Prospective authors are encouraged to submit an electronic version of an original, unpublished  manuscript in PDF using [[http://www.easychair.org/conferences/?conf=icnc2012|EasyChair]] by **August 20, 2012**. If you do not have an EasyChair account, you must create it first.
+For paper submission, you need to login [[http://www.easychair.org/conferences/?conf=icnc2012|EasyChair]] as an "author", choose "new submission" menu, select track "PDAA", and then press "continue" button.
+Submissions should include abstract, key words, the e-mail address of  the corresponding author, and must be 5-7 pages using [[http://www.ieee.org/web/publications/pubservices/confpub/AuthorTools/conferenceTemplates.html|Manuscript Templates for Conference Proceedings]].
+Submissions imply the willingness of at least one author to register, attend the workshop, and present the paper.
+
+Accepted and presented papers will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+===== Special Issue =====
+
+We plan to publish extended versions of selected papers from PDAA'12  in **International Journal of Networking and Computing**(http://ijnc.org/). Papers submitted to these special issues must have significant additional materials and improvements over PDAA'12 papers.
+
+/*
+
+===== Final Manuscript Submission and Registration =====
+Authors of accepted papers must submit final maunscript and pay the registration fee through [[http://icnc.info|ICNC main conference web page]].
+*/
+===== Important Dates =====
+   * Submission: <del> August 1, 2012 </del> August 20, 2012 (extended)
+   * Notification of paper acceptance: <del> September 1, 2012</del> September 10, 2012
+   * Submission of camera-ready papers: September 21, 2012
+
+
+===== Organizers =====
+   * Workshop chair
+     * Akihiro Fujiwara (Kyushu Institute of Technology, Japan)
+   * Program Committee
+     * Jacir Bordim (University of Brasília, Brazil)
+     * Yasuaki Ito (Hiroshima University, Japan)
+     * Chuzo Iwamoto (Hiroshima University, Japan)
+     * Taisuke Izumi (Nagoya Institute of Technology, Japan)
+     * Xiaohong	Jiang (Future University Hakodate, Japan)
+     * Guoqiang	Li (Shanghai Jiao Tong University, China)
+     * Keqin Li (State University of New York at New Paltz, USA)
+     * Yamin Li (Hosei University, Japan)
+     * Susumu Matsumae (Saga University, Japan)
+     * Eiji Miyano (Kyushu Institute of Technology, Japan)
+     * Wei Sun (NEC, Japan)
+     * Yasuhiko	Takenaga (University of Electro-Communications, Japan)
+     * Shinichi	Yamagiwa (University of Tsukuba, Japan)
+     * Yukiko Yamauchi (Kyushu University, Japan)
+ 
+/*
+   * Program co-chairs
+     * Akihiro Fujiwara, Kyushu Institute of Technology
+     * Yasuaki Ito, Hiroshima University
+   * Program Committee
+     * Jacir L. Bordim, University of Brasilia
+     * Chuzo Iwamoto, Hiroshima University
+     * Guoqiang Li, Shanghai Jiao Tong University
+     * Keqin Li, State University of New York at New Paltz
+     * Yamin Li, Hosei University
+     * Susumu Matsumae, Saga University
+     * Eiji Miyano, Kyushu Institute of Technology
+     * Hirotaka Ono, Kyushu University
+     * ShieTung Peng, Hosei University
+     * Wei Sun, NEC
+     * Yasuhiko Takenaga, The University of Electro-Communications
+     * Shinichi Yamagiwa, Kochi University of Technology
+
+*/
+
+===== Contact =====
+Please do not hesitate to write pdaa12@cs.hiroshima-u.ac.jp
+
+
+===== Links =====
+  * [[http://www.ic-nc.org|ICNC'12]]
+  * [[http://www.ic-nc.org/icnc11/pdaa11|PDAA'11]]
+  * [[http://www.cs.hiroshima-u.ac.jp/pdaa/|PDAA'10]]

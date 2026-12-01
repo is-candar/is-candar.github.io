@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found</title>
+
+<link rel="stylesheet" href="/assets/style.css">
+
+</head>
+<body>
+<header class="site"><a href="/" class="brand">CANDAR</a>
+<span class="sub">International Symposium on Computing and Networking</span>
+<button class="navtoggle" onclick="document.body.classList.toggle('navopen')" aria-label="Menu">&#9776;</button></header>
+
+<div class="wrap">
+<nav class="side"></nav>
+<main><h1>Page not found</h1><p>The page may have moved. See the <a href="/conference_archive/">conference archive</a>.</p>
+<script>
+(function(){
+  var p = decodeURIComponent(location.pathname), q = new URLSearchParams(location.search);
+  var n = p, m;
+  if ((m = n.match(/^(.*\/)lib\/exe\/(fetch|detail)\.php$/i))) {
+    n = m[1] + (q.get('media') ? '_media/' + q.get('media') : '');
+  } else if ((m = n.match(/^(.*\/)(doku|index)\.php$/i))) {
+    n = m[1] + (q.get('id') || '');
+  }
+  n = n.replace(/\/_detail\//, '/_media/').replace(/:/g, '/').replace(/'/g, '_').replace(/ /g, '_');
+  if (!/\/_media\//.test(n)) { n = n.toLowerCase(); if (!/\/$/.test(n)) n += '/'; }
+  n = n.replace(/\/start\/$/, '/').replace(/\/{2,}/g, '/');
+  if (n !== p) location.replace(encodeURI(n) + location.hash);
+})();
+</script></main>
+</div>
+<footer>&copy; CANDAR &middot; <a href="/conference_archive/">Conference Archive</a></footer>
+</body>
+</html>

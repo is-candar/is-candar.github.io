@@ -1,0 +1,257 @@
+====== Program ======
+
+  * All oral presentation(excluding NCSS) will be of 30 minutes duration, which includes a 25-minute presentation and 5-minute question and discussion time.
+  * NCSS oral presentation will be of 20 minutes duration, which includes a 15-minute presentation and 5-minute question and discussion time.
+  * The dimension of the poster board is 84cm(height) X 59cm(width) (A1 size).
+
+
+===== December 5 (Wed) ======
+  * Registration: 9:15-16:30
+
+^ Time ^ Room ^ Event ^
+| 9:30-9:45|A  | Welcome |
+| 9:45-10:45| A | [[invited_talks#keynote1|Keynote1]] |
+| 10:45-11:00| break ||
+| 11:00-12:00| A | [[invited_talks#keynote2|Keynote2]] |
+| 12:00-13:00|D |Lunch+Poster ([[#ncss_poster|NCSS]])|
+| 13:00-14:30|A  | [[#ICNC1]] Processor Architectures |
+|            |B | [[#ICNC2]] Distributed Algorithms|
+|            |C | [[#WRCU1]] Networking and Computation|
+| 14:30-14:45| break ||
+| 14:45-16:15|A  | [[#ICNC3]] GPU Applications|
+|            |B | [[#ICNC4]] Networking |
+|            |C | [[#WRCU2]] Algorithms and Computation|
+| 16:15-16:30| break ||
+| 16:30-18:00|A | [[#ICNC5]] Parallel Applications |
+|            |B | [[#ICNC6]] Algorithms and Applications|
+| 18:30-20:30| Reception (Pacific Hotel Okinawa) ||
+
+===== December 6 (Thu) ======
+  * Registration: 9:15-16:30
+
+^ Time ^ Room ^ Event ^
+| 9:45-10:45|A | [[invited_talks#keynote3|Keynote3]]|
+| 10:45-11:00| | break |
+| 11:00-12:00|A | [[invited_talks#keynote4|Keynote4]] |
+| 12:00-13:00|D| Lunch+Poster([[#wanc_posters|WANC]])|
+| 13:00-14:30|A | [[#ICNC7]] Algorithms for Networking|
+|            |B | [[#WANC1]] Parallel Computing |
+|            |C | [[#WCOP1]] Petri Nets|
+| 14:30-14:45| break ||
+| 14:45-16:15|A | [[#ICNC8]] Internet Applications|
+|            |B | [[#WANC2]] Systems and Implementations |
+|            |C | [[#WCOP2]] Graphs and Algorithms|
+| 16:15-16:30| break ||
+| 16:30-18:30|A | [[#ICNC9]] Image Processing|
+|            |B | [[#WANC3]] Algorithms and Computation |
+|            |C | [[#WCOP3]] Algorithms and Applications|
+| 19:00-21:00| Banquet(Pacific Hotel Okinawa)||
+
+===== December 7 (Fri) ======
+  * Registration: 9:00-11:00
+
+^ Time ^ Room ^ Event ^
+| 9:15-10:45|B | [[#PDAA1]] Parallel Computing|
+|            |C | [[#WANC4]] Computer Architectures|
+|            |A | [[#NCSS1]]  Parallel and Distributed Systems|
+| 10:45-11:00| break ||
+| 11:00-12:30|B | [[#PDAA2]] Parallel and Distributed Algorithms|
+|            |C | [[#CMPP]] Parallel Architectures and Implementations|
+|            |A | [[#NCSS2]] Distributed Computing and Applications|
+| 12:40-23:00| Excursion||
+
+===== ICNC main conference=====
+
+==== ICNC1====
+  * Processor Architectures
+  * Chair: Hidetsugu Irie
+  * A Speed-up Technique for an Auto-Memoization Processor by Reusing Partial Results of Instruction Regions, Kazutaka Kamimura, Ryosuke Oda, Tatsuhiro Yamada, Tomoaki Tsumura, Hiroshi Matsuo and Yasuhiko Nakashima
+  * Low-overhead Routing Algorithm for 3D Network-on-Chip, Akram Ben Ahmed and Abderazek Abdallah
+  * Memory Aware Dynamic Load Balancing for Network-on-Chip, Tomoki Ishii, Atsushi Yoshida, Satoru Tokutsu and Takao Yamaguchi
+
+==== ICNC2====
+  * Distributed Algorithms
+  * Chair: Ke Qiu
+  * Mobile Agent Rendezvous on a Probabilistic Edge Evolving Ring, Yukiko Yamauchi, Tomoko Izumi and Sayaka Kamei
+  * Distributed Algorithm for Set k-Cover Problem and its Worst Case Analysis, Satoshi Fujita
+  * Finding Multi-Objective Shortest Paths using Memory-Efficient Stochastic Evolution based Algorithm, Umair F. Siddiqi, Yoichi Shiraishi, Mona Dahb and Sadiq M. Sait
+
+==== ICNC3 ====
+  * GPU Applications
+  * Chair: Kento Aida
+  * A Fast implementation of matrix-matrix product in double-double precision on NVIDIA C2050 and application to semidefinite programming, Maho Nakata, Yasuyoshi Takao, Shigeho Noda and Ryutaro Himeno
+  * An Efficient GPU Implementation of Ant Colony Optimization for the Traveling Salesman Problem, Akihiro Uchida, Yasuaki Ito and Koji Nakano
+  * Asynchronous Memory Machine Models with Barrier Synchronization, Koji Nakano
+
+==== ICNC4 ====
+  * Networking
+  * Chair: Jacir Luiz Bordim
+  * A Chunked File Transfer Method Dynamically Selecting One from TCP and UDP According to Network Conditions, Junji Manabe, Junichi Funasaka and Kenji Ishida
+  * A P2P Approach to Scalable Network Booting, Shingo Takada, Akira Sato, Yasushi Shinjo, Hisashi Nakai, Akiyoshi Sugiki and Kozo Itano
+  * Inter-AS Traffic Volume Reduction by Localizing Delivery for P2P Live Streaming, Kazuki Kobayashi, Yukinobu Fukushima and Tokumi Yokohira
+
+==== ICNC5 ====
+  * Parallel Applications
+  * Chair: Abderazek Ben Abdallah
+  * A Domain Specific Language and Toolchain for OpenCV Runtime Binary Acceleration using GPU, Takaaki Miyajima, David Thomas and Hideharu Amano
+  * An Automatic Host and Device Memory Allocation Method for OpenMPC, Hiroaki Uchiyama, Tomoaki Tsumura and Hiroshi Matsuo
+  * HiCrypt: C to CUDA translator for symmetric block ciphers, Keisuke Iwai, Naoki Nishikawa and Takakazu Kurokawa
+
+==== ICNC6 ====
+  * Algorithms and Applications
+  * Chair: Kazufumi Kaneda
+  * Multicore based Spatial k-dominant Skyline Computation, Md. Anisuzzaman Siddique, Asif Zaman, Md. Mahbubul Islam and Yasuhiko Morimoto
+  * A Spatial Skyline Query for a Group of Users Having Different Positions, Ma Geng, Mohammad Shamsul Arefin and Morimoto Yasuhiko
+  * Place Recommendation from Check-in Spots on Location-Based Online Social Networks, Chen Hongbo, Chen Zhiming, Mohammad Shamsul Arefin and Yasuhiko Morimoto
+
+
+==== ICNC7====
+  * Algorithms for Networking
+  * Chair: Yukiko Yamauchi
+  * A Faster Algorithm for Finding Disjoint Ordering of Sets, Eddie Cheng, Ke Qiu and Zhizhang Shen
+  * Parameter identification of nonlinear systems using a particle swarm optimization approach, Wei-Der Chang, Jun-Ping Cheng, Ming-Chieh Hsu and Liang-Chan Tsai
+  * Using Particle Swarm Optimization for Enhancing the Hierarchical Cell Relay Routing Protocol, Hung-Yi Chi, Ping-Cheng Chung and Tsung-Chuan Hunag
+
+====ICNC8====
+  * Internet Applications
+  * Chair: Junichi Funasaka
+  * Skyline Queries for Spatial Objects: A Method for Selecting Spatial Objects Based on Surrounding Environments, Chen Zhiming, Mohammad Shamsul Arefin and Yasuhiko Morimoto
+  * Empirical Analysis of Periodically Bookmarked Web Pages in Social Bookmarking Systems, Keisuke Tsunamoto, Sayaka Kamei and Satoshi Fujita
+  * Handsfree Voice Interface for Home Network Service Using a Microphone Array Network, Shimpei Soda, Masahide Nakamura, Shinsuke Matsumoto, Shintaro Izumi, Hiroshi Kawaguchi and Masahiko Yoshimoto
+
+====ICNC9====
+  * Image Processing
+  * Chair: Yasuhiko Morimoto
+  * Parallel Numerical Simulation of Visual Neurons for Analysis of Optical Illusion, Akira Egashira, Shunji Satoh, Hidetsugu Irie and Tsutomu Yoshinaga
+  * An Efficient Method for Displaying Compressed HDR Spectral Images to RGB Display Monitors, Michihiro Mikamo, Yusuke Tsuda, Bisser Raytchev, Toru Tamaki and Kazufumi Kaneda
+  * High-Performance Visualization of Multi-Dimensional Gene Expression Data, Marjan Trutschl, Phillip C.S.R. Kilgore and Urska Cvek
+
+=====International Workshop on Parallel and Distributed Algorithms and Applications(PDAA)=====
+====PDAA1====
+  * Parallel Computing
+  * Chair: Yoshiaki Katayama
+  * Asynchronous P systems for graph coloring problems, Kohei Tanaka and Akihiro Fujiwara
+  * Asynchronous SN P systems for sorting, Shunsuke Aoki and Akihiro Fujiwara
+  * Efficient Implementations of the Approximate String Matching on the Memory Machine Models, Koji Nakano
+
+====PDAA2=====
+  * Parallel and Distributed Algorithms
+  * Chair: Koichi Wada
+  * Automated route planning for milk-run transport logistics using model checking, Takashi Kitamura and Keishi Okamoto
+  * Record Route Elimination (RRE): An Energy-Efficient Broadcast Algorithm, Edans Sandes, Jacir L. Bordim, Alba Cristina M. A. Melo and Yasuaki Ito
+  * An Implementation of Conflict-Free Offline Permutation on the GPU, Akihiko Kasagi, Koji Nakano and Yasuaki Ito
+
+===== Workshop on Advances in Networking and Computing (WANC) ======
+==== WANC1 ====
+  * Parallel Computing 
+  * Chair:  Shuichi Ichikawa
+  * Evaluation of Performance Degradation in HPC Applications with VM Consolidation, Yuya Hashimoto and Kento Aida
+  * Dynamic processing slots scheduling for I/O intensive jobs of Hadoop MapReduce, Shiori Kurazumi, Tomoaki Tsumura, Shoichi Saito and Hiroshi Matsuo
+  * Ezilla Fast Deployment Cloud Toolkit with Network Infrastructure Service, Hui-Shan Chen, Yi-Lin Pan, Chang-Hsing Wu, His-En Yu, Kuo-Yang Cheng and Weicheng Huang
+
+==== WANC2 ====
+  * Systems and Implementations
+  * Chair: Tomoaki Tsumura
+  * A Fast Network-on-Chip Simulator with QEMU and SystemC, Keita Nakajima, Takuji Hieda, Ittetsu Taniguchi, Hiroyuki Tomiyama and Hiroaki Takada
+  * Proposal of Incremental Software Simulation for Reduction of Evaluation Time, Atsushi Shina, Kanemitsu Ootsu, Takeshi Ohkawa, Takashi Yokota and Takanobu Baba
+  * Exploration of non-volatile memory management in the OS kernel, Shogo Saito, Shuichi Oikawa
+
+==== WANC3 ====
+  * Algorithms and Computation
+  * Chair: Yoshiaki Kakuda
+  * Real Estate Recommender: Location Query for Selecting Spatial Objects, Xu Jinhao, Mohammad Shamsul Arefin, Chen Zhiming and Yasuhiko Morimoto
+  * Implementation and Evaluation of an Pairing-Based Anonymous Credential System with Constant-Size Proofs and Efficient Proof Generations, Nasima Begum, Toru Nakanishi and Nobuo Funabiki
+  * Performance Evaluation of AODV and AOMDV with Probabilistic Relay in VANET Environments, Radityo Anggoro, Teruaki Kitasuka, Ryoji Nakamura and Masayoshi Aritsugi
+  * Centralized algorithms for the connected target coverage in wireless sensor networks, Tatsuya Shimokawa and Akihiro Fujiwara
+
+==== WANC4 ====
+  * Computer Architectures
+  * Chair: Hiroyuki Tomiyama
+  * An Efficient Thread Recombining at Program Phase Changes, Kosuke Sobue, Tomoaki Tsumura, Horoshi Matsuo
+  * Measurement of Low-Energy Processor Chip using Fine-Grain Variable Stages Pipeline Architecture, Tomoyuki Nakabayashi, Takahiro Sasaki, Hitoshi Nakamura, Kazuhiko Ohno and Toshio Kondo
+  * Comparative Study of Path Prediction Method for Speculative Loop Execution, Kazuhiro Kinkai, Takanobu Baba, Hiroyoshi Jutori, Kanemitsu Ootsu, Takeshi Ohkawa and Takashi Yokota
+
+==== WANC Posters ====
+  * A Mobile Agent Creation Mechanism for Service Collection and Dissemination in Heterogeneous MANETs, Shuhei Ishizuka, Tomoyuki Ohta and Yoshiaki Kakuda
+  * Reduction of Power Consumption in Key-specific AES circuits, Shunsuke Matsuoka and Shuichi Ichikawa
+  * A Correlation Power Analysis Countermeasure for Enocoro-128 v2 using Random Switching Logic, Hiroaki Mizuno, Keisuke Iwai, Hidema Tanaka and Takakazu Kurokawa
+  * Improve the performance of the Android operation of external human interaction device, Naoto Ogawa and Shuich Oikawa
+  * An Autonomous Clustering-Based Dynamic Network Gateway Selection for Heterogeneous MANETs, Keisei Okano, Tomoyuki Ohta and Yoshiaki Kakuda
+  * Implementation and Evaluation of modular multiplication based on Coarsely Integrated Operand Scanning, Satoru Tamura, Chikatoshi Yamada and Shuichi Ichikawa
+
+=====  International Workshop on Challenges on Massively Parallel Processors (CMPP)=====
+====CMPP====
+  * Parallel Architectures and Implementations
+  * Chair: Shinichi Yamagiwa
+  * Towards a Low-Power Accelerator of Many FPGAs for Stencil Computations, Ryohei Kobayashi, Shinya Takamaeda-Yamazaki and Kenji Kise
+  * A GPU-based SPH Algorithm, Feng Xu, Xinhua Lin, Simon See and Minglu Li
+  * STRAIGHT: Realizing a Lightweight Large Instruction Window by using Eventually Consistent Distributed Registers, Hidetsugu Irie, Daisuke Fujiwara, Kazuki Majima and Tsutomu Yoshinaga
+
+===== Workshop on reversibility, cellular automata, and unconventional computation (WRCU) =====
+
+
+====WRCU1====
+  * Networking and Computation
+  * Chair: Katsunobu Imai
+  * On Improvement of Anchor-Free Localization in Zigbee Sensor Network, Shun Motomura, Teijiro Isokawa, Hironobu Kawa, Satoshi Nakashima, Naotake Kamiura and Nobuyuki Matsui
+  * Minimizing Garbage Size by Generating Reversible Simulations, Tetsuo Yokoyama, Holger Bock Axelsen and Robert Glueck
+  * Language Recognition Power of Watson-Crick Automata, Kunio Aizawa, Masayuki Aoyama and Kazuki Murakami
+
+==== WRCU2====
+  * Algorithms and Computation
+  * Chair: Chuzo Iwamoto
+  * On self-adaptaility in self-replicating structures, Jia Lee and Xin Huang
+  * Simplifying Brownian Cellular Automata: Two States and an Average of Two Rules per Cell, Ferdinand Peper
+  * Recent Developments in Firing Squad Synchronization Algorithms, Hiroshi Umeo
+
+=====Workshop on Computational Complexity Analysis and Algorithm Design for Combinatorial Optimization Problems(WCOP)=====
+
+====WCOP1====
+  * Petri Nets
+  * Chair: Morikazu Nakamura
+  * Decidability analysis of some classes of extended function Petri net, Atsushi Ohta and Kohkichi Tsuji
+  * A Petri Net-Based Approach to Control of Boolean Networks, Koichi Kobayashi and Kunihiko Hiraishi 
+  * On Reachability in Acyclic Well-Structured Workflow Nets, Shingo Yamaguchi 
+
+====WCOP2====
+  * Graphs and Algorithms
+  * Chair: Toshimasa Ishii
+  * Constant-Time Approximation Algorithms for the Optimum Branching Problem on Sparse Graphs, Mitsuru Kusumoto, Yuichi Yoshida and Hiro Ito
+  * On Minimum Feedback Vertex Sets in Graphs, Asahi Takaoka, Satoshi Tayu and Shuichi Ueno
+  * Source Location Problems with Flow Requirements, Kazuhisa Makino
+
+====WCOP3====
+  * Algorithms and Applications
+  * Chair: Satoshi Taoka
+  * Graph Augmentation Problem with Diameter Requirements, Toshimasa Ishii
+  * Kernel Set Problem and Its Computation, Qi-Wei Ge and Mitsuru Nakata
+  * Asynchronous Strategy of Parallel Hybrid Approach of GA and EDA for Function Optimization, Said Mohamed Said and Morikazu Nakamura
+  * Hybrid Approaches based on Simulated Annealing and an Exact Algorithm for Mixed Integer Programming Problems, Keitaro Tamaki, Takeshi Tengan and Morikazu Nakamura
+
+=====International Workshop on Networking, Computing, Systems, and Software =====
+
+====NCSS1====
+  * Parallel and Distributed Systems
+  * Chair: Satoshi Fujita
+  * Power-Saving And Reliable Computer System on Heterogeneous Multi-core Architecture, Gaku Nakagawa and Shuici Oikawa
+  * Evolving fault-tolerance in Hadoop with robust auto-recovering JobTracker, Nobuyuki Kuromatsu, Masao Okita and Kenichi Hagihara
+  * An Automatic Code Modification and Optimization System for High-Level Synthesis, Mao Hatto, Takaaki Miyajimam Takaya Toda and Hideharu Amano
+  * An FPGA Implementation of Hough Transform using DSP blocks and block RAMs, Xin Zhou, Yasuaki Ito and Koji Nakano
+  
+====NCSS2====
+  * Distributed Computing and Applications
+  * Chair: Sayaka Kamei
+  * Practice Guidelines to Handle Security Problems and Risks on Cloud Computing Systems: Measurement, Risk Detection and Solution, Ekkarat Boonchieng
+  * Topic Recommendation from Tag Clouds, Ágnes Bogárdi-Mészöly, András Rövid and Hiroshi Ishikawa
+  * Investigation of Feature Extraction for Unsupervised Learning in Human Activity Detection, Wee-Hong Ong, Leon Palafox and Takafumi Koseki
+
+====NCSS Poster====
+  * An Efficient Implementation of a Support Vector Machine in the FPGA, Yuki Ago, Yasuaki Ito and Koji Nakano
+  * An Implementation of Hough Transform on the GPU, Tomagou Norihiro, Koji Nakano and Yasuaki Ito
+  * Experimental Evaluation of Routing Protocols for Vehicular Ad-hoc Networks Using GNU Radio and USRP, Atsuro Furumori, Yuichi Miyaji, Hideharu Uehara and Takashi Ohira
+  * Low Resolution Face Recognition using Super-resolution, Hyunduk Kim, Sang-Heon Lee, Myoung-Kyu Sohn, Dong-Ju Kim and Byongmin Kim
+  * A Visualization Cloud Service for X-CT DICOM Images Applied to Deep-sea Drilled Core Database, Yuichiro Sakamoto, Shin Sasaki, Takaya Okamoto, Shinichi Yamagiwa, Toshio Hisamitsu and Koichi Wada
+  * Real-time Stereo for Embedded Vision System, Soon Kwon, Hyeon-woo Kim, Jaewook Ha and Jang woo Lee
+  * Motion Capture in Outdoors, Masanobu Yamamoto, Seiya Isono and Yuki Wada
+  * Hand Pose Recognition Using Local Binary Patterns and Random Forests Classifier, Byungmin Kim, Sang-Heon Lee, Myoung-Kyu Sohn, Dong-Ju Kim and Hyunduk Kim
+

@@ -1,0 +1,35 @@
+====== Schedule ======
+
+===== Important Dates =====
+All dates are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]] and submission must be done by 23:59PM in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+
+//-->
+</script>
+</html>
+  * CANDAR'16 abstract submission due: <del>July 1</del>, <del>July 15</del>, ** July 22, 2016** (extended, closed)
+  * CANDAR'16 paper submission due: <del>July 6</del>,<del>July 20</del> ** July 27, 2016** (extended, closed)
+  * Workshop abstract submission due: <del>August 1</del>, <del> August 11</del> **August 14, 2016** (extended, closed)
+  * Workshop paper submission due:  <del>August 6</del>, <del> August 15</del> **August 18, 2016** (extended, closed)
+  * CANDAR'16 paper notification: <del>September 1, 2016</del> **September 5, 2016**
+  * Workshop paper notification: September 10, 2016
+  * Registration open: September 5, 2016
+  * Final paper submission due: September 23, 2016
+  * CANDAR/Workshop Speaker registration due: September 28, 2016
+  * NCSS paper submission page opens: September 1, 2016
+  * NCSS paper submission due: October 15, 2016
+  * NCSS speaker registration due: October 20, 2016
+  * Early-bird registration (Symposium/Social events) due: October 20, 2016
+  * On-line registration (Symposium/Social events) due: November 10, 2016
+
+===== Symposium Schedule =====
+  * Please see [[Program]]
+

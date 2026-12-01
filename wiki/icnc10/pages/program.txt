@@ -1,0 +1,110 @@
+====== Program ======
+The detail of Conference program will be available by mid October.
+
+The outline of the schedule is as follows:
+  * November 17 (Wed): tutorial, keynote, reception
+  * November 18 (Thu): ICNC main conference, DNSA workshop, keynote, banquet
+  * November 19 (Fri): UPDAS+PDAA+WANC workshops, farewell party
+
+===== Schedule (Tentative) =====
+Please see each workshop web page for the detailed workshop program.
+All presentation will be of 30 minutes duration, which includes a 25-minute presentation and 5-minute question and discussion time. 
+
+===== November 17 (Wed) =====
+Registration: 12:30-18:00
+^ Time ^ Room ^ Event ^
+| 13:00-14:00 |RoomA| [[keynotes#keynote_1|Keynote1]]|
+| Break ||||
+| 14:20-15:50 |RoomA| [[tutorials#tutorial_1|Tutorial1]]|
+|             |RoomB| [[tutorials#tutorial_2|Tutorial2]]|
+| Break ||||
+| 16:10-17:40 |RoomA| [[tutorials#tutorial_1|Tutorial1]]|
+|             |RoomB| [[tutorials#tutorial_3|Tutorial3]]|
+|18:00 - 20:00|La Boheme|Reception|
+
+===== November 18 (Thu) =====
+Registration: 8:30-18:30
+^ Time ^ Room ^ Event ^
+| 9:00-9:20 |RoomA| Welcome|
+| 9:20-10:20 |RoomA| [[keynotes#keynote_2|Keynote2]]|
+| Break ||||
+| 10:40-12:10 |RoomA| [[#computer_architecture|Computer Architecture]] |
+| |RoomB| [[#algorithms|Algorithms]] |
+| |RoomC| [[http://cezanne.ics.es.osaka-u.ac.jp/~t-tutiya/DNSA2010/|DNSA]] |
+| Lunch |||
+| 13:00-14:30 |RoomA| [[#computer_systems|Computer Systems]] |
+| |RoomB| [[#performance-oriented_systems|Performance-oriented Systems]] |
+| |RoomC| [[http://cezanne.ics.es.osaka-u.ac.jp/~t-tutiya/DNSA2010/|DNSA]] |
+| Break |||
+| 14:50-16:20 |RoomA| [[#hardware_design_and_implementation|Hardware Design and Implementation]]  |
+| |RoomB| [[#peer-to-peer_computing|Peer-to-Peer Computing]] |
+| |RoomC| [[http://cezanne.ics.es.osaka-u.ac.jp/~t-tutiya/DNSA2010/|DNSA]] |
+| Break |||
+| 16:40-18:10 |RoomA| [[#networking|Networking]] |
+| |RoomB|- |
+| |RoomC| [[http://cezanne.ics.es.osaka-u.ac.jp/~t-tutiya/DNSA2010/|DNSA]] |
+|18:30 - 20:30|La Boheme|Banquet|
+
+===== November 19 (Fri) =====
+Registration: 8:30-18:30
+^ Time ^ Room ^ Event ^
+| 9:00-10:30 |RoomA|[[wanc#program_tentative|WANC]]|
+| |RoomB|[[http://www.cs.hiroshima-u.ac.jp/pdaa/|PDAA]]|
+| |RoomC|[[http://comp.is.uec.ac.jp/updas/program.html|UPDAS]]|
+| Break |||
+| 10:50-12:20 |RoomA|[[wanc#program_tentative|WANC]]|
+| |RoomB|[[http://www.cs.hiroshima-u.ac.jp/pdaa/|PDAA]]|
+| |RoomC|[[http://comp.is.uec.ac.jp/updas/program.html|UPDAS]]|
+| 12:20-13:30|RoomA|[[wanc#program_tentative|WANC poster]] with Lunch |
+| 13:30-15:00 |RoomA|[[wanc#program_tentative|WANC]]|
+| |RoomB|[[http://www.cs.hiroshima-u.ac.jp/pdaa/|PDAA]]|
+| |RoomC|--|
+| Break |||
+| 15:20-16:50 |RoomA|--|
+| |RoomB|[[http://www.cs.hiroshima-u.ac.jp/pdaa/|PDAA]]|
+| |RoomC|--|
+| 17:10-20:00|Room A|Farewell Party|
+
+===== ICNC Paper List =====
+
+==== Computer Architecture ====
+  * Chair: Hironori Nakajo
+  * A Speed-up Technique for an Auto-Memoization Processor by Collectively Reusing Continuous Iterations, Tomoki IKEGAYA, Tomoaki TSUMURA, Hiroshi MATSUO, Yasuhiko NAKASHIMA
+  * CODIE: Continuation-based Overlapping Data-transfers with Instruction Execution, Takefumi Miyoshi, Kenji Kise, Hidetsugu Irie, Tsutomu Yoshinaga
+  * Loop Performance Improvement for Min-Cut Program Decomposition Method, Kanemitsu OOTSU, Takeshi ABE, Takashi YOKOTA, Takanobu BABA
+
+==== Algorithms ====
+  * Chair: Chuzo Iwamoto
+  * Screen-Space Ambient Occlusion Through Summed-Area Tables, Marcos Slomp, Toru Tamaki, Kazufumi Kaneda
+  * Node-to-Set Disjoint-Paths Routing in Recursive Dual-Net, Yamin Li, Shietung Peng, Wanming Chu
+  * Optimization Vector Quantization by Adaptive Associative-Memory-Based Codebook Learning in Combination with Huffman Coding, Akio Kawabata, Tetsushi Koide, Hans Jürgen Mattausch
+
+==== Computer Systems ====
+  * Chair: Kanemitsu Ootsu
+  * The Design of On-the-fly Virtual Channel Allocation for Low Cost High Performance On-Chip Routers, Son Truong Nguyen, Shigeru Oyanagi
+  * Proposition of Criteria for Aborting Transaction based on Log Data Size in LogTM, Hiroki ASAI, Tomoaki TSUMURA, Hiroshi MATSUO
+  * A Cluster Based Collaborative Cache Approach for MANETs, Marcos F. Caetano, Jacir L. Bordim
+
+==== Performance-oriented Systems ====
+  * Chair: Kenji Kise
+  * Compressing Floating-Point Number Stream for Numerical Applications, Hisanobu Tomari, Mary Inaba, Kei Hiraki
+  * Implemenations of Parallel Computation for Euclidean Distance Map in Multicore Processors and GPUs, Duhu Man, Kenji Uda, Hironobu Ueyama, Yasuaki Ito, Koji Nakano
+  * Architecture and FPGA-Implementation of Scalable Picture Segmentation by 2D Scanning with Flexible Pixel-Block Size, T. Koide, R. Kimura, T. Sugahara, K. Okazaki, H. J. Mattausch
+
+==== Hardware Design and Implementation	====
+  * Chair: Tomoaki Tsumura
+  * SmartCore System for Dependable Many-core Processor with Multifunction Routers, Shinya Takamaeda, Shimpei Sato, Takefumi Miyoshi, Kenji Kise
+  * An RSA Encryption Hardware Algorithm using a Single DSP Block and a Single Block RAM on the FPGA, Bo Song, Kensuke Kawakami, Koji Nakano, Yasuaki Ito
+  *A Rewriting Algorithm to Generate AROM-free Fully Synchronous Circuits, Md. Nazrul Islam Mondal, Koji Nakano, Yasuaki Ito
+
+==== Peer-to-Peer Computing ====
+  * Chair: Jacir Luiz Bordim
+  * A Quick Detection of Colluders in P2P CDNs to Avoid an Illegal Leak of the Contents, Ervianto Abdullah, Satoshi Fujita
+  * Adaptive Prefetching Scheme for Peer-to-Peer Video-on-Demand Systems with a Media Server, Ryusuke Uedera, Satoshi Fujita
+  * An Effective Risk Avoidance Scheme for the EigenTrust Reputation Management System, Takuya Nishikawa, Satoshi Fujita
+
+==== Networking ====
+  * Chair: Shietung Peng
+  * An Adaptive Timeout Strategy for Profiling UDP Flows, Jing Cai, Zhibin Zhang, Peng Zhang, Xinbo Song
+  * A New Wireless TCP Issue in Cognitive Radio Networks, Yu Chun Cheng, Eric Hsiaokuang Wu, Gen-Huey Chen
+  * A Traffic Analysis Using Cardinalities and Header Information, Yusuke Shomura, Kenichi Yoshida, Akira Sato, Satoshi Matsumoto, Kozo Itano

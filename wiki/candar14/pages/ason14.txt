@@ -1,0 +1,97 @@
+====== ASON'14 ======
+
+**Seventh International Workshop on Autonomous Self-Organizing Networks**
+
+To be held in conjunction with [[start|CANDAR'14]], Shizuoka, Japan, December 10-12, 2014.
+
+/*
+The workshop is initiated in Jiuzhaigou, China in 2005 as International Workshop on Ad Hoc, Sensor and P2P Networks (AHSP).  After great success of five biennial events, the workshop has grown to International Workshop on Autonomous Self-Organizing Networks (ASON).
+*/
+
+===== Scope of the conference =====
+The recent growth of high speed wired/wireless access and LANs, functional wireless terminals such as smart phones and tablets, and cost-effective sensor/tag devices increasingly stimulate the emergence of user-centric network services collecting and exploiting user-provided data. Monitoring and notification system of children or elderly people using sensor data is such an example.  In order that the networks support these services in the flexible and scalable manners, multihop/relay technique involving user
+terminals will play a key role. From this perspective, mobile ad hoc and mesh networks, sensor networks and P2P networks have been attracting much attention.  These networks typically consist of autonomous nodes without any central control and they should be self-organizing to handle the growing complexity of the upcoming networks and to adapt to unpredictable change of the network environments.  Distributed topology management, resource management and routing are common research challenges in all these networks.  The objective of this Workshop is to discuss new approaches and technologies in the field of ad hoc and mesh networks, sensor networks and P2P networks through papers. Particularly, we welcome papers describing protocol designs or performance evaluations both from theoretical and practical aspects, or describing observations and findings from practical experiments.
+
+Suggested topics include but are not limited to the followings:
+  * Network configuration and topology management
+  * Cross-layer design and interaction
+  * Energy efficiency
+  * Location management, location based services
+  * Distributed sensing
+  * Network coding
+  * Vehicular networks
+  * Measurement from experimental test-beds
+  * Cognitive radio networks
+  * Medium access control for resource management
+  * Scalable and robust routing
+with respect to autonomous self-organizing networks including ad hoc networks/sensor networks/P2P networks.
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== ASON Keynote =====
+  * Speaker: **Masugi Inoue** (National Institute of Information and Communications Technology)
+  * Title: **NerveNet:  A Regional-Area Network for Resilient Local Information Sharing and Communications**
+  * Please see [[Invited Talks#ASON Keynote]].
+===== Special Issue =====
+
+We plan to publish extended versions of selected papers from CANDAR'14 main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+===== Organizing Committee =====
+==== General Chair ====
+  * Masaki Aida (Tokyo Metropolitan University)
+
+==== Program Chair ====
+  * Chisa Takano (Hiroshima City University)
+
+==== Program Committee ====
+  *Takuya	Asaka (Tokyo Metoropolitan University)
+  *Thomas Clausen (FranceLIX, Ecole Polytechnique)
+  * Juergen Dunkel (FH Hannover - University for Applied Sciences and Arts)
+  * Jörg Fischer (Fraunhofer IIS)
+  *  Junichi Funasaka (Hiroshima City University)
+  * Shinji Inoue (Hiroshima City University)
+  * Xiaohong Jiang (FUTURE UNIVERSITY-HAKODATE)
+  * Yoshihiro Kawahara (The University of Tokyo)
+  * Hideharu Kojima (Osaka University)
+  * Kenji Leibnitz (National Institute of Information and Communications Technology)
+  * Yukikazu Nakamoto  (University of Hyogo) 
+  * Kurt Tutschku (Blekinge Institute of Technology) 
+  * Bai Xuefeng (Panasonic Advanced Technology Development Co.,Ltd)
+  * Thomas Zinner (Univ. of Wuerzburg)
+  * TBA 
+
+==== Steering Committee ====
+  * Yoshiaki Kakuda (Hiroshima City University)
+  * Hiroaki Morino (Sibaura Institute of Technology)
+  * Atsushi Ito (Utsunomiya University)
+
+/*
+==== Program Committee ====
+  * Johnson Agbinya (University of Technology, Sydney)
+  * Takuya	Asaka (Tokyo Metoropolitan University)
+  * Shinji Inoue (Hiroshima City University)
+  *  Juergen Dunkel (FH Hannover - University for Applied Sciences and Arts)
+  * 	Yoshihiro	Kawahara (	The University of Tokyo)
+  * Eitaro	Kohno (	Hiroshima City University)
+  * 	Hideharu	Kojima (Osaka University)
+  * Pietro	Manzoni (Universidad Politecnica de Valencia)
+  * Hoang-Nam	Nguyen (Vietnam National University)
+  * 	Xin	Wang (Fudan University)
+==== Steering Committee ====
+  * Yoshiaki Kakuda (Hiroshima City University)
+  * Hiroaki Morino (Sibaura Institute of Technology)
+  * Atsushi Ito (KDDI R&D Labs.)
+*/

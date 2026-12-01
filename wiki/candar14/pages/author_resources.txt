@@ -1,0 +1,46 @@
+
+====== Author Resources ======
+
+Authors of Accepted papers of CANDAR 2014 and workshops (excluding NCSS) must upload papers to the
+[[http://www.ieeeconfpublishing.org/cpir/authorKit.asp?Facility=CPS_Dec&ERoom=CANDAR+2014|Author Kit]] by **OCTOBER 10**.
+  * Please see [[registration|Registration]] for the page limitation and ignore Step1: Paper Specifications in Author Kit.
+  * Papers that does not follow IEEE Computer Society Proceedings Manuscript Formatting Guidelines and the page limitation will not be included in the proceedings.
+  * "Paper ID" is the number given by EasyChair when you have submitted your paper.
+  * We do not charge for extra pages in **STEP 1** of the [[http://www.ieeeconfpublishing.org/cpir/authorKit.asp?Facility=CPS_Dec&ERoom=CANDAR+2014|Author Kit]].
+
+/*
+====== Author Resources ======
+At least one author must be registered to include the paper in the proceedings and the program.
+Please see [[Registration]] and [[Schedule]] for the details.
+
+====== List of Accepted Papers ======
+  * Please confirm the status of the final manuscript submission and the paper author registration.
+
+As of 9:50PM JST, November 7
+
+===== NCSS =====
+^  Paper ID  ^  Title  ^  Paper  ^  Registration  ^
+|  149  | Implementation of three Block Matching Search Algorithms in H.264 on CUDA  |  Oral  |    |
+|  150  | A model for stochastic networks with unreliable servers and infinite buffers  |  Oral  |    |
+|  151  | A Cloud Data Mining Agent with Web Service and Ontology Technologies for Intelligent YOHO Information Processing  |  Poster  |  Paid  |
+|  152  | On the convergence rate for unreliable queuing network  |  Oral  |    |
+|  153  | Survivable Mapping of Multicast Virtual Network with Dynamic Resource Demands  |  Oral  |  Paid  |
+|  155  | Design of ISO/IEEE 11073 and HL7 Framework for Driver's Health Monitoring in Vehicles  |  Poster  |  Paid  |
+|  156  | Sensor Web 2.0 as a Service for Internet of Things  |  Poster  |  Paid  |
+|  157  | How to Extract Seasonal Features of Sightseeing Spots from Twitter and Wikipedia  |  Oral  |  Paid  |
+|  158  | Index Poisoning Scheme for P2P File Sharing Systems with Low Spatial and Network Costs (Preliminary Version)  |  Oral  |  Paid  |
+|  163  | Implementations of Parallel Error Diffusion Optimized for GPU (Preliminary version)  |  Oral  |  Paid  |
+|  164  | Defect Inspection of an Arc Welded Bead Using a Support Vector Machine and a Neural Network  |  Poster  |  Paid  |
+|  166  | Accelerating RSA encryption using GPUs  |  Poster  |  Paid  |
+|  167  | FPGA implementation of Ciphers using Schematic to Program Translator(SPT)  |  Oral  |  Paid  |
+|  168  | Accelaration of the Smith-Waterman Algorithm with traceback on the FPGA  |  Poster  |  Paid  |
+|  169  | Development of a system for the Agricultral cooperative to prevent wildlife damage of crops.  |  Poster  |  Paid  |
+|  170  | CampusAR: Development of an AR navigation system for private area  |  Poster  |  Paid  |
+|  171  | Efficient Road-Sign Detection Based on Machine Learning  |  Oral  |  Paid  |
+|  172  | Quantifying the Propagation Behavior of BGP Routing Update  |  Oral  |  Paid  |
+|  173  | Multi-Lane Dection and Tracking using Dual Parabolic Model  |  Poster  |  Paid  |
+
+*/
+
+
+

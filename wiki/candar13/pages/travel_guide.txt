@@ -1,0 +1,23 @@
+====== Matsuyama Airport ======
+===== Direct Flight =====
+==== International ====
+  * Shanghi
+  * Soeul
+==== Domestic ====
+  * Tokyo (Haneda), 12 flights/day for each direction
+  * Osaka (Itami),  11 flights/day for each direction
+  * Nagoya (Chubu International), 3 flights/day for each direction
+  * Fukuoka, 6 flights/day for each direction
+  * Kagoshima, 1 flight/day for each direction
+  * Okinawa, 1 flight/day for each direction
+
+==== For International Traveler ====
+=== Connecting Flights ===
+You can reach Matsuyama via Major International Airports.
+  * Tokyo(Narita, International) - shuttle bus - Tokyo (Haneda, Domestic) - Matsuyama
+  * Osaka(Kansai, International) - shuttle bus - Oaska (Itami, Domestic) - Matsuyama
+  * Nagoya (Chubu Centrair, International/Domestic) - Matsuyama
+  * Fukuoka (International/Domestic) - Matsuyama
+
+=== Express Trains ===
+You can reach Matsuyama using express trains from major airports and cities. It is recommended to buy [[http://www.japanrailpass.net/|Japan Rail Pass]] for budget travel.

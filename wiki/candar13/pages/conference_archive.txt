@@ -1,0 +1,49 @@
+====== Conference Archive ======
+=====2012 (Okinawa) =====
+  * December 5-7, 2012, Tiruru, Naha, Okinawa, Japan
+  * [[http://is-candar.org/icnc12/|ICNC'12 Web Page]]
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6423129|IEEE Xplore]]
+    * [[http://www.computer.org/csdl/proceedings/icnc/2012/4893/00/index.html|CS Digital Library]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2012.html|DBLP]]
+    * ISBN: 978-1-4673-4624-5
+    *  NCSS presented papers:[[http://www.bncss.org/index.php/bncss/issue/view/2|BNCSS Volume 2, Number 1]]
+  * ICNC main conference Best Papers
+    * [[http://www.computer.org/csdl/proceedings/icnc/2012/4893/00/4893a068-abs.html|A Fast implementation of matrix-matrix product in double-double precision on NVIDIA C2050 and application to semidefinite programming, Maho Nakata, Yasuyoshi Takao, Shigeho Noda and Ryutaro Himeno]]
+    * [[http://www.computer.org/csdl/proceedings/icnc/2012/4893/00/4893a049-abs.html|A Speed-up Technique for an Auto-Memoization Processor by Reusing Partial Results of Instruction Regions, Kazutaka Kamimura, Ryosuke Oda, Tatsuhiro Yamada, Tomoaki Tsumura, Hiroshi Matsuo and Yasuhiko Nakashima]]
+  * WANC Best Paper
+    * [[http://www.computer.org/csdl/proceedings/icnc/2012/4893/00/4893a298-abs.html|A Fast Network-on-Chip Simulator with QEMU and SystemC, Keita Nakajima, Takuji Hieda, Ittetsu Taniguchi, Hiroyuki Tomiyama and Hiroaki Takada]]
+  * Special Issues
+    * 6 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/9|Volume 3, Number 2, July 2013]]
+    * 23 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&lang=E&vol=E96-D&num=12|Volume E96-D No.12]]
+
+===== 2011 (Osaka) =====
+  * November 30-December 2, 2011, Osaka University, Suita, Osaka, Japan
+  * [[http://is-candar.org/icnc11/|ICNC'11 Web Page]]
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6129715|IEEE Xplore]]
+    * [[http://www.computer.org/csdl/proceedings/icnc/2011/4569/00/index.html|CS Digital Library]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2011.html|DBLP]]
+    * ISBN: 978-0-7695-4569-1
+    * NCSS presented papers:[[http://bncss.org/index.php/bncss/issue/view/1|BNCSS Volume 1, Number 1]]
+  * Best Papers
+    * [[http://doi.ieeecomputersociety.org/10.1109/ICNC.2011.17|Performance Evaluation of Power-aware Multi-tree Ethernet for HPC Interconnects, Michihiro Koibuchi, Takafumi Watanabe, Atsushi Minamihata, Masahiro Nakao, Tomoyuki Hiroyasu, Hiroki Matsutani, Hideharu Amano]]
+    * [[http://doi.ieeecomputersociety.org/10.1109/ICNC.2011.15|Self-Stabilizing Small k-Dominating Sets, Stéphane Devismes, Karel Heurtefeux, Yvan Rivierre, Ajoy K. Datta, Lawrence L. Larmore]]
+  * Special Issues
+    * 25 papers: IEICE Special Section [[https://search.ieice.org/bin/index.php?category=D&lang=E&vol=E95-D&num=12|Volume E95-D, No.12]]
+    * 8 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/7|Volume 2, Number 2, July 2012]]
+
+===== 2010 (Hiroshima)　=====
+  * November 17-19, 2010, Hiroshima University, Higashi Hiroshima, Japan
+  * [[http://is-candar.org/icnc10|ICNC'10 Web Page]] 
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5692177|IEEE Xplore]]
+    * [[http://www.computer.org/csdl/proceedings/icnc/2010/4277/00/index.html|CS Digital Library]] 
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2010.html|DBLP]]
+    * ISBN: 978-0-7695-4277-5
+  * Best Papers
+    * [[http://doi.ieeecomputersociety.org/10.1109/IC-NC.2010.46|A Speed-up Technique for an Auto-Memoization Processor by Collectively Reusing Continuous Iterations, Tomoki IKEGAYA, Tomoaki TSUMURA, Hiroshi MATSUO, Yasuhiko NAKASHIMA]]
+    * [[http://doi.ieeecomputersociety.org/10.1109/IC-NC.2010.36|A Traffic Analysis Using Cardinalities and Header Information, Yusuke Shomura, Kenichi Yoshida, Akira Sato, Satoshi Matsumoto, Kozo Itano]]
+  * Special Issues
+    * 10 papers: IJNC Special Issues [[http://www.ijnc.org/index.php/ijnc/issue/view/5|Volume 1, Number 2, July 2011]]
+    * 11　papers: IEICE Transactions on Information Systems, Special Section on Parallel and Distributed Computing and Networking [[http://search.ieice.org/bin/index.php?category=D&year=2011&vol=E94-D&num=12&lang=E&abst=|Volume E94-D No.12, December 2011]]

@@ -1,0 +1,79 @@
+
+===== Topics of interest include, but are not limited to =====
+
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+
+===== Special Issue =====
+We plan to publish extended versions of selected papers from CANDAR main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+===== Organizers =====
+==== Workshop co-chair ====
+  * Hideharu Amano, Keio Unviersity
+  * Minoru Uehara, Toyo University
+
+
+
+/*
+==== Program Committee ====
+  * Antoine	Bossard	(Kanagawa University)
+  * Yasuaki	Ito	(Hiroshima University)
+  * Chuzo	Iwamoto	(Hiroshima University)
+  * Taisuke	Izumi	(Nagoya Institute of Technology)
+  * Xiaohong	Jiang	(Future University Hakodate)
+  * Hirotsugu	Kakugawa	(Osaka University)
+  * Sayaka	Kamei	(Hiroshima University)
+  * Yonghwan	Kim	(Nagoya Institute of Technology)
+  * Anissa	Lamani	(University of Picardie Jules Verne)
+  * Yamin	Li	(Hosei University)
+  * Jaime	Lloret	(Universidad Politacnica de Valencia)
+  * Eiji	Miyano	(Kyushu Institute of Technology)
+  * Takayuki	Nagoya	(Tottori University of Environmental Studies)
+  * Junya	Nakamura	(Toyohashi University of Technology)
+  * Masahiro	Shibata	(Kyushu Institute of Technology)
+  * Daniel	Sun	(Data61/CSIRO)
+  * Yasuhiko	Takenaga	(The University of Electro-Communications)
+  * Jerry	Trahan	(Louisiana State University, Baton Rouge)
+  * Shinichi	Yamagiwa	(University of Tsukuba)
+  * Yukiko	Yamauchi	(Kyushu University)
+*/
+
+/*
+  * Antoine	Bossard	(Kanagawa University)
+  *  Akihiro Fujiwara (Kyushu Institute of Technology)
+  * Yasuaki	Ito	(Hiroshima University)
+  * Chuzo	Iwamoto	(Hiroshima University)
+  * Taisuke	Izumi	(Nagoya Institute of Technology)
+  * Xiaohong	Jiang	(Future University Hakodate)
+  * Hirotsugu Kakugawa (Osaka University)
+  * Sayaka	Kamei	(Hiroshima University)
+  * Christos	Kartsaklis	(OAK RIDGE NATIONAL LABORATORY)
+  * Guoqiang	Li	(Shanghai Jiao Tong University)
+  * Yamin	Li	(Hosei University)
+  * Jaime Lloret (Polytechnic University of Valencia)
+  * Eiji	Miyano	(Kyushu Institute of Technology)
+  * Takayuki	Nagoya	(Tottori University of Environmental Studies)
+  * Fukuhito	Ooshita	(NAIST)
+  * Wei	Sun	(Data61/CSIRO)
+  * Yasuhiko	Takenaga	(The University of Electro-Communications)
+  * Jerry	Trahan	(Louisiana State University, Baton Rouge)
+  * Shinichi	Yamagiwa	(University of Tsukuba)
+  * Yukiko	Yamauchi	(Kyushu University)
+
+*/

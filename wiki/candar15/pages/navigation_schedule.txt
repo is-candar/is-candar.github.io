@@ -1,0 +1,28 @@
+====== Schedule ======
+
+===== Important Dates =====
+All dates are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]] and submission must be done by 23:59PM in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+
+//-->
+</script>
+</html>
+  * CANDAR'15 abstract submission due: July 15, 2015
+  * CANDAR'15 paper submission due: July 20, 2015
+  * Workshop abstract submission due: August 15, 2015
+  * Workshoppaper submission due: August 20, 2015
+  * CANDAR'15 author notification: September 15, 2015
+  * Workshop author notification: September 25, 2014
+  * Registration open: September 15, 2014
+  * Final paper submission due: October 9, 2015
+  * Paper author registration due: October 14, 2014
+  * Advance (Early-bird) registration due: November 5, 2014
+  * On-line registration due: November 25, 2014

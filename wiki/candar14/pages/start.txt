@@ -1,0 +1,135 @@
+
+
+{{:fuji.jpg?300&nolink|}}
+
+====== CANDAR'14 ======
+
+** The Second International Symposium on Computing and Networking **
+
+** --- Across Practical Development and Theoretical Research --- **
+
+** Mt. Fuji, Shizuoka, Japan, December 10-12, 2014 **
+
+Technically Cosponsored by [[http://www.ieice.org/iss/cpsy/jpn/|IEICE Technical Committee on Computer Systems]]
+===== Venue =====
+The symposium will be held at [[http://www.granship.or.jp/english/|Grandship]],  Shizuoka Convention & Arts Center in [[http://www.shizuoka-cvb.or.jp/tour_guide/en/|Shizuoka City]], Shizuoka Prefecture, Japan. Granship is located in front of the South Gate of JR Higashi Shizuoka Station. 
+
+
+{{:grandship1.jpg?225&nolink}}{{:grandship2.jpg?200&nolink}}{{:grandship3.jpg?200&nolink}}
+
+===== Introduction =====
+Following the success of past ICNC conferences, [[http://is-candar.org/icnc10/|2010 in Hiroshima]], [[http://is-candar.org/icnc11/|2011 in Osaka]], and [[http://is-candar.org/icnc12/|2012 in Okinawa]], and CANDAR symposium [[http://is-candar.org/candar13/|2013 in Matsuyama]],
+CANDAR 2014 will be held in Shizuoka, Japan. CANDAR 2014 will serve as a forum for exchanging the latest findings and experiences ranging from theoretical research to practical system development in all aspects of computing and networking including parallel and distributed systems, algorithms, architectures, and applications. In addition to technical sessions consisting of contributed papers, the symposium will include invited presentations, a poster session, tutorials, and [[workshops|workshops]]. We believe that participants will get new ideas and insight of computing and networking. CANDAR'14 will be held in [[http://www.shizuoka-cvb.or.jp/tour_guide/en/|Shizuoka City]], Japan, from December 10-12, 2014.  Shizuoka city is well-known for the foot of Mt. Fuji, the highest mountain in Japan. The Mt. Fuji has been selected as a UNESCO world heritage as a cultural heritage site in 2013.　
+
+===== Publication =====
+The symposium and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+Please note that CPS enforces a "no show" policy and only papers that are presented by an author at the symposium site will be sent for inclusion in the digital libraries
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== Scope and Interests =====
+The symposium invites papers on all aspects of parallel and distributed computing and networking, and their applications. Topics of interest include, but are not limited to: 
+
+Track1: Algorithms and Applications
+  * Randomized algorithms and probabilistic methods
+  * Scientific computing and numeric algorithms
+  * Approximation and optimization algorithms
+  * Image processing and computer graphics
+  * Dependable computing and reliability
+  * Data mining and information retrieval
+  * Real-time systems and applications
+  * Parallel and distributed algorithms
+  * Intelligent systems and computing
+  * Green computing and networking
+  * Stochastic modeling and analysis
+  * Software and system verification
+  * Wired and wireless networking
+  * Performance evaluation
+  * Multicore and multithreaded computing
+  * Scheduling and load balancing
+  * Theoretical foundations for big data
+
+Track 2:Architecture and Computer System
+  * Processor architectures
+  * Instruction, thread, and data-level parallelism
+  * Multi/Many-core architectures
+  * Power efficient architectures
+  * Accelerators
+  * Reconfigurable architectures
+  * CUDA/GPGPU
+  * Network-on-chip
+  * Emerging devices and their effect
+  * Embedded systems
+  * Dependable systems
+  * Parallel/High-performance systems
+  * Application specific systems
+  * Storage systems
+  * Architectures/systems for emerging applications
+
+Track 3: Networking and Grid
+  * Interconnection networks
+  * Ubiquitous computing systems
+  * Grid computing systems
+  * Resource allocation and management
+  * Cloud computing
+  * P2P networks
+  * Content delivery networks
+  * Wireless networks and mobile computing
+  * Ad-hoc and sensor networks
+  * Optical networks
+  * Access control and authorization
+  * Security protocols
+  * Cognitive Computing and Networking
+  * Opportunist Spectrum Allocation and Sensing
+  * QoS and Multimedia Computing
+  * Green Communications and Networking
+  * Vehicle Communications
+  * Network Architecture 
+  * Network Algorithms and Performance Evaluation
+  * Future Internet and Internet of Things
+  * Self-Organizing Networks
+
+Track 4: Software and Middleware
+  * Software System Architecture
+  * Web Services and SOA
+  * REST
+  * Internet/Distributed Computing
+  * Information Fusion
+  * Middleware Architecture
+  * Internet Middleware
+  * Access Control Technologies
+  * Information Filtering and Recommendation
+  * Component based Technologies
+  * Agent Technologies
+  * BYOD Technologies
+  * System Software
+  * Programming Language Processors
+  * Runtime Environment
+  * Operating Systems
+  * VM Technologies
+  * Software Tools
+  * Distributed Data and Knowledge based Systems
+  * Geographic Information Systems
+  * Simulation and Visualization
+===== Submission Instruction =====
+
+Please see [[Submission]] for the details.
+
+===== Publication =====
+The symposium and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+===== Important Dates =====
+ Please see [[schedule|Schedule]].
+
+===== Inquiry =====
+Please do not hesitate to write to organizer14@is-candar.org 
+===== Pronunciation =====
+CANDAR[kάndəru]
+
+
+{{like>show_faces=false}}
+
+{{keywords>CANDAR 2014,ISCANDAR,IS-CANDAR,Computing,Networking,Symposium,Conference}}

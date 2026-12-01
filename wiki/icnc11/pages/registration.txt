@@ -1,0 +1,64 @@
+====== Registration ======
+
+/*
+  * Final manuscript submission due: September 9, 2011.
+  * Paper Author Registration due: September 15, 2011.
+*/
+
+Registration includes Proceedings, entrance to the conference rooms, conference events (reception, banquet, etc), and coffee breaks.
+
+One paper author registration is necessary for each paper to be published in the ICNC 2011 Proceedings and ICNC 2011 Program. Even if an author has been accepted for two or more papers, a paper author registration is required to each of the papers.
+
+/*
+Registration must be paid though **[[http://www.icnc.info/reg/ICNCRegistration.html|The Paypal payment Web page]]**.
+*/
+
+/*
+Registration must be paid though the Paypal payment Web page:
+  * **[[http://www.icnc.info/reg/AdvanceRegistration.html|Advance Registration]]** 
+*/
+/*
+  * **[[http://www.icnc.info/reg/NCSSRegistration.html|NCSS Paper Author Registration]]**
+*/
+==== ICNC Regular Paper Author Registration ====
+  * 40,000 JPY for 8-10 pages.
+
+==== ICNC Short Paper Author Registration ====
+  * 35,000 JPY for 5-7 pages.
+
+==== Workshop (excluding WANC) Paper Author Registration ====
+  * 35,000 JPY for 5-7 pages.
+
+==== WANC Short Paper Author Registration ====
+  * 35,000 JPY for 4-5 pages.
+
+==== WANC Poster Paper Author Registration ====
+  * 30,000 JPY for 2-3 pages.
+
+==== NCSS Paper Author Registration (on or before October 30) ====
+  * 25,000 JPY for 2-10 pages.
+
+/*
+
+  * **[[http://www.icnc.info/reg/NCSSRegistration.html|The Paypal payment Web page for NCSS Paper Authors]]**
+
+*/
+==== Advance Registration (on or before October 30)====
+  * 20,000 JPY
+  * Advance Registration is applied to an attendee who has no ICNC main conference or workshop paper, or who has a paper but another author of the paper has registered as paper author registration for it.
+
+/*
+  * **[[http://www.icnc.info/reg/AdvanceRegistration.html|The Paypal payment Web page for Advance Registration]]**
+
+*/
+
+==== On-site Registration (Cash Payment Only)====
+  * 30,000 JPY
+
+/*
+===== Note: Extra Page Charge =====
+IEEE CPS paper upload site says that the author can purchase extra pages. However, the organizer of ICNC2011 decided not to charge it. So, the paper author registration fee for a 8-, 9-, 10-page regular ICNC paper is fixed 40,000 JPY.
+*/
+===== Refund and Cancellation Policy =====
+
+Refund is not possible for every paper author registration. Cancellations for the advance registration must be received in writing to icnc11@icnc.info on or before November 7, 2011, to receive a 70-percent refund. Cancellations received after November 7, 2011 are not entitled a refund.

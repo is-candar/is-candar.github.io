@@ -1,0 +1,3 @@
+====== Call for Workshops and Tutorials ======
+
+ICNC'12 solicits proposals for workshops and tutorials to be organized in conjunction with the main conference. All papers accepted for ICNC'12 workshops will be published from IEEE Computer Society. We welcome proposals on topics related to on all aspects of research results, ideas, development, and application in all areas of parallel and distributed computing. Please submit your proposal as an email to inquiry12@ic-nc.org. Please send tentative call for papers of the workshop by ** June 1, 2012**. For tutorials, please send the title and the 1-page abstract by **August 1, 2012**. 

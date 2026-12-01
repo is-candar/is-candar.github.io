@@ -1,0 +1,358 @@
+====== Program ======
+  * This page shows tentative program, which is subject to change.
+  * All oral presentations (excluding NCSS) will be of 25 minutes duration, which includes a 20-minute presentation and 5-minute question and discussion time.
+  * Oral presentations of NCSS will be 18 minutes dutation, which includes 15-minute presentation and 3-minute question and discussion time.
+  * The size of posters must be no more than A0 (1189mm(height) X 841mm (width)).
+  * Pushpins must be used to place posters on the boards.
+
+
+/*
+  * NCSS oral presentation will be of 20 minutes duration, which includes a 15-minute presentation and 5-minute question and discussion time.
+  * The dimension of the poster board is 84cm(height) X 59cm(width) (A1 size).
+*/
+
+===== December 4 (Wed) ======
+  * Registration: 8:30-17:00 (Room 5+7)
+
+^ Time ^ Place ^ Event ^
+| 9:00-9:15 | Room 6 | Welcome |
+| 9:15-10:15 | Room 6 | [[invited_talks#Keynote_1|Keynote 1]] (Research by Network Benchmarking Lab)|
+| 10:15-10:30 | | break |
+| 10:30-11:45 | Room 6 | [[invited_talks#Tutorial_1|Tutorial 1]] (Distance Constrained Labeling Problems)|
+|             | Room 1 | [[#CANDAR 1]] (Wireless Networks)|
+|             | Room 2 | [[#CSA 1]] (Many-core Computing) |
+| 11:45-13:00 | Room 5+7 |[[#Poster 1]] ([[#CSA Poster|CSA]],[[#WANC Poster|WANC]],[[#NCSS Poster 1|NCSS 1]])|
+| 13:00-14:15 | Room 6 | [[invited_talks#Tutorial_2|Tutorial 2]] (GPU-Accelerated Grid Computing) |
+|             | Room 1 | [[#CANDAR 2]] (P2P system) |
+|             | Room 2 | [[#CSA 2]] (OS and Virtual Machine) |
+| 14:15-14:30 | | break |
+| 14:30-15:45 | Room 6 | [[#CANDAR 3]] (GPGPU) |
+|             | Room 1 | [[#CANDAR 4]] (Grid and Network) |
+|            | Room 2| [[#CSA 3]] (Computer Architecture)|
+|            | Room 3 | [[#WANC 1]] (Algorithm) |
+| 15:45-16:00 | |break |
+| 16:00-17:40 | Room 6 | [[#CANDAR 5]] (FPGA) |
+|            | Room 1 | [[#CANDAR 6]] (Graph Theory) |
+|            | Room 2 | [[#CANDAR 7]] (Programming and Applications) |
+|            | Room 3 | [[#WANC 2]] (Computer System (1)) |
+| 19:00-21:00| Dogo Prince | Reception |
+
+===== December 5 (Thu) ======
+  * Registration: 8:45-17:00 (Room 5+7)
+
+^ Time ^ Room ^ Event ^
+| 9:15-10:15| Room 6 | [[invited_talks#Keynote_2|Keynote 2]] (Energy Efficient Network Services)|
+| 10:15-10:30| |break |
+| 10:30-11:45| Room 6 | [[#CANDAR 8]] (Distributed Systems) |
+|            | Room 1 | [[#CANDAR 9]] (Computer Architecture and Hardware) |
+|            | Room 2 | [[#ASON 1]] (Self-Organizing Network Applications)|
+|            | Room 3 | [[#NCSS 1]] (Computer Systems)| 
+| 11:45-13:00|        | [[#Poster 2]]　([[#AFCA Poster|AFCA]], [[#ASON Poster|ASON]], [[#BIR Poster|BIR]],[[#NCSS Poster 2|NCSS 2]]) |
+| 13:00-14:15| Room 6 | [[#NCSS 2]] (Applications) | 
+|            | Room 1 | [[#AFCA Keynote]]  (Simulations between async cellular automata) |
+|            | Room 2 | [[#ASON 2]] (Routing for Ad Hoc Networks)|
+|            | Room 3 | [[#BIR 1]] (Recognition of Cell Images)|
+| 14:15-14:30| | break |
+| 14:30-15:45| Room 6 | [[invited_talks#Tutorial_5|Tutorial 3]] (Introduction to Interconnection Networks)|
+|            | Room 1 | [[#AFCA 1]] (Fundamental properties) |
+|            | Room 2 | [[#ASON 3]] (Energy-aware Networking)|
+|            | Room 3 | [[#BIR 2]] (Methods and Tools for BioIamge Recognition)|
+| 15:45-16:00| |break |
+| 16:00-17:15| Room 6|[[invited_talks#Tutorial_5|Tutorial 4]] (Low-latency Networks for HPC)|
+|            | Room 1 | [[#AFCA 2]] (Physical and biological models) |
+|            | Room 2 | [[#ASON 4]] (P2P Streaming and Realtime Traffic)|
+| 19:00-21:00|Dogo Prince| Banquet |
+
+===== December 6 (Fri) ======
+  * Registration: 8:30-10:30 (Room 5+7)
+
+^ Time ^ Room ^ Event ^
+| 8:45-10:00| Room 6 | [[invited_talks#Tutorial_4|Tutorial 5]] (Challenges on 2-D and 3-D NoC)|
+|           | Room 1 | [[#AFCA 3]] (Cellular automata programming) |
+|           | Room 2 | [[#WANC 3]] (Computer System (2)) |
+|           | Room 3 | [[#PDAA 1]] (Distributed Systems) |
+| 10:00-10:15| | break |
+| 10:15-11:30| Room 1 | [[#AFCA 4]] (Traffic models) |
+|           | Room 2 | [[#WANC 4]] (Computer System (3)) |
+|           | Room 3 | [[#PDAA 2]] (Advanced Computing Paradigm)|
+| 11:45-     |Excursion||
+
+===== CANDAR main symposium ======
+==== CANDAR 1 ====
+
+
+  * **Wireless Networks**
+  * Chair: **Hiroaki Morino** (Shibaura Inst. of Tech.)
+  * A Routing Protocol for Cognitive Radio Ad Hoc Networks Giving Consideration to Future Channel Assignment, Celimuge Wu, Satoshi Ohzahata and Toshihiko Kato
+  * Improving Channel Usage in Networks Employing Dynamic Spectrum Access, Felipe Modesto, Jacir Bordim and André Drummond
+  * An Extension of Access-Point Aggregation Algorithm to Ensure Minimum Host Throughput for Wireless Local Area Networks, Ezharul Islam, Nobuo Funabiki, Toru Nakanishi and Kan Watanabe
+
+==== CANDAR 2 ====
+  * **P2P system**
+  * Chair: **Xiaohong Jiang** (Future Univ. Hakodate)
+  * Tree-Based Consistency Maintenance Scheme for Peer-to-Peer File Sharing Systems, Taishi Nakashima and Satoshi Fujita
+  * P2P Streaming Traffic Detection in Encrypted Tunnel, Chuan-Mu Tseng, Ling-Yao Chao and Tzong-Jye Liu
+  *  Peer-to-Peer AOI Management Scheme with Load Balancing of Master Peers, Yosuke Tamura and Satoshi Fujita
+
+
+==== CANDAR 3 ====
+  * ** GPGPU **
+  * Chair: **Frederic Loulerge** (Univ. of Orleans)
+  * A Fast Runtime Visualization of a GPU-Based 3D-FDTD Electromagnetic Simulation, Kota Aoki, Keisuke Dohi, Yuichiro Shibata, Kiyoshi Oguri and Takafumi Fujimoto
+  * The Random Address Shift to Reduce the Memory Access Congestion on the Discrete Memory Machine, Koji Nakano, Susumu Matsumae and Yasuaki Ito
+  * Sequential Memory Access on the Unified Memory Machine with Application to the Dynamic Programming, Koji Nakano
+
+==== CANDAR 4 ====
+   * ** Grid and Network**
+   * Chair: **Yamin Li** (Hosei Univ.)
+   * Combining AiG Agents with Unicore grid for improvement of user support, Kamil Łysik, Katarzyna Wasielewska, Marcin Paprzycki, Maria Ganzha, John Brennan, Violeta Holmes and Ibad Kuresh
+   * Improving RTT Fairness on CUBIC TCP, Tomoki Kozu, Yuria Akiyama and Saneyasu Yamaguchi
+   * Improving Response Time for Cassandra with Query Scheduling, Satoshi Fukuda, Ryota Kawashima, Shoichi Saito and Hiroshi Matsuo
+==== CANDAR 5 ====
+  * ** FPGA **
+  * Chair: **Shuichi Ichikawa** (Toyohashi Univ. of Tech.)
+  *  A Flexible-Length-Arithmetic Processor Using Embedded DSP Slices and Block RAMs in FPGAs,  Md. Nazrul Islam Mondal, Kohan Sai, Koji Nakano and Yasuaki Ito
+  * The Flexible Sound Synthesizer on an FPGA, Suguru Ochiai, Yoshiki Yamaguchi and Yuetsu Kodama
+  * An Efficient and Scalable Implementation of Sliding-Window Aggregate Operator on FPGA, Yasin Oge, Masato Yoshimi, Takefumi Miyoshi, Hideyuki Kawashima, Hidetsugu Irie and Tsutomu Yoshinaga 
+
+==== CANDAR 6 ====
+  * **Graph Theory**
+  * Chair: **Celimuge Wu** (Univ. of Electro-Communications)
+  * List Scheduling Strategies for Task Graphs with Data Parallelism, Yang Liu, Ittetsu Taniguchi, Hiroyuki Tomiyama and Lin Meng
+  * Convertibility and Conversion Algorithm of Well-Structured Workflow Net to Process Tree, Mohd Anuaruddin Bin Ahmadon and Shingo Yamaguchi
+  * Disjoint-Path Routing on Hierarchical Dual-Nets, Jun Arai and Yamin Li
+  * On Oriented Diameter of Star Graphs,  Satoshi Fujita
+==== CANDAR 7 ====
+
+  * ** Programming and Applications **
+  * Chair: **Teijiro Isokawa** (Univ. of Hyogo)
+  * Powerlists in Coq: Programming and Reasoning, Frederic Loulergue, Virginia Niculescu and Simon Robillard
+  * Feedback RBF GMDH-type Neural Network Using Principal Component-Regression Analysis and Its Application to Medical Image Diagnosis of Lung Cancer, Tadashi Kondo, Junji Ueno and Schoichiro Takao
+  * ASCII Art Generation using the Local Exhaustive Search on the GPU, Yuji Takeuchi, Daisuke Takafuji, Yasuaki Ito and Koji Nakano
+
+==== CANDAR 8 ====
+
+  * ** Distributed Systems**
+  * Chair: **Chisa Takano** (Hiroshima City Univ.)
+  *  Predicting Ship Behavior Navigating Through Heavily Trafficked Fairways by Analyzing AIS data on Apache HBase, Wayan Mahardhika Wijaya and Yasuhiro Nakamura
+  * Reducing the load of Metadata Server by changing cache policy dynamically in Distributed File System, Masaya Matsuno, Ryota Kawashima and Hiroshi Matsuo
+  *  A Runtime Environment for Supporting Research in Resilient HPC System Software & Tools,  Geoffroy Vallée, Thomas Naughton, Swen Böhm and Christian Engelmann
+
+
+==== CANDAR 9 ====
+  * **Computer Architecture and Hardware**
+  * Chair: **Yasuhiko Nakashima** (NAIST)
+  * Auto-Tuning GEMM Kernels for a Decoupled Access/Execute Architecture Processor, Zeng Zhao, Naijie Gu and Yangzhao Yang
+  * A co-processor design of an energy efficient reconfigurable accelerator CMA, Mai Izawa, Nobuyuki Ozaki, Yusuke Koizumi, Rie Uno and Hideharu Amano
+  * Hardware-Supported Pointer Detection for common Garbage Collections, Kei Ideue, Yuki Satomi, Tomoaki Tsumura and Hiroshi Matsuo
+===== 1st International Workshop on Computer Systems and Architectures ======
+
+==== CSA 1 ====
+  * ** Many-core Computing **
+  * Chair: **Susumu Matsumae** (Saga Univ.)
+  * Template Matching using DSP slices on the FPGA, Kaoru Hashimoto, Yasuaki Ito and Koji Nakano 
+  * Low Overhead Message Passing for High Performance Many-Core Processors, Sumeet S. Kumar, Mitzi Tjin A Djie and Rene Van Leuken
+  * Throughput and Power Efficiency Evaluation of Block Ciphers on Kepler and GCN GPUs, Naoki Nishikawa, Keisuke Iwai, Hidema Tanaka and Takakazu Kurokawa
+==== CSA 2 ====
+  * ** OS and Virtual Machine**
+  * Chair: **Shuichi Oikawa** (Univ. of Tsukuba)
+  * Unitron: Loadable Kernel Module for Adding Real-Time Functionality of uITRON to UNIX Kernel, Takashi Sato and Yoshikatsu Tada 
+  * Sharing Computing Resources with Virtual Machines by Transparent Data Access, Takuma Nakajima, Masato Yoshimi, Hidetsugu Irie and Tsutomu Yoshinaga
+==== CSA 3 ====
+  * ** Computer Architecture**
+  * Chair: **Lin Meng** (Ritsumeikan Univ.)
+  * Dynamic BTB Resizing for Variable Stages Superscalar Architecture, Tomoyuki Nakabayashi, Takahiro Sasaki and Toshio Kondo 
+  * An XOR-based approach to merging entries for instruction register files, Naoki Fujieda and Shuichi Ichikawa
+  * CAM Size Reduction Method for Auto-Memoization Processor by considering Characteristics of Loops,  Yuuki Shibata, Kazutaka Kamimura, Tomoaki Tsumura, Hiroshi Matsuo and Yasuhiko Nakashima
+
+=====1st International Workshop on Applications and Fundamentals of Cellular Automata=====
+==== AFCA Keynote ====
+  * Speaker: **Thomas Worsch** (University of Karlsruhe)
+  * Title: Simulations between asynchronous cellular automata for the standardization of their set of states and their neighborhood
+  * Chair: **Ferdinand Peper** (NICT)
+
+==== AFCA 1====
+  * **Fundamental properties**
+  * Chiar: **Jean-Baptiste Yunès** (Université Paris 7 - Denis Diderot)
+  * Continuity of Inverse Transition Relations of 2-Neighborhood Cellular Automata, Toshikazu Ishida and Shuichi Inokuchi
+  * Entropy of two-dimensional permutative cellular automata, Takao Namiki
+  * Computing on a simple asynchronous cellular automaton, Jia Lee, Ferdinand Peper and Katsunobu Imai
+
+
+==== AFCA 2 ====
+  * **Physical and biological models**
+  * Chair: **Katsunobu Imai** (Hiroshima University)
+  * Modeling of Stick-Slip Dynamic Behavior by Cellular Automata, Seiya Yamagishi and Shin Morishita
+  * Modeling of Grease Flow Based on Microstructural Interactions by Cellular Automata, Masanori Sato, Toshihiko Shiraishi and Shin Morishita
+  * Modeling Chemical Reactions in Protein Synthesis by a Brownian Cellular Automaton, Daichi Takata, Teijiro Isokawa, Ferdinand Peper and Nobuyuki Matsui
+
+
+====AFCA 3====
+  * **Cellular automata programming**
+  * Chair: Jia Lee (Chongqing University)
+  * Universal von Neumann Neighborhood Cellular Automata on Penrose Tilings, Kota Sato, Katsunobu Imai and Chuzo Iwamoto
+  * Moore and Von Neumann Neighborhood n-Dimensional Generalized Firing Squad Solutions Using Fields, Jean-Baptiste Yunès and Luidnel Maignan
+  * On Generalized FSSP Algorithms for Two-Dimensional Cellular Automata, Hiroshi Umeo
+
+
+====AFCA 4====
+  * **Traffic models**
+  * Chair: **Toshihiko Shiraishi** (Yokohama National University)
+  * A Cellular Automata Approach for Large-Scale Interconnection Network Simulation, Takashi Yokota, Kanemitsu Ootsu and Takeshi Ohkawa
+  * Road Network Determination by Cellular Automata Traffic Flow Simulation, Eisuke Kita, Wataru Nanya, Yukiko Wakita and Tatsuhiro Tamaki
+
+
+
+===== 6th International Workshop on Autonomous Self-Organizing Networks =====
+
+====ASON 1====
+  * Opening
+  * **Self-Organizing Network Applications**
+  * Chair: **Kenji Ishida** (Hiroshima City University)
+  * A study of optimization of IDDD (Information Delivery System for Deaf People in a Major Disaster), Atsushi Ito, Takao Yabe, Koichi Tsunoda, Kazutaka Ueda, Tohru Ifukube, Masahiro Fujii, Yu Watanabe, Yuko Hiramatsu, Yoshiaki Kakuda, Tomoyuki Ohta, Akira Sasaki and Hirochika Yuda
+  * Group based two layer multicast for wireless mesh networks supporting mobile sources, Hiroaki Morino and Ryoma Iio
+
+====ASON 2====
+  * **Routing for Ad Hoc Networks**
+  * Chair: **Hiroaki Morino** (Sibaura Institute of Technology)
+  * Packet Delivery Probability in Two-Hop Relay MANETs with Hybrid Routing, Bin Yang, Yin Chen, Yuezhi Zhou and Xiaohong Jiang
+  * A Depth First Forwarding (DFF) Extension for the LOADng Routing Protocol, Thomas Clausen, Jiazi Yi, Antonin Bas and Ulrich Herberg
+  * A Node-disjoint Multipath Scheme for Secure Dispersed Data Transfer in Ad Hoc Networks, Takahide Uemori, Eitaro Kohno and Yoshiaki Kakuda
+
+====ASON 3====
+  * **Energy-aware Networking**
+  * Chair: **Atsushi Ito** (KDDI R&D Labs.)
+  * A Self-Organized Clustering for Transmission Power Control Adapting to Change of Node Density in MANETs, Kenji Yui, Shinji Inoue and Yoshiaki Kakuda
+  * Characteristics of Autonomously Configured Structure Formation Based on Power Consumption and Data Transfer Efficiency, Ryo Hamamoto, Chisa Takano, Kenji Ishida and Masaki Aida
+  * End-System Approaches to Energy Consumption Efficiency for Content Distribution Service in Information-Centric Networking, Xuefeng Bai, Marie Hirose, Fumio Natsu, Hiroshi Aoki, Tomoyuki Hotta, Takahiro Kato and Kenichi Nakamura
+====ASON 4====
+  * **P2P Streaming and Realtime Traffic**
+  * Chair: **Jiazi Yi** (LIX, Ecole Polytechnique)
+  * A Hybrid Adaptive Localization Strategy for Peer-to-Peer Video on Demand, Gene Paul Quevedo, Roel Ocampo and Cedric Angelo Festin
+  * A Method for Extremely Scalable and Low Demand Live P2P Streaming based on Variable Bitrate, Marat Zhanikeev
+  * Modeling and Analysis of Spectrum Handoffs for Real-Time Traffic in Cognitive Radio Networks, Ling Hou, Kai-Hau Yeung and Kin-Yeung Wong
+=====1st International Workshop on BioImage Recognition=====
+==== BIR 1 ====
+  * ** Recognition of Cell Images **
+  * Chair: **Hideo Yokota** (RIKEN)
+  * Detection and Tracking Protein Molecules in Fluorescence Microscopic Video, Kensho Fujisaki, Ayumi Hamano, Kenta Aoki, Yaokai Feng, Seiichi Uchida, Masahiko Araseki, Yuki Saito and Toshiharu Suzuki
+  * Counting in Intracellular Images using Partial Least Squares Regression and Correlation between Features, Shohei Kumagai and Kazuhiro Hotta
+  * A novel performance evaluation system for fluorescent cell image segmentation, Satoko Takemoto, Shin Yoshizawa, Yuki Tsujimura and Hideo Yokota
+
+==== BIR 2 ====
+  * **Methods and Tools for BioIamge Recognition **
+  * Chair: **Takio Kurita**(Hiroshima University)
+  * Early Detection and Continuous Quantization of Plant Disease Using Template Matching and Support Vector Machine Algorithms, Rong Zhou, Shun'ichi Kaneko, Fumio Tanaka, Miyuki Kayamori and Motoshige Shimizu
+  * Relaxed conditional hierarchical statistical shape model of multiple organs, Reito Oshima, Atsushi Saito, Hidefumi Watanabe, Akinobu Shimizu and Shigeru Nawano
+  * Biomedical Image Communication Platform, Masahiko Morita, Takehiro Tawara, Masaomi Nishimura, Shin Yoshizawa, Bukai Chou, Ippei Kuroki, Takashi Ijiri, Yuki Tsujimura, Ryutaro Himeno and Hideo Yokota
+
+=====5th International Workshop on Parallel and Distributed Algorithms and Applications=====
+
+==== PDAA 1 ====
+  * **Distributed Systems**
+  * Chair: **Tsutomu Inamoto** (Ehime University)
+  * Network Connectivity Recovering Using Cooperative Links in Wireless Networks, Ulisses Rodrigues Afonseca, Thiago Fernandes Neves and Jacir Luiz Bordim
+  * Decreasing the locks by isolating the concurrent execution in Microprotocol Framework, Daiki Higashihara and Xavier Defago
+  * (NO-SHOW) Game Analysis of Workload Factoring with the Hybrid Cloud, Xiaohong Wu, Yonggen Gu and Guoqiang Li
+
+==== PDAA 2 ====
+  * ** Advanced Computing Paradigm**
+  * Chair: **Felipe Modesto** (University of Brasilia)
+  * Regression analysis using modular structured neural network, Yasuo Mitani
+  * Intermittently Proving Dynamic Programming to Solve Infinite MDPs on GPUs,  Tsutomu Inamoto, Yoshinobu Higami and Shin-Ya Kobayashi
+
+=====4th International Workshop on Advances in Networking and Computing=====
+==== WANC 1 ====
+  * **Algorithm**
+  * Chair: **Takashi Yokota** (Utsunomiya University)
+  * Dual Mutation Strategies and Dual Crossover Strategies for Differential Evolution, Sheng-Ta Hsieh, Huang-Lyu Wu and Tse Su
+  * RFID Multi-hop Relay Algorithms with Active Relay Tags in Tag-Talks-First Mode, Meilin Wang and Kai Hau Yeung
+  * Sufficient Condition on Refactorizability of Acyclic Extended Free Choice Workflow Nets to Acyclic Well-Structured Workflow Nets, Yuki Murakami, Ichiro Toyoshima and Shingo Yamaguchi
+
+==== WANC 2 ====
+  * **Computer System (1)**
+  * Chair: **Takahiro Sasaki** (Mie University)
+  * Efficient Data Communication using Dynamic Switching of Compression Method, Masayuki Omote, Kanemitsu Ootsu, Takeshi Ohkawa and Takashi Yokota
+  * Implementation and Evaluation of The JobTracker Initiative Task Scheduling on Hadoop, Kazuki Yamazaki, Ryota Kawashima, Shoichi Saito and Hiroshi Matsuo
+  * An Adaptive Routing of the 2-D Torus Network Based on Turn Model, Yasuyuki Miura, Kazuya Matoyama, Kentaro Shimozono and Shigeyoshi Watanabe
+
+==== WANC 3 ====
+  * **Computer System (2)**
+  * Chair: **Shibata Yuichiro** (Nagasaki University)
+  * The Performance Evaluation of Link-Sharing Method of Buffer in NoC Router, Naohisa Fukase, Yasuyuki Miura, M.M. Hafizur Rahman and Sigeyosi Watanabe
+  * Exploration of Highly Accurate Path Prediction Mechanism using Detailed Path History, Hiroyoshi Jutori, Takanobu Baba, Kanemitsu Ootsu, Takeshi Ohkawa and Takashi Yokota
+  * Runtime Overhead Reduction in Automated Parallel Processing System using Valgrind, Takayuki Hoshi, Kanemitsu Ootsu, Takeshi Ohkawa and Takashi Yokota
+
+==== WANC 4 ====
+  * **Computer System (3)**
+  * Chair: **Kanemitsu Ootsu** (Utsunomiya University)
+  * Preliminary Analysis of A Write Reduction Method for Non-Volatile Main Memory on Jikes RVM, Gaku Nakagawa and Shuichi Oikawa
+  * SEOS: Hardware Implementation of Real-Time Operating System for Adaptability, Soon Ee Ong, Siaw Chen Lee, Noohul Basheer Zain Ali and Fawnizu Azmadi Hussin
+  * FabCache: Cache Design Automation for Heterogeneous Multi-core Processors, Takaki Okamoto, Tomoyuki Nakabayashi, Takahiro Sasaki and Toshio Kondo
+
+===== 3rd International Workshop on Networking, Computing, Systems, and Software =====
+==== NCSS 1 ====
+  * **Computer System**
+  * Chair: **Duhu Man** (Hiroshima University)
+  * Towards Fast Deploying the Coordinated Storage, Computing, and Networking Cloud Service: the Ezilla Toolkit, Chi-Ming Chen, Yi-Lun Pan, Hsi-En Yu, Chang-Hsing Wu, Hui-Shan Chen and Kuo-Yang Cheng
+  * Proposal of framework for developing the device driver of the Android, Naoto Ogawa and Shuichi Oikawa
+  * Test Methodology for Real-Time Operating System, Siaw Chen Lee, Soon Ee Ong and Noohul Basheer Zain Ali
+  * Implementation of Tree Arbiter for FPGA and Metastability Analysis, Manami Ogino, Tomoyuki Yokogawa, Masafumi Kondo, Yoichiro Sato and Kazutami Arimoto
+
+==== NCSS 2 ====
+  * ** Applications **
+  * Chair: **Md. Nazrul Islam Mondal** (Hiroshima University)
+  * RFID Technology Combined with IoT Application in Medical Nursing System, Chao-Hsi Huang and Kung-Wei Cheng
+  * Performance Study of Non-blocking Collective Communication Implementations Toward Adaptive Selection, Tsuyoshi Okuma and Takeshi Nanri
+  * Topology Aware Performance Prediction of Collective Communication Algorithms on Multi-Dimensional Mesh/Torus, Hironobu Sugiyama, Yoshiyuki Morie and Takeshi Nanri
+  * A Novel Approach for Segmenting the Lateral Ventricle from CT Brain Image via Active Contour without Edge, Bharima Clangphukhieo, Pakinee Aimmanee and Bunyarit Uyyanonvara
+===== Poster 1=====
+==== CSA Poster ====
+  * A CAM Based Separated BTB for Superscalar Prossor, Kosaku Fukuda, Lin Meng, Takeshi Kumaki and Takeshi Ogura
+  * Future Non-Volatile Memory Storage Architecture and File System Interface, Shuichi Oikawa and Satoshi Miki
+  * Filtering Insertions into A Small Instruction Cache in Embedded Processors, Tomoaki Ukezono
+
+==== WANC Poster ====
+  * An Improved Differential Evolution with Efficient Parameters Adjustment, Sheng-Ta Hsieh, Tse Su and Huang-Lyu Wu
+  * Fuzzy Neural Network-Based Influenza Diagnostic System, Chun-Ling Lin, Sheng-Ta Hsieh and You-Jhong Hu
+  * Peer-to-Peer Content Delivery System with Bounded Traffic Between Autonomous Systems, Ryota Kanzaki and Satoshi Fujita
+  * Measuring and Improving Application Launching Performance on Android Devices, Kyosuke Nagata, Yuta Nakamura, Shun Nomura and Saneyasu Yamaguchi
+  * TinyCSE: Tiny Computer System for Education, Ryosuke Nakamura, Yasuaki Ito and Koji Nakano
+
+==== NCSS Poster 1====
+  * Traffic Adaptive Priority Assignment Scheme for Congestion in IEEE 802.15.4 Networks, Young-Duk Kim, Kook-Rae Cho, Jong-Wuk Son and Hui-Sup Cho
+  * Pedestrian Tracking based on Hybrid Structure Filters, ChinLun Lai and LiYin Lee
+  * A Study on Optimal Parameter Estimation of Bilateral Filter Using Distribution Distance, Taiki Makishi, Chikatoshi Yamada and Shuichi Ichikawa
+  * Single Frame Super Resolution using Reconstruction Method, Fumiya Sadoyama, Chikatoshi Yamada and Shuichi Ichikawa
+  * Detection and Prohibition of NAT for Network User Authentication Gateway System ``Opengate", Mitsuhiro Suenaga, Hisaharu Tanaka, Makoto Otani, Yasuhisa Okazaki and Kenzi Watanabe
+  * Extending a Social Network Service on a Visualization Cloud Service for Deep-Sea Drilled Core Database, Kyoko Toyota, Yuto Kuroda, Ryo Jozaki, Hiroki Ito, Dasheng Gao, Shinichi Yamagiwa, Toshio Hisamitsu and Koichi Wada
+  * Abnormal Web Traffic Detection Using Connection Graph, Manh Cong Tran, Lee Heejeong, and Yasuhiro Nakamura
+  * High-Speed Implementation of Encryption Circuit using a High-Level Synthesis Tool, Masashi Watanabe, Keisuke Iwai, Hidema Tanaka and Takakazu Kurokawa
+  * Sport support system using realtime audio feedback, Yuki Yamamoto, Daisuke Takafuji, Yasuaki Ito, Koji Nakano and Tomoko Kashima
+  * Neural Network Parallel Algorithm for Missile Interceptor Allocation Problem, Kanae Yamaoka, Keisuke Iwai, Hidema Tanaka and Takakazu Kurokawa	
+===== Poster 2=====
+==== AFCA Poster ====
+  * Formal Proofs for Automata and Sticker Systems, Hisaharu Tanaka, Issei Sakashita, Shuichi Inokuchi and Yoshihiro Mizoguchi
+  * Constructing cellular automaton models from observation data, Akane Kawaharada and Makoto Iima
+
+==== ASON Poster ====
+  * On the Importance of Realistic Correlated Shadow Fading Modeling for Mobile Ad-Hoc Networks, Jörg Fischer, Frederik Beer, Hendrik Lieske, Joerg Robert, Jörn Thielecke and Albert Heuberger
+  * Experimental Evaluation of MANET Based on Autonomous Clustering and P2P Overlay Network, Shoma Nakahara, Tomoyuki Ohta and Yoshiaki Kakuda
+  * The Assessment Information Acquisition and Dissemination System Based on Delay and Disruption Tolerant MANETs for the Hiroshima National Confectionery Exposition, Yuya Kitaura, Yuri Tsutsui, Koji Taketa, Eitaro Kohno, Shinji Inoue, Tomoyuki Ohta and Yoshiaki Kakuda
+  * Estimating the battery consumption of data processing in a wireless sensor nod, Qian Zhao and Yukikazu Nakamoto
+  * Dynamic Piece Uploading for Initial Seeding Method on BitTorrent-like P2P Systems, Junichi Funasaka
+
+==== BIR Poster ====
+  * Training strategy for performance improvement in computer-assisted detection of lesions: based on multi-institutional study in teleradiology environment, Yukihiro Nomura, Yoshitaka Masutani, Soichiro Miki, Shouhei Hanaoka, Mitsutaka Nemoto, Takeharu Yoshikawa, Naoto Hayashi and Kuni Ohtomo
+  * A multiple anatomical landmark detection system for body CT images, Shouhei Hanaoka, Yoshitaka Masutani, Mitsutaka Nemoto, Yukihiro Nomura, Soichiro Miki, Takeharu Yoshikawa, Naoto Hayashi and Kuni Ohtomo
+  * Post-processing of anatomical landmark detection: Distance error reduction by pictorial structure matching-based method, Mitsutaka Nemoto, Yoshitaka Masutani, Syouhei Hanaoka, Yukihiro Nomura, Kuni Ohtomo, Soichiro Miki, Takeharu Yoshikawa and Naoto Hayashi
+  * Digital Shape Reconstruction of Vocal Tracts from MRI Images, Takashi Michikawa, Hiromasa Suzuki and Ryosuke Kimura
+  * Stable Marriage Algorithm for Tracking Intracellular Objects, Ayumi Hamano, Kensho Fujisaki, Seiichi Uchida and Osamu Shiku
+  * Vision-based Tracking for Ecology Analysis of the Cricket, Yasutake Okuda, Satoru Takahashi, Kuniaki Kawabata, Hitoshi Aonuma, Kenji Iwata and Yutaka Satoh
+  * Medaka Observation based on Rotation Invariant Features, Ryutaro Tanaka, Yasutake Okuda, Satoru Takahashi, Shoji Oda and Shun'Ichi Kaneko
+
+==== NCSS Poster 2 ====
+  * Fast image component labeling on the GPU (Preliminary version), Akihiko Kasagi, Koji Nakano and Yasuaki Ito
+  * Designing a New Memory Management Unit for Hybrid Memory, Hirotaka Kawata and Shuichi Oikawa
+  * Proposal of Less Trap Architecture with Better Cache Utilization, Motoharu Nakajima and Shuichi Oikawa
+  * Comparison of GPU Implementations of Row-wise and Column-wise Fundamental Algorithms, Daisuke Takafuji, Yasuaki Ito and Koji Nakano

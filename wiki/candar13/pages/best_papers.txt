@@ -1,0 +1,13 @@
+====== Best Papers ======
+=====CANDAR Best Papers=====
+  * Improving RTT Fairness on CUBIC TCP, Tomoki Kozu, Yuria Akiyama and Saneyasu Yamaguchi
+  * Predicting Ship Behavior Navigating Through Heavily Trafficked Fairways by Analyzing AIS data, Wayan Mahardhika Wijaya and Yasuhiro Nakamura
+
+===== ASON Best Paper =====
+  * Group based two layer multicast for wireless mesh networks supporting mobile sources, Hiroaki Morino and Ryoma Iio
+
+===== BIR Best Paper =====
+  * Early Detection and Continuous Quantization of Plant Disease Using Template Matching and Support Vector Machine Algorithms, Rong Zhou, Shun’ichi Kaneko, Fumio Tanaka, Miyuki Kayamori and Motoshige　Shimizu
+
+===== WANC Best Paper =====
+  * The Performance Evaluation of Link-Sharing Method of Buffer in NoC Router, Naohisa Fukase, Yasuyuki Miura, M.M.Hafizur Rahman and Sigeyosi Watanabe
