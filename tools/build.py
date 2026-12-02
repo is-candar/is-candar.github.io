@@ -130,13 +130,18 @@ def layout(title, body, nav="", banner="", home="/", site_title="CANDAR", canoni
 """
 
 
-def drop_photo_links(h):
-    # photo pages are not published
-    return re.sub(r'<a href="(?:/[^"]*)?/photo[^"]*"[^>]*>(.*?)</a>', r"\1", h)
+def drop_photo_links(h, y):
+    """Photo pages are not published: unlink them, unless this year kept its photo page."""
+    kept = y.page_url("photo")
+    def sub(m):
+        return m.group(0) if m.group(1) == kept else m.group(2)
+    return re.sub(r'<a href="((?:/[^"]*)?/photo[^"]*)"[^>]*>(.*?)</a>', sub, h)
 
 
-def clean_nav(h):
-    h = re.sub(r'<li><a href="(?:/[^"]*)?/photo[^"]*"[^>]*>[^<]*</a>\s*</li>', "", h)
+def clean_nav(y, h):
+    kept = y.page_url("photo")
+    h = re.sub(r'<li><a href="((?:/[^"]*)?/photo[^"]*)"[^>]*>[^<]*</a>\s*</li>',
+               lambda m: m.group(0) if m.group(1) == kept else "", h)
     # drop menu entries that point to pages that no longer exist (photos, hidden pages)
     h = re.sub(r'<li><span class="wikilink-missing">[^<]*</span>\s*(?=</li>)</li>', "", h)
     return h
@@ -153,14 +158,14 @@ def build_year(y, sitemap):
         shutil.copytree(y.dir / "media", out / "_media", dirs_exist_ok=True)
     nav = ""
     if y.nav_id:
-        nav = clean_nav(Renderer(Ctx(y, y.nav_id)).render(y.pages[y.nav_id].read_text(encoding="utf-8", errors="replace")))
+        nav = clean_nav(y, Renderer(Ctx(y, y.nav_id)).render(y.pages[y.nav_id].read_text(encoding="utf-8", errors="replace")))
     banner = "" if y.current else (f'<div class="banner">This is the archived website of {esc(y.title)}. '
                                     f'For the latest CANDAR, visit <a href="/">the CANDAR home page</a>.</div>')
     for pid, f in y.pages.items():
         if pid in ("navigation", "sidebar") or pid.startswith("navigation_"):
             continue
         src = f.read_text(encoding="utf-8", errors="replace")
-        body = drop_photo_links(Renderer(Ctx(y, pid)).render(src))
+        body = drop_photo_links(Renderer(Ctx(y, pid)).render(src), y)
         url = y.page_url(pid)
         title = f"{page_heading(src, pid)} [{y.title}]"
         dst = DOCS / urllib.parse.unquote(url.strip("/")) / "index.html"

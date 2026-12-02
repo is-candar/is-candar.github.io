@@ -6,7 +6,8 @@ Copies only what is publicly visible:
   - conf title -> wiki/<path>/site.json
 Never copies conf/users.auth.php or anything else from conf/.
 
-usage: python -I tools/import_dokuwiki.py <extracted dokuwiki dir> <public path, e.g. candar17>
+usage: python -I tools/import_dokuwiki.py <extracted dokuwiki dir> <public path, e.g. candar17> [page ids to keep, comma separated]
+  e.g. ... candar26 photo   keeps the photo page (a link to an external photo share) of the current year
 """
 import json, re, shutil, sys, urllib.parse
 from pathlib import Path
@@ -24,7 +25,9 @@ def acl_hidden(conf):
                 hidden.append(line[0])
     return hidden
 
-def is_hidden(pid, hidden):
+def is_hidden(pid, hidden, keep=()):
+    if pid in keep:
+        return False
     for h in hidden:
         if h == pid or (h.endswith(":*") and pid.startswith(h[:-1])) or h == "*":
             return True
@@ -46,7 +49,8 @@ def shrink(src, dst):
     shutil.copy2(src, dst)
     return False
 
-def main(src, path):
+def main(src, path, keep=""):
+    keep = tuple(k for k in keep.split(",") if k)
     src = Path(src); out = Path(__file__).resolve().parent.parent / "wiki" / path
     if out.exists():
         shutil.rmtree(out)
@@ -67,7 +71,7 @@ def main(src, path):
     for f in sorted(pages.rglob("*.txt")):
         rel = f.relative_to(pages).with_suffix("")
         pid = ":".join(urllib.parse.unquote(p) for p in rel.parts)
-        if is_hidden(pid, hidden):
+        if is_hidden(pid, hidden, keep):
             skipped += 1; continue
         dst = out / "pages" / Path(*[urllib.parse.unquote(p) for p in rel.parts]).with_suffix(".txt")
         dst.parent.mkdir(parents=True, exist_ok=True)
@@ -85,8 +89,8 @@ def main(src, path):
         else:
             shutil.copy2(f, dst)
         nm += 1
-    (out / "site.json").write_text(json.dumps({"title": title, "nav_bg": nav_bg, "hidden_acl": hidden}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / "site.json").write_text(json.dumps({"title": title, "nav_bg": nav_bg, "hidden_acl": hidden, "kept": list(keep)}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{path}: title={title!r} pages={n} (skipped {skipped}) media={nm} (shrunk {shrunk})")
 
 if __name__ == "__main__":
-    main(*sys.argv[1:3])
+    main(*sys.argv[1:4])
