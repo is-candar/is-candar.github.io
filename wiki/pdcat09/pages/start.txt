@@ -1,0 +1,33 @@
+{{hiroshima2.png?480|Hiroshima}}
+
+====== PDCAT'09 ======
+**The Tenth International Conference on Parallel and Distributed Computing, Applications and Technologies (PDCAT)** is a major forum for scientists, engineers, and practitioners throughout the world to present the latest research, results, ideas, developments and applications in all areas of parallel and distributed computing. Following PDCAT’00 in Hong Kong, PDCAT’01 in Taipei, PDCAT’02 in Kanazawa, Japan, PDCAT’03 in Chengdu, China, PDCAT’04 in Singapore, PDCAT’05 in Dalian, China, PDCAT’06 in Taipei, Taiwan, PDCAT’07 in Adelaide, Australia, PDCAT’08 in Dunedin, New Zealand, **PDCAT’09 will be held in Hiroshima, Japan from 8–11 of December, 2009**.
+
+
+====== Important Dates ======
+  * **Workshop proposal due**: <del>May 1, 2009</del> (Closed)
+  * **PDCAT09 Paper submission due**: <del>June 15, 2009</del> (Closed)
+  * **Workshops paper submission due**: <del> July 1, 2009</del> (Closed)
+  * **Author notification**: <del> August 1, 2009 </del> August 6, 2009
+  * **Tutorial proposal due**: <del> August 1, 2009 </del> (Closed)
+  * **Camera-ready version due**: <del> September 1, 2009 </del> September 25 (for all PDCAT main conference and its workshops papers)
+  * **Author registration due**: <del> September 25, 2009 </del>
+  * **Advance registation due **: October 30, 2009
+  * **Hiroshima University Dormitory Reservation due**: October 30, 2009
+  * **Conference**: December 8-11, 2009
+
+{{hirohsima-u.jpg|}}
+
+====== Final Manuscript and Registration ======
+Please see [[Author Resources]] and [[Registration]].
+
+====== Workshops ======
+Four workshops will be held in conjunction with PDCAT main conference.
+Please see [[workshops|Workshops]] for the details.
+
+  - [[http://senami.aut.ac.nz/|2nd International Workshop on Sensor Networks and Ambient Intelligence(SENAMI 2009)]]
+  - [[http://www.arch.cs.titech.ac.jp/updas/
+|Workshop on Ultra Performance and Dependable Acceleration Systems]]
+  - [[wras|Second International Workshop on Reliability, Availability, and Security (WRAS 2009)]]
+  - [[http://www.cs.hiroshima-u.ac.jp/pdaa/|International Workshop on Parallel and Distributed Algorithms and Applications (PDAA)]]
+

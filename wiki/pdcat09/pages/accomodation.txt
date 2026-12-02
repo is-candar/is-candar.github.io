@@ -1,0 +1,95 @@
+====== Accomodation ======
+
+**Hotels around Hiroshima University** costs 4,000-7,000 JPY (=40-70 USD) for single room per night and 8,000-11,000 JPY (=80-110 USD) for double/twin room per night. Most hotels offer free wired and/or wireless Internet connection. 
+Please see {{:hotels.pdf|}} for the location of hotels.
+
+===== Saijo Hakuwa Hotel =====
+  * [[http://saijo-hakuwahotel.com/|Saijo Hakuwa Hotel]] (Japanese only)
+  * This hotel is located in front of Hiroshima University.
+  * 5-minute walk to the conference site.
+
+==== Room Rate ====
+^ Room Type ^ Single Occupancy ^ Double Occupancy ^ Triple Occupancy ^
+| Single Room | 6,500 JPY | 9,500 JPY | - |
+| Twin Room A | 9,000 JPY | 12,000 JPY | 15,000 JPY |
+| Twin Room B | 10,000 JPY | 13,000 JPY | 16,000 JPY |
+| Suite Room | 20,000 JPY | 25,000 JPY | 30,000 JPY |
+| Japanese-stype Room | 12,000 JPY | 15,000 JPY| 18,000 JPY |
+
+Breakfast: 500 JPY/person, Extra bed: 3,000 JPY/person
+
+==== Reservation ====
+  * Japanese residents can make reservations through the hotel web page [[http://saijo-hakuwahotel.com/|Saijo Hakuwa Hotel]].
+  * Foreigners living outside Japan can send reservation request directly to the hotel email address info@saijo-hakuwahotel.com
+  * For reservation request, please use the form below.
+
+   Name:
+   Home Address:
+   Home Phone Number:
+   Email Address:
+   Sex: (Male/Female)
+   Check-in Date:
+   Check-out Date:
+   Number of Guests:
+   Room Type:
+   Breakfast: (Yes/No)
+   Payment Method: (Cash/Credit Card)
+
+===== Toyoko Inn Higashi-Hiroshima Saijo Ekimae =====
+  * [[http://www.toyoko-inn.com/e_hotel/00160/index.html|Toyoko Inn Higashi-Hiroshima Saijo Ekimae]]
+  * In front of JR Saijo Station.
+  * 10 minutes/280 JPY by bus to Hiroshima University.
+  * Reservations can be made though the web page above.
+
+===== Green Hotel Morris Higashi-Hiroshima =====
+  * [[http://www.hotel-morris.co.jp/higashi-hiroshima/|Green Hotel Morris Higashi-Hiroshima]]
+  * 10 minute walk from JR Saijo Station
+  * 10 minutes/240JPY by bus to Hiroshima University.
+  * Reservations can be made through the web page above.
+  * Reservations also can be made through [[http://web.travel.rakuten.co.jp/portal/my/info_page_e.Eng?f_no=43917|Rakuten Travel Web site]].
+
+===== Hiroshima Airport Hotel =====
+  * [[http://www.h-airporthotel.co.jp/airporthotel/|Hiroshima Airport Hotel]](Japanese Only)
+  * 5-min walk from Hiroshima Airport.
+  * Reservations can be made through [[https://www.ee-yoyaku.com/h-airporthotel/english/rooms/|English Researvation Page]].
+
+/**
+  * ===== Yamanaka Kaikan (Hiroshima University Dormitory) =====
+  * We arrange **Yamanaka Kaikan** (Hiroshima University Dormitory) rooms (single occupancy only) for registered attendee.
+  *   * The room is typical student dormitory one with shared toilet and shared bathroom.
+  *   * Single room only. No room for two or more people.
+  *   * No towel is provided.
+  *   * No internet access is provided.
+  *   * 20 minute walk to the conference site.
+  *   * 10 minutes by bus from JR Saijo Station.
+  *   * We accept the reservation until **October 30**
+  *   * The reservation is first-come first-served.
+  *   * As of Oct 13, 6 rooms have been reserved out of 18 rooms.
+  *   * The earliest check-in date is **December 7**, and the latest check-out date is **December 12**.
+  *   * Guests must get the room key at the registration desk of the conference site between **17:00PM-19:00PM** if they check-in on **December 7**.
+  *   * Guests must get the room key at the registration desk of the conference site between **17:00PM-18:00PM**  if they check-in **on or after December 8**.
+  *   * Since the check-in time is limitted, we recommend guests to stay regular hotel for the first night.
+  *   * The room charge is 1,000JPY/per night.
+  *   * Advance payment is required. We will send the URL of **Paypal** for the advance payment after we receive the reservation request.
+  *   * We will charge 1,000JPY/person for each reservation.
+  *   * No cancellation is possible after the payment.
+  *   * For reservation request, please email the form below to: pdcat09-dorm@cs.hiroshima-u.ac.jp
+  * 
+  *    Name:
+  *    Affiliation:
+  *    Email Address:
+  *    Check-in Date: (must be on or after December 7)
+  *    Check-in Time: (must be 17:00PM-19:00PM on December 7,
+  *    and 17:00PM-18:00PM on or after December 8)
+  *    Check-out Date: (must be on or before December 12)
+  *    Cehck-out Time: (must be on or before 10:00AM
+  */
+
+===== Location by Google Map =====
+   * [[http://maps.google.co.jp/maps?hl=ja&ie=UTF8&ll=34.431198,132.743401&spn=0.001066,0.001682&z=19|JR Saijo Station]](JR西条)
+   * [[http://maps.google.co.jp/maps?hl=ja&ie=UTF8&ll=34.430379,132.743112&spn=0.001066,0.001682&z=19|Toyoko Inn Higashi Hiroshima Saijo Ekimae]](東横イン東広島西条駅前)
+   * [[http://maps.google.co.jp/maps?hl=ja&ie=UTF8&ll=34.423445,132.742234&spn=0.001066,0.001682&z=19|Hotel Green Morris Higashi Hiroshima]](東広島グリーンホテルモーリス)
+   * [[http://maps.google.co.jp/maps?hl=ja&ie=UTF8&ll=34.404588,132.721659&spn=0.001067,0.001682&z=19|Yamanaka Kaikan (Hiroshima University Dormitory)]](山中会館)
+   * [[http://maps.google.co.jp/maps?hl=ja&ie=UTF8&ll=34.406195,132.711488&spn=0.001067,0.001682&z=19|Saijo Hakuwa Hotel]](西条HAKUWAホテル)
+   * [[http://maps.google.co.jp/maps?hl=ja&ie=UTF8&ll=34.402481,132.712306&spn=0.001082,0.001878&z=19|Hiroshima University Gakushi Kaikan]](広島大学学士会館)
+

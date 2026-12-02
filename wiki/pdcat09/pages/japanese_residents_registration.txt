@@ -1,0 +1,23 @@
+==== Registration for Japanese residents ====
+
+==　日本在住の方へ、 ==
+Paypalの手数料が高いため、PDCAT参加登録費は、なるべく銀行振込で願いします。
+11月10日まで受け付けます。
+  * 銀行名：広島銀行　（銀行コード0169）
+  * 支店：西条南支店　（店番207）
+  * 口座番号：3147610 （普通預金口座）
+  * 口座名義：ピーデーキヤツトウンエイカイ　（PDCAT運営会代表中野浩嗣）
+
+銀行口座に振り込まれる方は、Paypalの手数料相当分等（2,000円）を割引します。**2,000円を差し引いてお支払いください**。
+例えば、「Regular Paper Author Registration 8ページ」の場合は48,000円をお振込下さい。
+ただし、**振込手数料はご負担ください**。
+振込まれた方は電子メールでpdcat09@cs.hiroshima-u.ac.jpに以下の情報をお知らせください。
+  * 振込日：（例：9月15日）
+  * 振込金額：（例：38,000円）
+  * Paper No.：（例：100）
+  * Paper Title：（例：Parallel Sorting Algorithm）
+  * Paper Type and Pages：（例：Workshop, 6 pages）
+  * Name：（例：Ichiro Suzuki）
+  * Badge Name：（例：Professor Ichiro Suzuki）
+  * Affiliation：　（例：Hiroshima University）
+まとめて複数人分を振込まれたり、振込人の名義が異なる場合などは、その旨電子メールでお知らせください。

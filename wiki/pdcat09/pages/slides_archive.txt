@@ -1,0 +1,10 @@
+====== Slides Archive ======
+
+===== Keynotes and Tutorials =====
+  * {{keynote2.pdf|Pains and Challenges in the Mobile Internet Evolution}}
+  * {{tutorial2.pdf|Queue Machines: an unknown alternative}}
+  * Theoretical Aspects of Autonomous Mobile Robots
+    *{{tutorial1-1.pdf|Algorithms for Cooperative Mobile Robots: System Models and Basic Terminology}}
+    *{{tutorial1-2.pdf|Rendezvous on Faulty Autonomous Mobile Robots}}
+    *{{tutorial1-3.pdf|Leader Election and Pattern Formation in Swarms of Deterministic Robots}}
+    *{{tutorial1-4.pdf|A Self-stabilizing Marching Algorithm for a Group of Oblivious Robots}}

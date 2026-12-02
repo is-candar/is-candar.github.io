@@ -1,0 +1,15 @@
+====== Event Tickets ======
+
+We accept advance payment of extra tickets of three events for
+accommpanying people of the PDCAT09 registered participants by November 27.
+The tickets price is as follows:
+
+^ Events ^ Advance Payment (by November 27) ^ On-site Payment ^
+| Reception | 3,000 JPY | 4,000 JPY |
+| Excursion | 2,000 JPY | 3,000 JPY |
+| Banquet | 5,000 JPY | 7,000 JPY |
+
+Note that all PDCAT registrations (author and advance) include these tickents,
+and registered participants do not have to buy these tickets.
+The payment must be done through the following web page through Paypal: [[http://www.cs.hiroshima-u.ac.jp/pdcat09-reg/ExtraTickets.html|Extra Tickets]].
+

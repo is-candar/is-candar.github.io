@@ -171,6 +171,10 @@
   * Special Issues
     * 10 papers: IJNC Special Issues [[http://www.ijnc.org/index.php/ijnc/issue/view/5|Volume 1, Number 2, July 2011]] ([[https://www.jstage.jst.go.jp/browse/ijnc/1/2/_contents/-char/en|J-Stage]])
     * 11 papers: IEICE Transactions on Information Systems, Special Section on Parallel and Distributed Computing and Networking [[http://search.ieice.org/bin/index.php?category=D&year=2011&vol=E94-D&num=12&lang=E&abst=|Volume E94-D No.12, December 2011]]
+===== 2009 (Hiroshima) =====
+  * December 8-11, 2009, Hiroshima, Japan
+  * [[http://is-candar.org/pdcat09/|PDCAT'09 Web Page]] (The Tenth International Conference on Parallel and Distributed Computing, Applications and Technologies)
+
 
 
 ====== Acceptance Rate of CANDAR Main Symposium ======

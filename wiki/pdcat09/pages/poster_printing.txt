@@ -1,0 +1,11 @@
+====== Poster Printing Service ======
+
+The size of boards for posters of SENAMI and WRAS workshops is a bit smaller than A0 portrait.
+So, we recommend the poster authors to prepare A1-size portrait posters.
+
+We are planning to provide free poster printing service.
+Please send the pdf file and its original data (MS Word or PowerPoint) of an A1-size poster to ** pdcat09-poster@cs.hiroshima-u.ac.jp ** by ** DECEMBER 7 ** (Monday).
+Since we will submit the poster data to a poster printing service on December 8, this is the firm deadline.
+The poster can be either one-page A1-size portrait or 8-page A4-size landscape.
+
+If poster authors do not send the files by DECEMBER 7, then we assume that they print and bring their posters by themselves. 

@@ -30,6 +30,7 @@ class Year:
         meta = json.loads((d / "site.json").read_text(encoding="utf-8"))
         self.title = meta["title"]
         self.nav_bg = meta.get("nav_bg")
+        self.full_name = meta.get("full_name") or CFG["full_name"]
         self.pages = {}
         for f in sorted((d / "pages").rglob("*.txt")):
             pid = ":".join(f.relative_to(d / "pages").with_suffix("").parts)
@@ -103,7 +104,7 @@ def theme_style(nav_bg):
             f":root[data-theme=\"dark\"]{{--side-bg:{dark};--side-fg:inherit}}</style>")
 
 
-def layout(title, body, nav="", banner="", home="/", site_title="CANDAR", canonical="", nav_bg=None):
+def layout(title, body, nav="", banner="", home="/", site_title="CANDAR", canonical="", nav_bg=None, full_name=None):
     canon = f'<link rel="canonical" href="{BASE}{canonical}">' if canonical else ""
     return f"""<!doctype html>
 <html lang="en">
@@ -117,7 +118,7 @@ def layout(title, body, nav="", banner="", home="/", site_title="CANDAR", canoni
 </head>
 <body>
 <header class="site"><a href="{home}" class="brand">{esc(site_title)}</a>
-<span class="sub">{esc(CFG["full_name"])}</span>
+<span class="sub">{esc(full_name or CFG["full_name"])}</span>
 <button class="navtoggle" onclick="document.body.classList.toggle('navopen')" aria-label="Menu">&#9776;</button></header>
 {banner}
 <div class="wrap">
@@ -143,7 +144,7 @@ def clean_nav(y, h):
     h = re.sub(r'<li><a href="((?:/[^"]*)?/photo[^"]*)"[^>]*>[^<]*</a>\s*</li>',
                lambda m: m.group(0) if m.group(1) == kept else "", h)
     # drop menu entries that point to pages that no longer exist (photos, hidden pages)
-    h = re.sub(r'<li><span class="wikilink-missing">[^<]*</span>\s*(?=</li>)</li>', "", h)
+    h = re.sub(r'<li><span class="wikilink-missing">.*?</li>', "", h, flags=re.S)
     return h
 
 
@@ -170,7 +171,7 @@ def build_year(y, sitemap):
         title = f"{page_heading(src, pid)} [{y.title}]"
         dst = DOCS / urllib.parse.unquote(url.strip("/")) / "index.html"
         dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.write_text(layout(title, body, nav, banner, home=y.prefix, site_title=y.title, canonical=url, nav_bg=y.nav_bg), encoding="utf-8")
+        dst.write_text(layout(title, body, nav, banner, home=y.prefix, site_title=y.title, canonical=url, nav_bg=y.nav_bg, full_name=y.full_name), encoding="utf-8")
         sitemap.append(url)
 
 
@@ -190,6 +191,26 @@ NOT_FOUND_JS = r"""
   if (n !== p) location.replace(encodeURI(n) + location.hash);
 })();
 </script>"""
+
+
+def unlink_dead_links():
+    """Site-internal links whose target is not part of the site (e.g. the vanished /mini/ miniCANDAR wiki):
+    menu entries are dropped, links in text keep only their text."""
+    def exists(href):
+        path = urllib.parse.unquote(href.split("#")[0].split("?")[0]).lstrip("/")
+        p = DOCS / path
+        return p.is_file() or (p / "index.html").is_file()
+    dead = set()
+    for f in DOCS.rglob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        n = re.sub(r'<li><a href="(/[^"]*)"[^>]*>[^<]*</a>\s*</li>',
+                   lambda m: m.group(0) if exists(m.group(1)) else (dead.add(m.group(1)) or ""), t)
+        n = re.sub(r'<a href="(/[^"]*)"[^>]*>(.*?)</a>',
+                   lambda m: m.group(0) if exists(m.group(1)) else (dead.add(m.group(1)) or m.group(2)), n, flags=re.S)
+        if n != t:
+            f.write_text(n, encoding="utf-8")
+    if dead:
+        print("unlinked (target not on the site):", " ".join(sorted(dead)))
 
 
 def main():
@@ -220,6 +241,7 @@ def main():
             dst.parent.mkdir(parents=True, exist_ok=True)
             dst.write_text(layout("CANDAR Conference Archive", arch, canonical=canon), encoding="utf-8")
             sitemap.insert(0, canon)
+    unlink_dead_links()
     (DOCS / "404.html").write_text(layout("Page not found", "<h1>Page not found</h1><p>The page may have moved. "
                                    'See the <a href="/conference_archive/">conference archive</a>.</p>' + NOT_FOUND_JS), encoding="utf-8")
     today = date.today().isoformat()

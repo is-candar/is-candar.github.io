@@ -1,0 +1,33 @@
+====== Organizations ======
+
+==== General Chairs ====
+  * Koji Nakano, Hiroshima University, Japan
+  * Stephan Olariu, Old Dominion University, USA
+
+==== Steering Chair ====
+  * Hong Shen, University of Adelaide, Australia
+
+==== Program Chair ====
+  * Satoshi Fujita, Hiroshima University, Japan
+ 
+==== Program Vice Chairs ====
+  * Shi-Jinn Horng, Nat. Taiwan U. of Sci. & Tech., Taiwan
+  * Zhiyi Huang, University of Otago, New Zealand
+  * Shiuchi Ichikawa, Toyohashi U. of Technology, Japan
+  * Chung-Ta King, National Tsing Hua University, Taiwan
+
+==== Tutorial & Workshop Chair ====
+  * Toshimitsu Masuzawa, Osaka University, Japan
+
+==== Local Arrangement Chair ====
+  * Yasuaki Ito, Hiroshima University, Japan
+
+==== Publication Chair ====
+  * Sayaka Kamei, Hiroshima University, Japan
+
+==== Finance & Registration Chairs ====
+  * Masayoshi Nakamoto, Hiroshima University, Japan
+  * Shuichi Ohno, Hiroshima University, Japan
+
+==== Publicity Chair ====
+  * Akihiro Fujiwara, Kyushu Institute of Technology, Japan

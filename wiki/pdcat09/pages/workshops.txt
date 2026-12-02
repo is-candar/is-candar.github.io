@@ -1,0 +1,34 @@
+====== Workshops ======
+Four workshops will be held in conjunction with PDCAT'09.
+Please see individual web pages for the details.
+
+  - [[http://senami.aut.ac.nz/|2nd International Workshop on Sensor Networks and Ambient Intelligence(SENAMI 2009)]]
+    * Steering Co-Chairs
+      * Adnan Al-Anbuky, Auckland University of Technology, New Zealand
+      * Naoki Wakamiya, Osaka University, Japan
+      * Gregory M. P. O'Hare, University College Dublin, Ireland
+    * Program Co-Chairs
+      * Boon-Chong Seet, Auckland University of Technology, New Zealand
+      * Ana Bernardos Barbolla, Technical University of Madrid, Spain
+      * Paula Tarrío, Technical University of Madrid, Spain
+  - [[http://www.arch.cs.titech.ac.jp/updas/
+|Workshop on Ultra Performance and Dependable Acceleration Systems]]
+    * General Chair
+      * Hironori Nakajo, Tokyo University of Agriculture and Technology, Japan 
+    * Program Committee Chair
+      * Tsutomu Yoshinaga, The University of Electro-Communications, Japan 
+    * Publication Chair
+      * Takefumi Miyoshi, Tokyo Institute of Technology/JST, Japan 
+    * Publicity Chair
+      * Kenji Kise, Tokyo Institute of Technology, Japan 
+  - [[wras|Second International Workshop on Reliability, Availability, and Security (WRAS 2009)]]
+    * Workshop co-chair
+      *Hirotsugu Kakugawa, Osaka Univ., Japan
+      *Sebastien Tixeuil, Univ. Pierre & Marie Curie, France
+  - [[http://www.cs.hiroshima-u.ac.jp/pdaa/|International Workshop on Parallel and Distributed Algorithms and Applications (PDAA)]]
+    * Workshop co-chairs
+      * Koji Nakano, Hiroshima University Japan
+      * Koichi Wada, Nagoya Institute of Technology, Japan
+    * Program co-chairs
+      * Yasuaki Ito, Hiroshima University, Japan
+      * Yoshiaki Katayama, Nagoya Institute of Technology, Japan

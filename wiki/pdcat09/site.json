@@ -1,0 +1,11 @@
+{
+ "title": "PDCAT'09",
+ "nav_bg": "#dee7ec",
+ "hidden_acl": [
+  "author_resources",
+  "call_for_workshops_and_tutorials",
+  "submission"
+ ],
+ "kept": [],
+ "full_name": "International Conference on Parallel and Distributed Computing, Applications and Technologies"
+}

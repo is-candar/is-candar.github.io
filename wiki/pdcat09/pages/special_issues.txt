@@ -1,0 +1,44 @@
+====== Special Issues ======
+We paln to publish full versions of selected papers from PDCAT'09 main conference and workshops in **IEICE Transactions on Information and Systems**([[http://search.ieice.org/bin/index.php?category=D&lang=E&curr=1|IEICE-ED]]) and **International Journal of Foundations of Computer Science** ([[http://www.cs.ucsb.edu/~ijfcs/|IJFCS]]).
+
+====== Call for Papers ======
+
+=====International Journal of Foundations of Computer Science=====
+We plan to publish full versions of selected papers in the International Journal of Foundations of Computer Science. 
+Authors of selected papers will be invited to submit their manuscripts after the conference.
+The manuscript should be no more than 20 pages using the IJFCS style file, which can be downloaded from the [[http://www.cs.ucsb.edu/~ijfcs/|IJFCS web page]].
+The submission due will be **February 28, 2010**.
+
+** Contact**
+
+Professor Koji Nakano,
+Department of Information Engineering, Graduate School of Engineering, Hiroshima University
+Kagamiyama 1-4-1-, Higashi-Hiroshima, 739-8527, JAPAN
+
+=====IEICE Transactions on Information and Systems =====
+**Special Section on Parallel and Distributed Computing and Networking**
+
+The IEICE Transactions on Information and Systems announces a forthcoming Special Section on “Parallel and Distributed Computing and Networking” to be published in December, 2010.  The objective of this special section is to publish and overview recent progress in the interdisciplinary area of Parallel and Distributed Computing and Networking. This special section will include papers based on the presentation at // the 10th International Conference on Parallel and Distributed Computing, Applications and Technologies// (**PDCAT 09**) and papers applied for this call for papers. All submitted papers are subjected to the same review process as those papers accepted for publication in the regular issues.
+
+** Topics of interest include, but are not limited to**
+  - Algorithms and Applications (e.g., Parallel/distributed algorithms, Data mining and web mining algorithms, Image processing and computer graphics, and Bioinformatics),
+  - Hardware and Architectures (e.g., Parallel computing systems, Cluster computing, Grid computing systems, and Reconfigurable architecture),
+  - Distributed Systems and Networking (e.g., Interconnection and computer networks Ubiquitous computing systems, P2P networks, and Wireless networks and mobile computing),
+  - Software Systems and Technologies (e.g., Web services and Internet computing, Agent technologies, Distributed Operating systems, and Parallelizing compilers).
+
+** Guideline for paper submission**
+  * The recommended page length is 8 printed pages for a paper, and 2 printed pages for a letter.  In preparing the manuscript, authors should be subjected to the Information for Authors on IEICE Transactions, which describes the standard format of papers. Information for Authors is available through WWW page http://www.ieice.org/eng/shiori/ .
+  * Submit a paper using the IEICE Web site https://review.ieice.org/regist_e.aspx by January 29, 2010. The acceptable format of the file is PDF file. Authors should choose the "[Special-ED] Parallel and Distributed Computing" as a "Type of Issue (Section)/ Transactions" on the online screen. Do not choose "[Regular-ED] Information and Systems" or other special sections.
+  * Send “Copyright Transfer and Page Charge Agreement” and “Confirmation Sheet of Manuscript Registration” to the following contact person by postal mail (NOT by FAX or E-mail) by **February 2, 2010**. Please do not forget to send "Copyright Transfer and Page Charge Agreement" and "Confirmation Sheet of Manuscript Registration". We cannot start the review process without them, even if we receive the manuscript.
+
+** Contact**
+
+Professor Satoshi Fujita,
+Department of Information Engineering, Graduate School of Engineering, Hiroshima University
+Kagamiyama 1-4-1-, Higashi-Hiroshima, 739-8527, JAPAN
+
+
+
+
+
+
