@@ -1,0 +1,43 @@
+
+===== General co-chairs =====
+  * Akihiro Fujiwara, Kyushu Institute of Technology
+  * Hiroyuki Sato, University of Tokyo
+
+
+===== Program co-chairs =====
+  * Jacir Bordim, University of Brasília
+  * Michihiro	Koibuchi, National Institute of Informatics
+
+
+===== Program vice-chairs  (Track-chairs) =====
+====Track 1====
+  * Akihiro Fujiwara, Kyushu Institute of Technology
+  * Susumu Matsumae, Saga University
+
+====Track 2====
+  * Ikki	Fujiwara, NII
+  * Shinya Takamaeda,	Hokkaido University
+
+====Track 3====
+  * Satoshi	Fujita, Hiroshima University
+  * Yoshiaki Kakuda, Hiroshima City University
+
+====Track 4====
+  * Kozo	Ohara, Aomaya Gakuin University
+  * Hiroyuki Sato, University of Tokyo
+
+====Track 5====
+  * Toru Nakanishi, Hiroshima University
+  * Yasuyuki	Nogami, Okayama University
+
+===== Registration and Finance Chair =====
+  * Yasuaki Ito, Hiroshima University
+
+===== Publication Chair =====
+  * Daisuke Takafuji, Hiroshima University
+
+===== Local Arrangement Chair =====
+  * Ryota Yasudo, Hiroshima University
+===== Steering co-chair =====
+  * Satoshi Fujita, Hiroshima University
+  * Koji Nakano, Hiroshima University

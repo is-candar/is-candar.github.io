@@ -1,0 +1,94 @@
+====== Schedule ======
+
+
+All dates are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]] and submission/registration must be done by 23:59PM in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+
+//-->
+</script>
+</html>
+
+===== Important Dates =====
+  * CANDAR'20 abstract submission due:  <del>July 25</del>, <del>August 16</del>, August 23, 2020 (extended, firm)
+  * CANDAR'20 paper submission due: <del>July 30</del>, <del>August 21</del>, August 28, 2020 (extended, firm)
+  * Workshop abstract submission due: <del>August 10</del>, <del>August 30</del>, September 6, 2020 (extended, firm)
+  * Workshop paper submission due: <del>August 15</del>, <del>September 4</del>, September 11, 2020 (extended, firm)
+  * CANDAR'20 paper notification: <del>September 25</del>, October 2, 2020
+  * Workshop paper notification: <del>October 5</del>, October 9, 2020
+  * NCSS abstract submission due: October 23, 2020 (firm)
+  * Final camera-ready paper (excluding NCSS workshop paper) submission due: October 23, 2020 (firm)
+  * NCSS final manuscript submission due: October 30, 2020 (firm)
+  * Symposium: November 25-27, 2020
+
+===== Registration due =====
+
+  * Registration open: October 1, 2020
+  * CANDAR/Workshop Speaker registration due: October 23, 2020
+
+/*
+  * Due to the tight schedule, these registration dues are firm and final.
+  * Free Social event (Reception, Banquet, Farewell party) registration for All-inclusive Registrants: **October 25**.
+  * EARLY registration due (for Non-speaker, social events): ** October 25, 2019　** (firm)
+  * NCSS Speaker registration due: ** October 25, 2019　** (firm)
+  * LATE registration due (for Non-speaker and social events): ** November 17, 2019　** (firm)
+
+==== miniCANDAR'19 ====
+  * NCSS9 Abstract registration due: <del>May 6</del> May 12, 2019 (extended, firm)
+  * NCSS9 Speaker registration payment due: <del>May 6</del> May 12, 2019 (extended, firm)
+  * NCSS9 Paper submission due: <del>May 13</del> May 19, 2019 (extended, firm)
+  * On-line free registration due: May 29, 2019
+  * Symposium: June 4, 2019.
+  * Workshop proposal submission due: April 10, 2019
+  * CANDAR'19 submission site opens: May 1, 2019
+
+  * CANDAR'19 abstract submission due:  <del>July 15</del>, <del>July 29</del>, August 5, 2019 (extended,firm)
+  * CANDAR'19 paper submission due: <del>July 20</del>, <del>August 3</del>, August 10, 2019 (extended,firm)
+  * Workshop abstract submission due: <del>August 5 </del>, <del>August 19</del>, August 28, 2019 (extended,firm)
+  * Workshop paper submission due: <del>August 10</del>, <del>August 24</del>, September 2, 2019 (extended,firm)
+  * CANDAR'19 paper notification: September 20, 2019
+  * Workshop paper notification: October 1, 2019
+  * NCSS-10 workshop paper submission due:  <del> October 15</del>, **October 22, 2019** (extended, firm)
+  * Final camera-ready paper (excluding NCSS workshop paper) submission due: October 18, 2019
+  * Symposium: November 26-29, 2019.
+
+
+===== Registration due =====
+  * Due to the tight schedule, these registration dues are firm and final.
+  * Registration open: September 22, 2019
+  * CANDAR/Workshop Speaker registration due: October 10, 2019 (closed)
+  * Free Social event (Reception, Banquet, Farewell party) registration for All-inclusive Registrants: **October 25**.
+  * EARLY registration due (for Non-speaker, social events): ** October 25, 2019　** (firm)
+  * NCSS Speaker registration due: ** October 25, 2019　** (firm)
+  * LATE registration due (for Non-speaker and social events): ** November 17, 2019　** (firm)
+
+
+====== Symposium Schedule (tentative) ======
+=====November 26 (Tue) =====
+  * Special Invited Workshop: [[http://www.se.hiroshima-u.ac.jp/WDALFR/|Workshop on Distributed Algorithms for Low-Functional Robots]]
+  * [[http://research.nii.ac.jp/graphgolf/|Graph Golf Session]]
+
+=====November 27 (Wed) =====
+  * CANDAR main symposium and workshops
+  * Reception: [[http://dejimawharf.com/en/dragonworld|Dragon World]]
+
+
+=====November 28 (Thu) =====
+  * CANDAR main symposium and workshops
+  * Excursion: Boat cruse to Battleship island in the morning
+  * Banquet: [[https://www.lukeplaza.co.jp/en/|Luke Plaza Hotel]]
+
+=====November 29 (Fri) =====
+  * CANDAR main symposium and workshops
+  * Farewell party: [[https://nagasakidejima.jp/%E5%86%85%E5%A4%96%E5%80%B6%E6%A5%BD%E9%83%A8%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3|Naigai Club Restaurant]] at [[https://nagasakidejima.jp/en/|Dejima]]
+
+*/
+
+

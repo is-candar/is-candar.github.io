@@ -1,0 +1,47 @@
+====== Author Resources ======
+  * The accepted paper list is updated manually.
+  * Paper titles are copied from EasyChair and will not be updated even if they are changed in the final manuscript.
+  * Please do not ask us to update the titles in the accepted paper list.
+  * [[https://docs.google.com/spreadsheets/d/179Ij1CXLKkDeezM0EcDVkGtQbeSye50jPlFYMaCYjKQ/edit?usp=sharing|Accepted papers]] 
+
+===== No-Show Policy =====
+
+At least one author of each accepted paper must register for the symposium and present the paper in person at the symposium venue. Remote presentations are not allowed.
+
+IEEE reserves the right to exclude a paper from distribution after the conference, including the IEEE Xplore® Digital Library, if the paper is not presented by an author at the conference. This policy applies even if the required speaker registration fee has been paid.
+
+
+
+/*
+
+===== Final Manuscript Submission =====
+
+Please revise your paper based on the reviewers' comments and submit the final manuscript through the IEEE CPS submission site.
+
+  * Due: 15 October 2026
+  * The Paper ID is the 1-3 digit paper number assigned by EasyChair.
+  * CANDAR: https://ieeecps.org/cps/v2/auth/login?ak=1&pid=43QgjYtT25ZaIULHnSDFhp
+
+*/
+
+
+==== Page Limits ====
+
+  * CANDAR Long: 8-10 pages
+  * CANDAR Regular: 5-7 pages
+  * Workshop (CSA, GCA, PDAA, WICS) Regular: 5-7 pages
+  * Workshop (CSA, GCA, PDAA, WICS) Poster: 3-4 pages
+  * WANC Short: 4-5 pages
+  * WANC Poster: 2-3 pages
+
+==== AI-Generated Content Policy ====
+
+CANDAR follows the IEEE Guidelines for Artificial Intelligence (AI)-Generated Text. Authors who use AI-generated content in their submitted articles, including but not limited to text, figures, images, and code, must disclose such use in the acknowledgments section. The AI system used must be identified, and the specific sections containing AI-generated content must be clearly indicated, together with a brief explanation of the extent of its use. The use of AI systems solely for editing and grammar enhancement is generally outside the scope of this policy. In such cases, disclosure is not required, although it is recommended.
+
+  * Source: [[https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/|Section 8.2.1.B.10 of the IEEE Publication Services and Products Board Operations Manual 2026]]
+
+===== Registration =====
+
+For each accepted paper, one speaker registration fee must be paid for the paper to be included in the symposium program and proceedings.
+
+  * Registration page: [[reg|Registration]]

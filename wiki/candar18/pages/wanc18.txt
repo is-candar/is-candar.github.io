@@ -62,7 +62,6 @@ Please see [[schedule|Schedule]] for the workshop abstract submission due and th
   * Yuichi	Miyaji,	Toyohashi university of technology
   * Hiroyuki	Miyamoto,	Kyushu Institute of Technology
   * Takeshi	Ohkawa,	Utsunomiya University
-  * Ren	Ohmura,	Toyohashi University of Technology
   * Kanemitsu	Ootsu,	Utsunomiya University
   * Takahiro	Sasaki,	Aichi Prefectural University
   * Hiroyuki	Sato,	Iwate Prefectural University[1]

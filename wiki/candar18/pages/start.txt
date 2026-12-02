@@ -1,7 +1,8 @@
-{{:machi.jpg?200|}}
-{{:nakabashi2.jpg?200|}}
-{{:matsuri.jpg?200|}}
-{{:shirakawa.jpg?200|}}
+{{:machi.jpg?200}}
+{{:nakabashi2.jpg?200}}
+{{:matsuri.jpg?200}}
+{{:shirakawa.jpg?200}}
+
 
 ====== CANDAR'18 ======
 
@@ -11,14 +12,15 @@ The Sixth International Symposium on Computing and Networking
 
 
 =====Venue=====
-[[http://www.takayama-bunka.org/newpage/kaikan/|Takayama Cultural Hall]]
+  * [[http://www.hidajibasan.com/|Hida Area Local Industry Promotion Center]] (Nov. 27)
+  * [[http://www.takayama-bunka.org/newpage/kaikan/|Takayama Cultural Hall]] (Nov. 28-30)
 
 
 
 ===== Introduction =====
 Following the success of past ICNC conferences [[http://is-candar.org/icnc10/|2010 in Hiroshima]], [[http://is-candar.org/icnc11/|2011 in Osaka]], and [[http://is-candar.org/icnc12/|2012 in Okinawa]], and CANDAR symposiums [[http://is-candar.org/candar13/|2013 in Matsuyama]], [[http://is-candar.org/candar14/|2014 in Shizuoka]], [[http://is-candar.org/candar15/|2015 in Sapporo]], [[http://is-candar.org/candar16/|2016 in Hiroshima]],
 [[http://is-candar.org/candar17/|2017 in Aomori]],
-CANDAR 2018 will be held in Hida Takayama, Japan. CANDAR 2018 will serve as a forum for exchanging the latest findings and experiences ranging from theoretical research to practical system development in all aspects of computing and networking including parallel and distributed systems, algorithms, architectures, and applications. In addition to technical sessions consisting of contributed papers, the symposium will include invited presentations, a poster session, tutorials, and workshops. We believe that participants will get new ideas and insight of computing and networking. CANDAR'18 will be held in Hida Takayama, Japan, from November 27-30, 2018. 
+CANDAR 2018 will be held in Hida Takayama, Japan. CANDAR 2018 will serve as a forum for exchanging the latest findings and experiences ranging from theoretical research to practical system development in all aspects of computing and networking including parallel and distributed systems, algorithms, architectures, and applications. In addition to technical sessions consisting of contributed papers, the symposium will include invited presentations, poster sessions, tutorials, and workshops. We believe that participants will get new ideas and insight of computing and networking. CANDAR'18 will be held in Hida Takayama, Japan, from November 27-30, 2018. 
 
 ===== Publication =====
 The symposium and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
@@ -148,3 +150,5 @@ Please do not hesitate to write to organizer18@is-candar.org
 {{youtube>fHDDYFLzcJc?small}}
 
 {{youtube>FBOlkpH2aBk?small}}
+
+{{youtube>yo8DUhTgpBg?small}}

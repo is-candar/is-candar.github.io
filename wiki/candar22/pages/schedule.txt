@@ -1,0 +1,52 @@
+====== Schedule ======
+
+
+All dates are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]] and submission/registration must be done by 23:59PM in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+
+//-->
+</script>
+</html>
+
+===== Important Dates =====
+  * Submission site open: May 1, 2022
+  * CANDAR'22 abstract submission due:  <del> July 20 </del>, <del> August 9 </del>, August 13, 2022 (extended, firm)
+  * CANDAR'22 paper submission due: <del> July 25 </del>, <del> August 14 </del>, <del>August 18</del>, August 20, 2022 (extended, firm)
+  * Workshop abstract submission due: <del> August 5 </del>, <del> August 23 </del>, September 5, 2022 (extended, firm)
+  * Workshop paper submission due:  <del>August 10</del>, <del>August 28</del>, September 10, 2022 (extended, firm)
+  * CANDAR'22 paper notification: <del>September 17</del>, September 20, 2022
+  * Workshop paper notification: October 1, 2022
+  * Final camera-ready paper: October 21, 2022
+  * NCSS Workshop abstract submission due: October 21, 2022
+  * Registration fee payment due (speaker registration): Oct 21, 2022
+  * NCSS Workshop camera-ready submission due: November 7, 2022
+  * CANDAR Free registration due: November 18, 23:59 (JST)
+  * Symposium: November 21-24, 2022
+
+===== Registration due =====
+
+  * CANDAR/Workshop Speaker registration due: October 21, 2022
+  * Non-speaker registration open: Nov 1, 2022
+
+/*
+===== Registration Fee =====
+  * Speaker Registration
+    * 30,000JPY
+      * CANDAR long paper (8-10 pages)
+      * CANDAR regular paper (5-7 pages)
+      * Workshop regular paper (5-7 pages)
+      * WANC short paper (4-5 pages)
+    * 25,000JPY
+      * Workshop poster paper (3-4 pages)
+      * WANC poster paper (2-3 pages)
+  * non-Speaker Registration
+    * 20,000JPY
+*/

@@ -1,0 +1,15 @@
+=====General Co-Chairs=====
+  * Jacir L. Bordim, University of Brasilia
+  * Michihiro Koibuchi, National Institute of Informatics
+=====Program Chair=====
+  * Victor Parque, Hiroshima University
+
+===== Finance & Publication Chair =====
+  * Yasuaki Ito, Hiroshima University
+
+===== Local Arrangement Chair =====
+  * Daisuke Takafuji, Shunan University
+
+===== Steering Co-Chair =====
+  * Satoshi Fujita, Hiroshima University
+  * Koji Nakano, Hiroshima University

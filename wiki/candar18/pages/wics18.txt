@@ -52,7 +52,7 @@ Please see [[schedule|Schedule]] for the workshop abstract submission due and th
 
 
 ==== Program Committee ====
-  * Hiroaki	Anada,	Information Technologies and Nanotechnologies
+  * Hiroaki	Anada,	University of Nagasaki
   * Thomas	Austin,	San Jose State University
   * Chen-Mou	Cheng,	Osaka University
   * Franco	Chiaraluce,	Università Politecnica delle Marche
@@ -82,3 +82,4 @@ Please see [[schedule|Schedule]] for the workshop abstract submission due and th
   * Satoshi	Uehara,	The University of Kitakyushu
   * Lihua	Wang,	Kobe University
   * Naoto	Yanai,	Osaka University
+

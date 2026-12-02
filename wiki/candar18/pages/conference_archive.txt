@@ -7,11 +7,9 @@
     * [[https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=8345393|IEEE Xplore]]
     *  [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2017.html|DBLP]]
     * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/7|BNCSS Volume 7, Number 1]]
+  * Special Issues
+    * 16 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/19|Volume 8, Number 2, July 2017]] ([[https://www.jstage.jst.go.jp/browse/ijnc/8/2/_contents/-char/en|J-Stage]])
 
-
-/*
-    * [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2016.html|DBLP]]
-*/
 =====2016 (Hiroshima) =====
   * November 22-25, 2016, Higashi Hiroshima Arts and Culture Hall, Hiroshima, Japan
   * [[http://is-candar.org/candar16/|CANDAR'16 Web Page]]
@@ -20,7 +18,7 @@
     * [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2016.html|DBLP]]
     * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/6|BNCSS Volume 6, Number 1]]
   * Special Issues
-    * 17 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/15|Volume7, Number 2, July 2017]]
+    * 17 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/15|Volume 7, Number 2, July 2017]] ([[https://www.jstage.jst.go.jp/browse/ijnc/7/2/_contents/-char/en|J-stage]])
     * 17 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&year=2016&vol=E98-D&num=12&lang=E|Volume E98-D, Number 12, December 2017]]
 =====2015 (Sapporo) =====
   * December 8-11, 2015, Sapporo Business Innovation Center in Sapporo City, Hokkaido, Japan
@@ -30,7 +28,7 @@
     * [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2015.html|DBLP]]
     * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/5|BNCSS Volume 5, Number 1]]
   * Special Issues
-    * 14 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/15|Volume 6, Number 2, July 2016]]
+    * 14 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/15|Volume 6, Number 2, July 2016]] ([[https://www.jstage.jst.go.jp/browse/ijnc/6/2/_contents/-char/en|J-Stage]])
     * 17 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&year=2016&vol=E98-D&num=12&lang=E|Volume E98-D, Number 12, December 2016]]
 =====2014 (Shizuoka) =====
   * December 10-12, 2014, Grandship, Shizuoka Convention & Arts Center in Shizuoka City, Shizuoka, Japan
@@ -40,7 +38,7 @@
     * [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2014.html|DBLP]]
     * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/4|BNCSS Volume 4, Number 1]]
   * Special Issues
-    * 7 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/13|Volume 5, Number 2, July 2015]]
+    * 7 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/13|Volume 5, Number 2, July 2015]] ([[https://www.jstage.jst.go.jp/browse/ijnc/5/0/_contents/-char/en|J-stage]])
     * 17 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&year=2015&vol=E98-D&num=12&lang=E|Volume E98-D, Number 12, December 2015]]
 
 =====2013 (Matsuyama) =====
@@ -52,7 +50,7 @@
     * ISBN: 978-1-4799-2795-1
     * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/3|BNCSS Volume 3, Number 1]]
   * Special Issues
-    * 12 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/CANDAR13|Volume 4, Number 2, July 2014]]
+    * 12 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/CANDAR13|Volume 4, Number 2, July 2014]] ([[https://www.jstage.jst.go.jp/browse/ijnc/4/2/_contents/-char/en|J-Stage]])
     * 12 papers: IEICE special Issue [[http://search.ieice.org/bin/index.php?category=D&lang=E&vol=E97-D&num=12|Volume E97-D, Number 12, December 2014]]
 =====2012 (Okinawa) =====
   * December 5-7, 2012, Tiruru, Naha, Okinawa, Japan
@@ -63,7 +61,7 @@
     * ISBN: 978-1-4673-4624-5
     *  NCSS presented papers: [[http://www.bncss.org/index.php/bncss/issue/view/2|BNCSS Volume 2, Number 1]]
   * Special Issues
-    * 6 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/9|Volume 3, Number 2, July 2013]]
+    * 6 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/9|Volume 3, Number 2, July 2013]] ([[https://www.jstage.jst.go.jp/browse/ijnc/3/2/_contents/-char/en|J-Stage]])
     * 23 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&lang=E&vol=E96-D&num=12|Volume E96-D No.12 2013]]
 
 ===== 2011 (Osaka) =====
@@ -75,7 +73,7 @@
     * ISBN: 978-0-7695-4569-1
     * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/1|BNCSS Volume 1, Number 1]]
   * Special Issues
-    * 8 papers: IJNC Special Issue [[http://ijnc.org/index.php/ijnc/issue/view/7|Volume 2, Number 2, July 2012]]
+    * 8 papers: IJNC Special Issue [[http://ijnc.org/index.php/ijnc/issue/view/7|Volume 2, Number 2, July 2012]] ([[https://www.jstage.jst.go.jp/browse/ijnc/2/2/_contents/-char/en|J-Stage]])
     * 25 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&num=12&year=2012&vol=E95-D&lang=E|Volume E95-D No.12]]
 ===== 2010 (Hiroshima)　=====
   * November 17-19, 2010, Hiroshima University, Higashi Hiroshima, Japan
@@ -85,7 +83,7 @@
     * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2010.html|DBLP]]
     * ISBN: 978-0-7695-4277-5
   * Special Issues
-    * 10 papers: IJNC Special Issues [[http://www.ijnc.org/index.php/ijnc/issue/view/5|Volume 1, Number 2, July 2011]]
+    * 10 papers: IJNC Special Issues [[http://www.ijnc.org/index.php/ijnc/issue/view/5|Volume 1, Number 2, July 2011]] ([[https://www.jstage.jst.go.jp/browse/ijnc/1/2/_contents/-char/en|J-Stage]])
     * 11 papers: IEICE Transactions on Information Systems, Special Section on Parallel and Distributed Computing and Networking [[http://search.ieice.org/bin/index.php?category=D&year=2011&vol=E94-D&num=12&lang=E&abst=|Volume E94-D No.12, December 2011]]
 
 
@@ -100,3 +98,4 @@
 |  2015  |  90  |  7  |  23  |  7.7%   |  33.3%  |
 |  2016  |  79  |  8  |  18  |  10.0%  |  32.9%  |
 |  2017  |  73  |  7  |  18  |  9.5%  |  34.2%  |
+|  2018  |  77  |  9  |  19  |  11.6%  |  36.4%  |

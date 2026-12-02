@@ -1,0 +1,5 @@
+====== Adcepted papers ======
+  * [[https://docs.google.com/spreadsheets/d/1Vp8D34xnGumvaOxD2v93GWkYhGB3W-L1HaokYu4HrG4/edit?usp=drive_link|Accepted Paper List]]
+  * This list is updated manually.
+  * The paper titles were copied from EasyChair. Even if the title is modified in the final manuscript, the title in this list will not be updated.
+  * Papers highlighted in the list were submitted inappropriately, either exceeding the page limitation or being submitted to the wrong site. These papers will not be included in the proceedings.

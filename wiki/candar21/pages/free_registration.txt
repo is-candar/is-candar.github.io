@@ -1,0 +1,5 @@
+===== Free Registration for non-speaker authors and all people who want to join CANDAR'21 on-line events =====
+  * Registration is free.
+  * Registration site: [[https://form.jotform.com/212658742356462|CANDAR'21 Registration]]
+  * After registration from the above page, you will receive an email to join CANDAR2021 Slack workspace.
+  * CANDAR2021 Slack workspace has channels for all sessions. You can write questions/comments to papers in corresponding channels.

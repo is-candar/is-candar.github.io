@@ -1,0 +1,106 @@
+====== GCA'26 ======
+
+** The 11th International Workshop on GPU Computing and AI **
+
+
+To be held in conjunction with [[start|CANDAR'26]]. 
+
+Built for massive parallelism, General Purpose computing on Graphics
+Processing Unit (GPGPU) has superseded high-performance CPU in several
+important tasks, including computer graphics, physics calculations,
+encryption/decryption and scientific computations. Also, GPGPUs have 
+been considered as a natural alternative to fulfill the computing 
+needs for Artificial Intelligence and Machine Learning applications. 
+Recent developments have shown intensive research activity in these 
+fields.
+
+The goal of this workshop is to provide a forum to discuss and
+evaluate emerging techniques, platforms and applications, capable of
+harvesting the power of current GPGPUs as well as to share new ideas 
+from the research area of Artificial Intelligence. 
+(The topic of this workshop is not only "Both GPU and AI", but also "Either GPU or AI.")
+
+The GCA workshop seeks for high-quality papers on various topics, 
+including but not limited to: 
+  * GPU computing
+     * GPU applications
+     * Computer graphics on GPUs
+     * GPU compilation
+     * GPU programming environments
+     * GPU power efficiency
+     * GPU architectures
+     * GPU theoretical computing models
+     * GPU benchmarking/measurements
+     * GPU embedded systems
+     * Multi-GPU systems
+     * GPU cluster
+     * Heterogeneous GPU platforms
+     * CPU-GPU cooperation
+     * CUDA/OpenCL/OpenACC
+     * Deep learning on GPUs
+
+  * Artificial intelligence 
+     * Artificial neural networks
+     * Big data analytics
+     * Data mining
+     * Deep learning
+     * Experts systems
+     * Fuzzy logic
+     * Machine learning
+     * Natural language processing
+     * Computer vision
+     * Reinforcement learning
+
+
+===== Paper format =====
+  * Regular paper: 5--7 pages
+  * Poster paper: 3--4 pages
+
+===== Organizers =====
+==== Workshop co-chairs ====
+  *  Jacir L. Bordim (University of Brasilia)
+  *  Yasuaki Ito (Hiroshima University)
+
+
+==== Program Committee ====
+  * Hirotake Abe, University of Tsukuba
+  * Eduardo Alchieri, Universidade de Brasília
+  * Zhengyang Bai, RIKEN Center for Computational Science, RIKEN
+  * Alessandro Cordeiro de Lima, University of Brasilia
+  * Toshio Endo, Institute of Science Tokyo
+  * Marcos Fagundes Caetano, University of Brasília (UnB)
+  * Takumi Honda, Fujitsu limited
+  * Tsutomu Inamoto, Ehime University
+  * Yusuke Inoue, National Institute of technology, Oita College
+  * Marcos José dos Santos Neto, University of Brasília - UnB
+  * Hideyuki Kawashima, Keio University
+  * Kyeong Soo Kim, Xi'an Jiaotong-Liverpool University
+  * Kazuhiko Komatsu, Tohoku University
+  * Ranyelson Neres Carvalho, Universidade do Distrito Federal - UnDF
+  * Takahiro Nishigaki, Takushoku University
+  * Tomonobu Ozaki, Nihon University
+  * Hiroyuki Sato, National Institute of Informatics, Japan
+  * Kazem Shekofteh, Heidelberg University
+  * Takashi Shimokawabe, The University of Tokyo
+  * Daniel Sundfeld, University of Brasilia
+  * Satoki Tsuji, Fujitsu Limited
+  * Alexander Vasilyev, Hong Kong Baptist University
+  * Nobuhiko Yamaguchi, Saga University
+
+
+
+
+
+===== History of GCA =====
+  * [[https://is-candar.org/candar25/gca25|GCA'25, Yamagata, Japan]] 
+  * [[https://is-candar.org/candar24/gca24|GCA'24, Naha, Japan]] 
+  * [[https://is-candar.org/candar23/gca23|GCA'23, Matsue, Japan (hybrid)]] 
+  * [[https://is-candar.org/candar22/gca22|GCA'22, Himeji, Japan (hybrid)]]
+  * [[https://is-candar.org/candar21/gca21|GCA'21, Matsue, Japan (virtual)]]
+  * [[https://is-candar.org/candar20/gca20|GCA'20, Naha, Japan (virtual)]]
+  * [[https://is-candar.org/candar19/gca19|GCA'19, Nagasaki, Japan]]
+  * [[http://is-candar.org/candar18/gca18|GCA'18, Hida-Takayama, Japan]]
+  * [[http://is-candar.org/candar17/gca17|GCA'17, Aomori, Japan]]
+  * [[http://is-candar.org/candar16/gca16|GCA'16, Hiroshima, Japan]]
+
+

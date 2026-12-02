@@ -1,0 +1,39 @@
+
+====== 注意 ======
+  * このページは非公開です（リンクを知っている人だけがアクセスできます）．
+  * CANDAR開催日までには削除します．
+
+====== 招待者のためのSocial Event参加登録 ======
+  * **招待者**とは以下の方々です．
+    * CANDAR/Workshop/GraphGolf  Keynote Speaker
+    * GraphGolf 講演者と共同研究者
+    * CANDAR General Chair, Program Chair, Track Chair, Workshop Chair, Workshop Program Chairなどの○○チェア
+    * WDALFRの講演者
+    * 注：TrackやWorkshopのPCメンバーは招待者に含まれません．
+  *　このページは招待者の方々が**Social Event(Reception, Banquet, Farewell Party)**に参加するための情報を掲載しています．
+  *  ** Non-Speaker registration feeなどの参加するためだけの参加登録費を支払っていただく必要はありません**．
+  *  ただし，招待者が**CANDARで発表する一般論文のSpeakerの場合**はSpeaker registration feeは免除されず，支払っていただく必要はあります．つまり，このページでのregistrationをCANDARのSpeaker registrationに充当することはできません．
+  * **Social Eventは事前登録制です**．かなり豪華な料理を用意しており，１週間前に人数を確定する必要があります．したがって，**現地（オンサイト）で参加登録することは一切できません**．遅くとも１１月１７日までに登録（支払い）する必要があります．
+  * **Social Event (Reception, Banquet, Farewell Party）** に参加される場合は次の方法でお支払いいただくようお願いします．
+  * 招待者の方でSocial Eventには全く参加されない方は，中野(nakano@hiroshima-u.ac.jp)までその旨お知らせ下さい．受付に名札と冊子などご用意しておきます．
+
+====== Social Eventの参加登録方法======
+  * ２つの方法があります．
+  * **方法A**: 一般登録者と同じく，Social Event Ticketを購入．
+    * 一般参加者と同様に，[[Registration]]のページの**Social Event Ticket**をPayPalでご購入ください．Categoryは「Registration-only registrants」を選んで下さい．
+    * 領収書は「**Social Event Registration fee**」として会場の受付でお渡しします．
+    * CANDARに参加するためのNon-speaker registration feeの支払いは不要です．
+  * **方法B**: Non-Speaker Registration-only registration fee相当額を支払う．（１０月２５日まで）
+    * 研究費に余裕のある方は，寄付のつもりでこちらを選んでいただけると，財政上大変助かります． 
+    * Social Eventのうち１つに参加：20,000円 (Non-Speaker Registration-only registrationの早期割引料金と同額）
+    * Social Eventのうち２つに参加：25,000円 (Non-Speaker Registration-only registrationの通常料金と同額）
+    * Social Event全てに参加：30,000円 (Non-Speaker Registration-only registrationのオンサイト料金と同額）
+    * 座席数が限られているため軍艦島ツアーは方法Bには含まれません．別途方法Aでお支払いください．
+    * [[https://form.jotform.me/nakanok/candar19-invitee-registration|CANDAR19 Invitee Registration]]のページからPayPalでお支払いください．
+    * 登録締め切り：**１０月２５日まで**. これ以降は方法Aでお願いします．
+    * 領収書は「**CANDAR Registration Fee**」として会場の受付でお渡しします．
+
+
+====== 備考 ======
+  * １つのイベントあたり一人約６０００円～１万円の原価がかかっておりますので，無駄のないように（支払ったけどno-showは無いように）お願いいたします．
+  * 直前でも参加が不参加に変わった場合，お知らせいただければ助かります．料理をキャンセルできる可能性はありますので．

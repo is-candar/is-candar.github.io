@@ -1,6 +1,24 @@
 {
  "base_url": "https://is-candar.org",
  "full_name": "International Symposium on Computing and Networking",
- "archive_order": ["candar26", "candar25", "candar24", "candar23", "candar22", "candar21", "candar20", "candar19",
-                   "candar18", "candar17", "candar16", "candar15", "candar14", "candar13", "icnc12", "icnc11", "icnc10"]
+ "archive_order": [
+  "candar26",
+  "candar25",
+  "candar24",
+  "candar23",
+  "candar22",
+  "candar21",
+  "candar20",
+  "candar19",
+  "candar18",
+  "candar17",
+  "candar16",
+  "candar15",
+  "candar14",
+  "candar13",
+  "icnc12",
+  "icnc11",
+  "icnc10"
+ ],
+ "current": "candar26"
 }

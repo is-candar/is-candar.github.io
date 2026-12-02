@@ -1,0 +1,160 @@
+====== Main Symposium Program Committee ======
+
+===== Track A: Algorithms and Applications =====
+==== Track co-chairs ====
+  * Akihiro Fujiwara, Kyushu Institute of Technology
+  * Susumu Matsumae, Saga University
+
+==== PC members ====
+  * Mattia D'Emidio, University of L'Aquila
+  * Stéphane Devismes, MIS Lab, UR 4290
+  * Masaru Fukushi, Yamaguchi University
+  * Jing Gong, KTH Royal Institute of Technology
+  * Qianping Gu, Simon Fraser University
+  * Shuichi Inokuchi, Fukuoka Institute of Technology
+  * Teijiro Isokawa, University of Hyogo
+  * Chuzo Iwamoto, Hiroshima University
+  * Xiaohong Jiang, Future University Hakodate, Japan
+  * Genaro Juarez Martinez, National Polytechnic Institute
+  * Hirotsugu Kakugawa, Ryukoku University
+  * Sayaka Kamei, Hiroshima University
+  * Yosuke Kikuchi, Tsuyama National College of Technology
+  * Yonghwan Kim, Nagoya Institute of Technology
+  * Chung-Ta King, National Tsing Hua University
+  * Yamin Li, Hosei University
+  * Luca Manzoni, University of Trieste
+  * Ami Marowka, Bar-Ilan University
+  * Bruno Martin, Univ. Côte d'Azur
+  * Eiji Miyano, Kyushu Institute of Technology
+  * Hiroaki Mukaidani, Hiroshima University
+  * Takayuki Nagoya, Chiba Keizai University
+  * Morikazu Nakamura, University of the Ryukyus
+  * Kazuhiko Ohno, Mie University
+  * Hirotaka Ono, Nagoya University
+  * Fukuhito Ooshita, Fukui University of Technology
+  * Tomonobu Ozaki, Nihon University
+  * Jonas Posner, Uni Kassel
+  * Victor Poupet, Université Montpellier 2
+  * Gokarna Sharma, Kent State University
+  * Daisuke Takafuji, Shunan University
+  * Yasuhiko Takenaga, The University of Electro-Communications
+  * Jerry Trahan, Louisiana State University, Baton Rouge
+
+===== Track B: Computer Systems and Networks =====
+==== Track co-chairs ====
+  * Eitaro Kohno, Hiroshima City University
+  * Michihiro Koibuchi, National Institute of Informatics
+
+==== PC members ====
+  * Masaki Aida, Tokyo Metropolitan University
+  * Takuya Asaka, Tokyo Metropolitan University
+  * Jacir Bordim, University of Brasília (UnB)
+  * Naoki Fujieda, Aichi Institute of Technology
+  * Yukinobu Fukushima, Okayama University
+  * Yohei Hasegawa, KIOXIA
+  * Akira Jinguji, Tokyo Institute of Technology
+  * Junichiro Kadomoto, The Univerity of Tokyo
+  * Kise Kenji, Tokyo Institute of Technology
+  * Gen Kitagata, Morioka University
+  * Teruaki Kitasuka, Hiroshima University
+  * Ryohei Kobayashi, University of Tsukuba
+  * Hisashi Koga, The University of Electro-Communications
+  * Yamin Li, Hosei University
+  * Martin	Lukac, Hiroshima City University
+  * Yoshifumi Manabe, Kogakuin University
+  * Pietro Manzoni, Universitat Politècnica de València
+  * Noriko Matsumoto, Rissho University
+  * Takaaki Miyajima, Meiji University
+  * Takashi Nakada, International Professional University of Technology in Osaka
+  * Yukikazu Nakamoto, University of Hyogo
+  * Yuusuke Nakano, NTT
+  * Yasuhiko Nakashima, NAIST
+  * Hiroyasu Obata, Hiroshima City University
+  * Jyoti Sahni, Victoria University of Wellington
+  * Ryuichi Sakamoto, Tokyo Institute of Technology
+  * Masayuki Sato, Tohoku University
+  * Shimpei Sato, Shinshu University
+  * Chisa Takano, Graduate School of Information Sciences, Hiroshima City University
+  * Junji Takemasa, Osaka University
+  * Yosuke Tanigawa, Osaka Metropolitan University
+  * Truong Thao Nguyen, National Institute of Advanced Industrial Science and Technology (AIST)
+  * Eiji Utsunomiya, KRACE LLC.
+  * Bai Xuefeng, Mazda
+  * Shinichi Yamagiwa, University of Tsukuba
+  * Yoshiki Yamaguchi, University of Tsukuba
+  * Hiroshi Yamamoto, Ritsumeikan University
+  * Takashi Yokota, Utsunomiya University
+
+===== Track C: Artificial Intelligence and Software Engineering =====
+
+====Track co-chairs ====
+  * Akihiko Kasagi, Fujitsu ltd.
+  * Hiroyuki Sato, The University of Tokyo
+
+====PC members ====
+  * Hidenao Abe, Bunkyo University
+  * Masahiro Asaoka, Fujitsu Limited
+  * Thang Dang, Fujitsu Limited
+  * Ken-Ichi Fukui, Osaka University
+  * Takayasu Fushimi, Tokyo University of Technology
+  * Takumi Honda, Fujitsu limited
+  * Shuichi Ichikawa, Toyohashi University of Technology
+  * Seiya Ito, National Institute of Information and Communications Technology (NICT)
+  * Naoshi Kaneko, Tokyo Denki University
+  * Akihiko Kasagi, Fujitsu ltd.
+  * Hisayasu Kuroda, Ehime University
+  * Takeshi Morita, Aoyama Gakuin University
+  * Kazuaki Nakamura, Tokyo University of Science
+  * Takeshi Nanri, Kyushu University
+  * Takashi Ninomiya, Ehime University
+  * Takahiro Nishigaki, Takushoku University
+  * Kazunori Ogata, IBM Research - Tokyo
+  * Yoshiaki Okubo, Hokkaido University of Education
+  * Tomonobu Ozaki, Nihon University
+  * Bisser Raytchev, Hiroshima University
+  * Yuichiro Shibata, Nagasaki University
+  * Akihiro Tabuchi, FUJITSU LTD.
+  * Kosuke Takano, Kanagawa Institute of Technology
+  * Shigeaki Tanimoto, CHIBA INSTITUTE OF TECHNOLOGY
+  * Noriyasu Yamamoto, Fukuoka Institute of Technology
+  * Kenichi Yoshida, University of Tsukuba, Japan
+  * Zhenya Zhang, Kyushu University
+
+===== Track D: Information and Communication Security =====
+
+==== Track co-chairs ====
+  * Toru Nakanishi, Hiroshima University
+  * Yasuyuki Nogami, Okayama University
+
+==== PC members ====
+
+  * Hiroaki Anada, Aomori University
+  * Thomas Austin, San Jose State University
+  * Chen-Mou Cheng, BTQ Technologies Corp
+  * Franco Chiaraluce, Università Politecnica delle Marche
+  * Sylvain Duquesne, University Rennes 1
+  * Masayuki Fukumitsu, University of Nagasaki
+  * Yuji Hashimoto, Tokyo Denki University
+  * Shoichi Hirose, University of Fukui
+  * Kengo Iokibe, Okayama University
+  * Yuichi Komano, Chiba Institute of Technology University
+  * Kenichi Kourai, Kyushu Institute of Technology
+  * Minoru Kuribayashi, Okayama University
+  * Yoshifumi Manabe, Kogakuin University
+  * Mamoru Mimura, National Defense Academy
+  * Takaaki Mizuki, Tohoku University
+  * Sumio Morioka, Interstellar Technologies Inc.
+  * Tetsushi Ohki, Shizuoka University
+  * Katsuyuki Okeya, Hitachi High-Technologies Corporation
+  * Ryuichi Sakai, Osaka Electro-Communication University
+  * Kouichi Sakurai, Kyushu University
+  * Masaya Sato, Okayama Prefectural University
+  * Hwajeong Seo, Hansung University
+  * Yoshiaki Shiraishi, Kobe University
+  * Masaaki Shirase, Future University Hakodate
+  * Yuji Suga, Internet Initiative Japan Inc.
+  * Vorapong Suppakitpaisarn, The University of Tokyo
+  * Kenichi Takahashi, Tottori University
+  * Satoshi Uehara, The University of Kitakyushu
+  * Lihua Wang, National Institute of Information and Communications Technology (NICT)
+  * Naoto Yanai, Osaka University

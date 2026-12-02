@@ -1,0 +1,63 @@
+====== SUSCW'22 ======
+
+**5th Sustainable Computing Systems Workshop**
+
+To be held in conjunction with [[start|CANDAR'22]].
+
+
+===== Topics of interest include, but are not limited to =====
+====Sustainable Computing====
+ Low energy chips or systems. Low energy computation. Computing systems using renewable batteries. Techniques for cooling systems. Software for reducing computing power. Multi-core/many-core systems for reducing the power consumption. All other techniques for sustainable computing.
+
+====Computing for Sustainability====
+Analyses and proposals toward realizing a sustainable society using data science (statistical computing, machine learning or computer simulation, etc.), Implementations of IoT, robots, or big data for realizing a sustainable society. All other techniques for realizing a sustainable society with computing.
+
+
+
+/*
+Low energy chips or systems.
+Low energy computation.
+Computing systems using renewable batteries.
+Techniques for cooling systems.
+Software for reducing computing power.
+Multi-core/many-core systems for reducing the power consumption.
+All other techniques for sustainable computing.
+*/
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+
+
+===== Organizers =====
+
+==== Workshop chair =====
+  * Nobuhiko Nakano, Keio University
+
+==== Program co-chair ====
+  * Hideharu Amano, Keio University
+  * Minoru Uehara, Toyo University
+
+==== Program Committee ====
+  * Amila	Akagic,	University of Sarajevo
+  * Masaaki	Aoki,	Keio University
+  * Akram	Ben Ahmed,	AIST
+  * Nguyen Anh Vu	Doan,	Fraunhofer Institute for Cognitive Systems IKS
+  * Takaaki	Goto,	Toyo University
+  * Shuichi	Ichikawa,	Toyohashi University of Technology
+  * Takuya	Kojima,	The University of Tokyo
+  * Hiroyuki	Kose,	Toyo University
+  * Takashi	Mihara,	Toyo University
+  * Hideki	Mori,	Tokyo Denki University
+  * Yasunori	Osana,	University of the Ryukyus
+  * Yoshiomi	Otsuka,	Toyo Univ.
+  * Kentaro	Sano,	Riken R-CCS
+  * Takahide	Sato,	University of Yamanashi
+  * Yukinori	Sato,	Toyohashi University of Technology
+  * Yuichiro	Shibata,	Nagasaki University
+  * Ryuji	Shioya,	Toyo University
+  * Shaswot	Shresthamali,	Keio University
+  * Jubee	Tada,	Yamagata University
+  * Motoi	Yamagiwa,	University of Yamanashi
+  * Hideaki	Yanagisawa,	Tokuyama College of Technology
+  * Takeshi	Yoshida,	Hiroshima University

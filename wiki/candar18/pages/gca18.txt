@@ -18,6 +18,7 @@ The goal of this workshop is to provide a forum to discuss and
 evaluate emerging techniques, platforms and applications, capable of
 harvesting the power of current GPGPUs as well as to share new ideas 
 from the research area of Artificial Intelligence. 
+(The topic of this workshop is not only "Both GPU and AI", but also "Either GPU or AI.")
 
 The GCA workshop seeks for high-quality papers on various topics, 
 including but not limited to: 
@@ -82,6 +83,7 @@ Please see [[schedule|Schedule]] for the workshop abstract submission due and th
   * Masaki Aono (Toyohashi University of Technology)
   * Toshio Endo (Tokyo Institute of Technology)
   * Ken-ichi Fukui (Osaka University)
+  * Takayasu Fushimi (Tokyo University of Technology)
   * Jing Gong (KTH Royal Institute of Technology)
   * Kohei Hatano (Kyushu University)
   * Hideitsu Hino (The Institute of Statistical Mathematics)
@@ -91,13 +93,20 @@ Please see [[schedule|Schedule]] for the workshop abstract submission due and th
   * Keisuke Iwai (National Defense Academy)
   * Yoshinobu Kawahara (Osaka University)
   * Atsushi Koike (National Institute of Technology, Ichinoseki College)
+  * Takio Kurita (Hiroshima University)
   * Marcus Vinicius Lamar (Universidade de Brasília)
   * Marcelo Mandelli (Universidade de Brasília)
+  * Takashi Matsubara (Kobe University)
+  * Takeshi Morita (Keio University)
   * Daichi Mukunoki (RIKEN Advanced Institute for Computational Science)
   * Akira Naruse (NVIDIA)
+  * Takahiro Nishigaki (Aoyama Gakuin University)
   * Anto Satriyo Nugroho (BPPT)
   * Satoshi Ohshima (Kyushu University)
+  * Yoshiaki Okubo (Hokkaido University)
+  * Tomonobu Ozaki (Nihon University)
   * Max Plauth (Hasso Plattner Institute, University of Potsdam)
+  * Bisser Raytchev (Hiroshima University)
   * Janche Sang (Cleveland State University)
   * Hiroyuki Sato (The University of Tokyo)
   * Bertil Schmidt (University of Mainz)
@@ -106,11 +115,13 @@ Please see [[schedule|Schedule]] for the workshop abstract submission due and th
   * Koichi Shirahata (FUJITSU LABORATORIES LTD.)
   * Tomah Sogabe (The University of Electro-Communications)
   * Daisuke Takahashi (University of Tsukuba)
+  * Toru Tamaki (Hiroshima University)
   * Tomoaki Tsumura (Nagoya Institute of Technology)
   * Cristina Vasconcelos (UFF)
   * Cheng Wang (University of Houston)
   * Keiji Yamanaka (Universidade Federal de Uberlândia)
   * Keiji Yanai (The University of Electro-Communications)
+  * Tetsuya Yoshida (Nara Women's University)
   * TBA
 
 

@@ -1,0 +1,33 @@
+====== Best and Outstanding Papers ======
+
+===== CANDAR Best Paper =====
+  * Heterogeneous Carrier-Sense Multiple Access for Improved Energy Fairness in LoRaWAN,	Chenglong Shao and Osamu Muta
+
+===== CANDAR Outstanding Papers =====
+  * Prioritized Asynchronous Calls for Parallel Processing on Responsive MultiThreaded Processor, Tomas Antonio Lopez and Nobuyuki Yamasaki
+  * An HLS implementation of on-the-fly randomness test for TRNGs, Ryusei Oya, Naoki Fujieda and Shuichi Ichikawa
+  * A Bokeh Image Generation Technique using Machine Learning, Haiya Huang, Yasuaki Ito and Koji Nakano
+  * Dynamic Group Signatures with Message Dependent Opening and Non-Interactive Signing,	Hiroaki Anada, Masayuki Fukumitsu and Shingo Hasegawa
+
+===== Workshop Best Papers =====
+
+==== ASON Best Paper ====
+  * An Evacuation System Using Autonomous Clustering-Based MANET for Sharing Disaster Information	Yuki Matsunaga and Tomoyuki Ohta
+
+==== CSA Best Paper ====
+  * Multi-Input Adaptive Activation Function for Binary Neural Networks,	Peiqi Zhang and Shinya Takamaeda-Yamazaki
+
+==== GCA Best Paper ====
+  * Bicycle-based collision prevention system using pedestrian trajectory prediction,	Nobuhiko Yamaguchi, Hiroki Tokumaru, Osamu Fukuda, Hiroshi Okumura and Wen Liang Yeoh
+
+==== PDAA Best Paper ====
+  * Gathering despite a linear number of weakly Byzantine agents, Jion Hirose, Junya Nakamura, Fukuhito Ooshita and Michiko Inoue
+
+==== SUSCW Best Paper ====
+  * Topic-Based Clustering of Japanese Sentences Using Sentence-BERT,	Kenshin Tsumuraya, Miki Amano, Minoru Uehara and Yoshihiro Adachi
+
+==== WICS Best Paper ====
+  * Side-channel attack on COSO-based TRNG to Estimate output bits,	Kotaro Hayashi, Ryuichi Minagawa and Naoya Torii
+
+==== WANC Best Paper ====
+  * Load-Based Content Allocation for Mobile Cooperative Cache	Taiki Akiba, Celimuge Wu and Tsutomu Yoshinaga

@@ -1,20 +1,23 @@
 [[start|{{ :candar-logo.png?200 |CANDAR}}]]
 
-  * [[start|Home]]
+  * [[https://is-candar.org/|Home]]
   * [[Schedule]]
+  * [[Program]]
+  * [[Best Paper]]
   * [[Travel]]
-  * [[Submission]]
-  * [[Workshop Submission]]
+  * [[Registration]]
+  * [[VISA Letter]]
   * [[Workshops]]
   * [[Keynotes]]
   * [[Organization]]
   * [[Committee]]
   * [[Special Issue]]
-  * [[http://research.nii.ac.jp/graphgolf/|Graph Golf Competition]]
+  * [[http://research.nii.ac.jp/graphgolf/2018/candar18/|Graph Golf Competition]]
   * [[Sponsors]]
   * [[Conference Archive]]
-  * [[企業団体展示の募集]]
-
+  * [[http://is-candar.org/mini/|miniCANDAR'19]]
+  * [[candar19|CANDAR'19]]
+  * [[photo|Photo]]
 
 /* CANDAR'17
 
@@ -161,4 +164,3 @@
 </script>
 
 </html>
-

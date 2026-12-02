@@ -1,14 +1,32 @@
 ====== Travel ======
 
 =====Symposium Venue=====
-  * [[https://www.google.co.jp/maps/place/%E9%A3%9B%E9%A8%A8%E5%9C%B0%E5%9F%9F%E5%9C%B0%E5%A0%B4%E7%94%A3%E6%A5%AD%E6%8C%AF%E8%88%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/@36.1408699,137.2518826,17z/data=!3m1!4b1!4m5!3m4!1s0x6002bad81c5e3bd9:0x5ff4b736cdea037a!8m2!3d36.1408656!4d137.2540766|Hida Area Local Insustry Promotion Center]] (November 27) (飛騨地域地場産業振興センター）
+  * [[https://www.google.co.jp/maps/place/%E9%A3%9B%E9%A8%A8%E5%9C%B0%E5%9F%9F%E5%9C%B0%E5%A0%B4%E7%94%A3%E6%A5%AD%E6%8C%AF%E8%88%88%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/@36.1408699,137.2518826,17z/data=!3m1!4b1!4m5!3m4!1s0x6002bad81c5e3bd9:0x5ff4b736cdea037a!8m2!3d36.1408656!4d137.2540766|Hida Area Local Industry Promotion Center]] (November 27) (飛騨地域地場産業振興センター） 
     * [[https://goo.gl/maps/kcFpgEhW1WN2|Street view]]
-  * [[https://www.google.co.jp/maps/place/%E3%80%92506-0053+%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E6%98%AD%E5%92%8C%E7%94%BA%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%EF%BC%98%EF%BC%98%E2%88%92%EF%BC%91+%E5%B8%82%E6%B0%91%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8/@36.1401423,137.2463852,17z/data=!4m13!1m7!3m6!1s0x6002bb28cc581593:0xf1626d70e961251f!2z44CSNTA2LTAwNTMg5bKQ6Zic55yM6auY5bGx5biC5pit5ZKM55S677yR5LiB55uu77yR77yY77yY4oiS77yRIOW4guawkeaWh-WMluS8mumkqA!3b1!8m2!3d36.1401788!4d137.2485693!3m4!1s0x6002bb28cc581593:0xf1626d70e961251f!8m2!3d36.1401788!4d137.2485693|Takayama Cultural Hall]] (November 28-30)　（高山市民文化会館）
+    * [[https://goo.gl/maps/DpZ1A1VTnX92|From JR Takayama Station to Hida Area Local Industry Promotion Center]]
+  * [[https://www.google.co.jp/maps/place/%E3%80%92506-0053+%E5%B2%90%E9%98%9C%E7%9C%8C%E9%AB%98%E5%B1%B1%E5%B8%82%E6%98%AD%E5%92%8C%E7%94%BA%EF%BC%91%E4%B8%81%E7%9B%AE%EF%BC%91%EF%BC%98%EF%BC%98%E2%88%92%EF%BC%91+%E5%B8%82%E6%B0%91%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8/@36.1401423,137.2463852,17z/data=!4m13!1m7!3m6!1s0x6002bb28cc581593:0xf1626d70e961251f!2z44CSNTA2LTAwNTMg5bKQ6Zic55yM6auY5bGx5biC5pit5ZKM55S677yR5LiB55uu77yR77yY77yY4oiS77yRIOW4guawkeaWh-WMluS8mumkqA!3b1!8m2!3d36.1401788!4d137.2485693!3m4!1s0x6002bb28cc581593:0xf1626d70e961251f!8m2!3d36.1401788!4d137.2485693|Takayama Cultural Hall]] (November 28-30)　（高山市民文化会館,Takayama Citizen Cultural Center）
     * [[https://goo.gl/maps/71F8HbNoiZz|Street view]] 
+    * [[https://goo.gl/maps/h4ESYHp2Hz32|From JR Takayama Station to Takayama Cultural Hall]]
+  * Both of them are very close to JR Takayama Station.
 
 ===== How to get to Takayama =====
   * Please see [[http://www.hida.jp/english/traveltips/practicalguide/4000220.html]].
+  * Public highway bus service from/to Takayama by [[https://www.nouhibus.co.jp/english/|Nouhi Bus]]
+    * [[https://www.nouhibus.co.jp/highwaybus/nagoya_en/|Takayama-Nagoya line]] (2h40m)
+    * [[https://www.nouhibus.co.jp/highwaybus/shinjuku_en/|Takayama-Tokyo line]] (5h30m)
+    * [[https://www.nouhibus.co.jp/highwaybus/osaka_en/|Takayama-Kyoto/Osaka line]] (5h40m)
+    * [[https://www.nouhibus.co.jp/highwaybus/fujisan_en/|Takayama-Mt.Fuji Line]] (4h43m)
   * The destination of excursion bus is JR Nagoya station. 
+
+===== For international visitors =====
+  * Recommended international airports: NGO(ChubutCentrair, Nagoya), KIX(Kansai, Osaka), HND(Haneda, Tokyo), NRT(Narita, Tokyo)
+  * From these airport, you need to go to JR Nagoya Station.
+  * From JR Nagoya Station, you can take express train or highway bus to go to JR Takayama Station. Both of them take 2.5-3 hours.
+  * NGO(ChubutCentrair, Nagoya): 30 min to JR Nagoya Station by local train.
+  * KIX(Kansai, Osaka): about 2 hours to JR Nagoya Station by JR local train and bullet train.
+  * HND(Haneda, Tokyo): about 3 hours to JR Nagoya Station by JR local train and bullet train.
+  * NRT(Narita, Tokyo): about 4 hours to JR Nagoya Station by JR local train and bullet train.
+  * You can buy [[http://www.japanrailpass.net/en/index.html|JR Rail Passs]] in advance.
 ===== Accommodation ======
   * Takayama has many hotels, room charges are from 4,000 JPY/night
   * Booking sites
@@ -37,3 +55,5 @@
 {{youtube>fHDDYFLzcJc?small}}
 
 {{youtube>FBOlkpH2aBk?small}}
+
+{{youtube>yo8DUhTgpBg?small}}

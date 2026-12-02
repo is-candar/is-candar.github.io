@@ -1,0 +1,228 @@
+[[start|{{ :candar-logo.png?200 |CANDAR}}]]
+
+
+  * [[https://is-candar.org/|Home]]
+  * [[Awards]]
+  * [[Sponsor]]
+  * [[Author Resources]]
+  * [[Program]]
+  * [[Accepted Papers]]
+  * [[Presentation Videos]]
+  * [[Keynotes]]
+  * [[http://research.nii.ac.jp/graphgolf/|GraphGolf Competition]]
+  * [[Organization]]
+  * [[Program Committee]]
+  * [[Schedule]]
+  * [[Workshops]]
+  * [[Conference Archive]]
+  * [[CANDAR2022]]
+
+
+/* CANDAR'20
+
+  * [[https://is-candar.org/|Home]]
+  * [[Awards]]
+  * [[Sponsor]]
+  * [[Schedule]]
+  * [[Workshops]]
+  * [[Information for Authors]]
+  * [[Information for Attendees]]
+  * [[Accepted Papers]]
+  * [[Program]]
+  * [[https://www.youtube.com/channel/UCJQpwxNKUmprgRE_13wLYpA/playlists|YouTube Channel]]
+  * [[Keynote]]
+  * [[Special Session on Multi-access Edge Computing]]
+  * [[Organization]]
+  * [[Committee]]
+  * [[Special Issue]]
+  * [[Conference Archive]]
+  * [[CANDAR2021]]
+*/
+
+
+
+/* CANDAR'19
+
+  * [[https://is-candar.org/|Home]]
+  * [[Schedule]]
+  * [[Program]]
+  * [[Award]]
+  * [[Registration]]
+  * [[Travel]]
+  * [[Workshops]]
+  * [[Keynotes]]
+  * [[Organization]]
+  * [[Program Committee]]
+  * [[photo|Photo]]
+  * [[Conference Archive]]
+  * [[Special Issue]]
+  * [[https://is-candar.org/mini/|miniCANDAR'20]]
+  * [[CANDAR20|CANDAR'20]]
+
+/*
+  * [[Program]]
+  * [[Workshop Submission]]
+*/
+
+
+/*
+  * [[Call For Workshops]]
+*/
+
+/* CANDAR'18
+
+  * [[https://is-candar.org/|Home]]
+  * [[Schedule]]
+  * [[Program]]
+  * [[Best Paper]]
+  * [[Travel]]
+  * [[Registration]]
+  * [[VISA Letter]]
+  * [[Workshops]]
+  * [[Keynotes]]
+  * [[Organization]]
+  * [[Committee]]
+  * [[Special Issue]]
+  * [[http://research.nii.ac.jp/graphgolf/2018/candar18/|Graph Golf Competition]]
+  * [[Sponsors]]
+  * [[Conference Archive]]
+  * [[http://is-candar.org/mini/|miniCANDAR'19]]
+  * [[candar19|CANDAR'19]]
+  * [[photo|Photo]]
+
+*/
+
+
+/* CANDAR'17
+
+
+  * [[start|Home]]
+  * [[Registration]]
+  * [[Schedule]]
+  * [[Program]]
+  * [[Workshops]]
+  * [[Keynotes]]
+  * [[Organization]]
+  * [[Committee]]
+  * [[Special Issue]]
+  * [[Best Paper]]
+  * [[Travel]]
+  * [[Sponsors]]
+  * [[Conference Archive]]
+  * [[Visa Letter]]
+  * [[http://research.nii.ac.jp/graphgolf/|Graph Golf Competition]]
+  * [[photo:photo|Photo]]
+  * [[CANDAR2018]]
+
+*/
+
+
+/* CANDAR'16
+
+  * [[start|Home]]
+  * [[Venue]]
+  * [[Schedule]]
+  * [[Program]]
+  * [[Keynote Speech]]
+  * [[Special Issue]]
+  * [[Workshops]]
+  * [[Workshop Submission]]
+  * [[Best Papers]]
+  * [[http://research.nii.ac.jp/graphgolf/|Graph Golf Competition]]
+  * [[Registration]]
+  * [[Free Student Registration]]
+  * [[Organization]]
+  * [[Committee]]
+  * [[Sponsors]]
+  * [[Conference Archive]]
+  * [[CANDAR'17]]
+
+/* CANDAR'15
+
+  * [[start|Home]]
+  * [[Venue]]
+  * [[Schedule]]
+  * [[Program]]
+  * [[photo:photo|Photo]]
+
+  * [[Organization]]
+  * [[Committee]]
+  * [[Workshops]]
+  * [[Best Papers]]
+  * [[Keynote]]
+  * [[Competition]]
+  * [[Special Issue]]
+  * [[Visa]]
+  * [[Sponsors]]
+  * [[Conference Archive]]
+  * [[CANDAR'16]]
+
+[[http://www.hiroshima-u.ac.jp/|{{hiroshimau.png?50|Hiroshima-u}}]]
+[[http://www.ipsj.or.jp/english/index.html|{{:IPSJ-logo.gif?70|IPSJ}}]]
+[[http://www.ieice.org|{{:eic.png?100|IEICE}}]]
+
+*/
+
+/* CANDAR'14
+
+
+[[start|{{ :candar-logo.png?200 |CANDAR}}]]
+
+  * [[start|Home]]
+  * [[Venue]]
+  * [[Workshops]]
+  * [[Schedule]]
+  * [[Program]]
+  * [[Best Papers]]
+  * [[Submission]]
+  * [[Visa]]
+  * [[Accommodation]]
+  * [[Invited Talks]]
+  * [[Organization]]
+  * [[Committee]]
+  * [[Special Issue]]
+  * [[Registration]]
+  * [[Sponsorship]]
+  * [[Conference Archive]]
+  * [[CANDAR'15]]
+
+[[http://www.hiroshima-u.ac.jp/|{{hiroshimau.png?50|Hiroshima-u}}]]
+[[http://www.ieice.org|{{:eic.png?100|IEICE}}]]
+
+*/
+
+/* CANDAR'13
+
+[[start|{{ :candar-logo.png?200 |CANDAR}}]]
+  * [[start|Home]]
+  * [[Venue]]
+  * [[Schedule]]
+  * [[Program]]
+  * [[Best Papers]]
+  * [[http://is-candar.org/photo|Photo]]
+  * [[Registration]]
+  * [[Workshops]]
+  * [[Invited Talks]]
+  * [[Organization]]
+  * [[Committee]]
+  * [[Travel Guide]]
+  * [[Accommodation]]
+  * [[Special Issue]]
+  * [[Visa]]
+  * [[Links]]
+  * [[Conference Archive]]
+  * [[CANDAR14|CANDAR'14]]
+
+
+*/
+
+/*
+<html>
+<div id="clustrmaps-widget"></div><script type="text/javascript">var _clustrmaps = {'url' : 'http://is-candar.org/', 'user' : 1085593, 'server' : '2', 'id' : 'clustrmaps-widget', 'version' : 1, 'date' : '2013-03-22', 'lang' : 'en', 'corners' : 'square' };(function (){ var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'http://www2.clustrmaps.com/counter/map.js'; var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x);})();</script><noscript><a href="http://www2.clustrmaps.com/user/66f109099"><img src="http://www2.clustrmaps.com/stats/maps-no_clusters/is-candar.org--thumb.jpg" alt="Locations of visitors to this page" /></a></noscript>
+*/
+
+
+<html>
+
+<script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=tVwBIBdi-JpR03T5AhkTRfMB03YRW9xq9ZOsJknXirw&cl=ffffff&w=a"></script>
+</html>

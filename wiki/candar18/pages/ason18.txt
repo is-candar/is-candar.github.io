@@ -37,7 +37,7 @@ Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI
 {{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
 
 ===== Special Issue =====
-We plan to publish extended versions of selected papers from CANDAR'17 main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+We plan to publish extended versions of selected papers from CANDAR main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
 
 ===== Important dates =====
 Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.

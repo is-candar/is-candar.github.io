@@ -1,6 +1,6 @@
 ====== Submission Instruction ======
 
-(This page provides instruction for CANDAR main symposium. Please see [[Workshop Submission]] for the details of workshop paper submission)
+(This page shows instruction for CANDAR main symposium. Please see [[Workshop Submission]] for the details of workshop paper submission)
 
   * Submission site:[[http://www.easychair.org/conferences/?conf=candar2018|EasyChair]] 
   * [[Paper Format For Review]]
@@ -10,9 +10,11 @@
 ===== Paper Submission Guidelines =====
 Papers reporting original and unpublished research results and experience are solicited. Papers will be selected based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the symposium proceedings.
 Prospective authors are encouraged to submit the plain text of the abstract by [[Schedule|CANDAR'18 abstract submission due]],
-and the PDF of the paper for review by [[Schedule|CANDAR'18 paper submission due]] through [[http://www.easychair.org/conferences/?conf=candar2018|EasyChair]]. Appropriate reviewers will be assigned based on submitted abstracts. If you do not have an EasyChair account, you must create it first.
+and the PDF of the paper for review by [[Schedule|CANDAR'18 paper submission due]] through [[http://www.easychair.org/conferences/?conf=candar2018|EasyChair]]. Authors can revise the submitted PDF until [[Schedule|CANDAR'18 paper modification due]].
+Appropriate reviewers will be assigned based on submitted titles and abstracts. If you do not have an EasyChair account, you must create it first.
   * [[Schedule|CANDAR'18 abstract submission due]]: abstract (plain text) must be submitted
   * [[Schedule|CANDAR'18 paper submission due]]: paper (PDF) must be submitted.
+  * [[Schedule|CANDAR'18 paper modification due]]: revised version of paper (PDF) can be resubmitted.
 
 For paper submission, the author need to login EasyChair as an **author**, choose **new submission** menu, select **one of the tracks**, and then click **Continue** button.
 ===== Paper Format For Review =====
@@ -34,4 +36,4 @@ So, when you submit a paper through EasyChair, please select authors as correspo
 
 ===== No Show Policy =====
 At least one author must register for each paper and deliver a talk at the symposium site.
-Papers that are not presented by the author (no-show paper) will be removed from the IEEE digital library, even if the author has paid for the registration fee. 
+Papers that are not presented by the author (no-show paper) will be removed from the IEEE digital library, even if the author has paid the speaker registration fee. 

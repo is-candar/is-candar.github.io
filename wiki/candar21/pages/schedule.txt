@@ -1,0 +1,50 @@
+====== Schedule ======
+
+
+All dates are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]] and submission/registration must be done by 23:59PM in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+
+//-->
+</script>
+</html>
+
+===== Important Dates =====
+  * CANDAR'21 abstract submission due:  <del>July 20</del>, <del>August 13</del>, August 23, 2021 (extended, firm)
+  * CANDAR'21 paper submission due: <del>July 25</del>, <del>August 18</del>, August 28, 2021 (extended, firm)
+  * Workshop abstract submission due: <del>August 5</del>, <del>August 27</del>, September 10, 2021 (extended, firm)
+  * Workshop paper submission due:  <del>August 10</del>, <del>September 1</del>, September 15, 2021 (extended, firm)
+  * CANDAR'21 paper notification: <del>September 18</del>, October 2, 2021
+  * Workshop paper notification: <del>October 1</del>, October 6, 2021
+  * Final camera-ready paper (excluding NCSS workshop paper) submission due: October 18, 2021 
+  * NCSS abstract submission due: October 23, 2021 (firm)
+  * NCSS final manuscript submission due: October 30, 2020 (firm)
+  * Symposium: November 24-26, 2021
+
+===== Registration due =====
+
+  * Registration open: October 1, 2021
+  * CANDAR/Workshop Speaker registration due: October 18, 2021
+  * NCSS wokshop Speaker registration due: October 23, 2021
+
+/*
+===== Registration Fee =====
+  * Speaker Registration
+    * 30,000JPY
+      * CANDAR long paper (8-10 pages)
+      * CANDAR regular paper (5-7 pages)
+      * Workshop regular paper (5-7 pages)
+      * WANC short paper (4-5 pages)
+    * 25,000JPY
+      * Workshop poster paper (3-4 pages)
+      * WANC poster paper (2-3 pages)
+  * non-Speaker Registration
+    * 20,000JPY
+*/

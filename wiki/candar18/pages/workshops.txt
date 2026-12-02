@@ -35,7 +35,7 @@
 
 
 ===== NCSS =====
-  * [[NCSS18|7th International Workshop on Networking, Computing, Systems, and Software]]
+  * [[NCSS18|8th International Workshop on Networking, Computing, Systems, and Software]]
   * Papers will not be reviewed, and published as they are.
   * Papers will not be published from CPS and will not be included in IEEE Xplore and CSDL.
   * Paper format: **2-10 pages** using IEEE two-column format

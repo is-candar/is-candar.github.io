@@ -23,8 +23,9 @@ def esc(s):
 
 
 class Year:
-    def __init__(self, d):
-        self.path = d.name
+    def __init__(self, d, path=None, current=False):
+        self.path = d.name if path is None else path   # "" = served at the site root (the current conference)
+        self.current = current
         self.dir = d
         meta = json.loads((d / "site.json").read_text(encoding="utf-8"))
         self.title = meta["title"]
@@ -41,18 +42,22 @@ class Year:
                     self.media[clean_id(mid)] = f
         self.nav_id = "navigation" if "navigation" in self.pages else ("sidebar" if "sidebar" in self.pages else None)
 
+    @property
+    def prefix(self):
+        return f"/{self.path}/" if self.path else "/"
+
     def page_url(self, pid):
         if pid not in self.pages:
             return None
         if pid == "start":
-            return f"/{self.path}/"
-        return f"/{self.path}/" + "/".join(urllib.parse.quote(p) for p in pid.split(":")) + "/"
+            return self.prefix
+        return self.prefix + "/".join(urllib.parse.quote(p) for p in pid.split(":")) + "/"
 
     def media_url(self, mid):
         if mid not in self.media:
             return None
         rel = self.media[mid].relative_to(self.dir / "media")
-        return f"/{self.path}/_media/" + "/".join(urllib.parse.quote(p) for p in rel.parts)
+        return self.prefix + "_media/" + "/".join(urllib.parse.quote(p) for p in rel.parts)
 
 
 class Ctx:
@@ -127,11 +132,11 @@ def layout(title, body, nav="", banner="", home="/", site_title="CANDAR", canoni
 
 def drop_photo_links(h):
     # photo pages are not published
-    return re.sub(r'<a href="/[^"]*/photo[^"]*"[^>]*>(.*?)</a>', r"", h)
+    return re.sub(r'<a href="(?:/[^"]*)?/photo[^"]*"[^>]*>(.*?)</a>', r"\1", h)
 
 
 def clean_nav(h):
-    h = re.sub(r'<li><a href="/[^"]*/photo[^"]*"[^>]*>[^<]*</a>\s*</li>', "", h)
+    h = re.sub(r'<li><a href="(?:/[^"]*)?/photo[^"]*"[^>]*>[^<]*</a>\s*</li>', "", h)
     # drop menu entries that point to pages that no longer exist (photos, hidden pages)
     h = re.sub(r'<li><span class="wikilink-missing">[^<]*</span>\s*(?=</li>)</li>', "", h)
     return h
@@ -149,8 +154,8 @@ def build_year(y, sitemap):
     nav = ""
     if y.nav_id:
         nav = clean_nav(Renderer(Ctx(y, y.nav_id)).render(y.pages[y.nav_id].read_text(encoding="utf-8", errors="replace")))
-    banner = (f'<div class="banner">This is the archived website of {esc(y.title)}. '
-              f'For the latest CANDAR, visit <a href="/">the CANDAR home page</a>.</div>')
+    banner = "" if y.current else (f'<div class="banner">This is the archived website of {esc(y.title)}. '
+                                    f'For the latest CANDAR, visit <a href="/">the CANDAR home page</a>.</div>')
     for pid, f in y.pages.items():
         if pid in ("navigation", "sidebar") or pid.startswith("navigation_"):
             continue
@@ -160,7 +165,7 @@ def build_year(y, sitemap):
         title = f"{page_heading(src, pid)} [{y.title}]"
         dst = DOCS / urllib.parse.unquote(url.strip("/")) / "index.html"
         dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.write_text(layout(title, body, nav, banner, home=f"/{y.path}/", site_title=y.title, canonical=url, nav_bg=y.nav_bg), encoding="utf-8")
+        dst.write_text(layout(title, body, nav, banner, home=y.prefix, site_title=y.title, canonical=url, nav_bg=y.nav_bg), encoding="utf-8")
         sitemap.append(url)
 
 
@@ -192,22 +197,24 @@ def main():
     if (ROOT / "static").is_dir():
         shutil.copytree(ROOT / "static", DOCS, dirs_exist_ok=True)
     (DOCS / ".nojekyll").write_text("")
-    years = [Year(d) for d in sorted(WIKI.iterdir()) if (d / "site.json").exists()]
+    cur = CFG.get("current")  # the conference shown at the site root (as on the old server)
+    years = [Year(d, current=(d.name == cur)) for d in sorted(WIKI.iterdir()) if (d / "site.json").exists()]
     YEAR_PATHS.update(y.path for y in years)
     sitemap = []
+    if cur:
+        build_year(Year(WIKI / cur, path="", current=True), sitemap)
     for y in years:
         build_year(y, sitemap)
-    # archive list (until the current-year site is migrated, this is also the home page)
+    # generated archive list, only where the root conference does not provide these pages itself
     order = CFG["archive_order"]
     known = {y.path: y for y in years}
-    items = "".join(
-        f'<li><a href="/{p}/">{esc(known[p].title)}</a></li>' if p in known else f"<li>{esc(p)}</li>"
-        for p in order if p in known)
+    items = "".join(f'<li><a href="/{p}/">{esc(known[p].title)}</a></li>' for p in order if p in known)
     arch = f"<h1>Conference Archive</h1><ul class=\"years\">{items}</ul>"
     for dst, canon in ((DOCS / "conference_archive" / "index.html", "/conference_archive/"), (DOCS / "index.html", "/")):
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.write_text(layout("CANDAR Conference Archive", arch, canonical=canon), encoding="utf-8")
-    sitemap[:0] = ["/", "/conference_archive/"]
+        if not dst.exists():
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_text(layout("CANDAR Conference Archive", arch, canonical=canon), encoding="utf-8")
+            sitemap.insert(0, canon)
     (DOCS / "404.html").write_text(layout("Page not found", "<h1>Page not found</h1><p>The page may have moved. "
                                    'See the <a href="/conference_archive/">conference archive</a>.</p>' + NOT_FOUND_JS), encoding="utf-8")
     today = date.today().isoformat()

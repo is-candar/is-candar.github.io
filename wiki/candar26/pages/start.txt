@@ -1,0 +1,129 @@
+
+====== CANDAR 2026 ======
+
+The Fourteenth International Symposium on Computing and Networking
+
+CANDAR 2026 will be held in Ishigaki, Okinawa, Japan, from November 24 to 27, 2026
+
+====== Venue ======
+
+[[https://www.art-ishigakijima.com/|ART Hotel Ishikgakijima]]
+
+====== Program ======
+[[Program]] (tentative)
+
+===== Introduction =====
+
+Building on the success of past CANDAR symposiums held in various cities across Japan—Matsuyama (2013), Shizuoka (2014), Sapporo (2015), Hiroshima (2016), Aomori (2017), Takayama (2018), Nagasaki (2019), virtual events in 2020 and 2021, Himeji (2022), Matsue (2023), Naha (2024), Yamagata (2025), -- CANDAR 2026 will take place in Ishigaki, Okinawa, Japan.
+
+The CANDAR 2026 symposium aims to provide a platform for researchers and practitioners to share their latest findings and experiences in all aspects of computing and networking. Topics will range from theoretical research to practical system development, including parallel and distributed systems, algorithms, architectures, and applications. In addition to technical sessions featuring contributed papers, the symposium will offer invited presentations, poster sessions, tutorials, and workshops. We are confident that participants will gain valuable insights and fresh ideas related to computing and networking.
+
+CANDAR 2026 will be held in Ishigaki, Japan, from November 24 to 27, 2026. We are delighted to announce that this year’s symposium will be an in-person event, taking place exclusively on-site. Join us for stimulating discussions, networking opportunities, and the chance to present your latest research in the beautiful setting of Ishigaki, Okinawa, Japan. We look forward to welcoming scholars from around the world to this engaging event, where they can exchange ideas and insights in a vibrant academic atmosphere.
+
+===== Publication =====
+The CANDAR main symposium and workshop papers will be published by the Conference Publishing Services (CPS) and will be submitted to IEEE Xplore and CSDL digital libraries for online publication. The papers will also be submitted for indexing by INSPEC, EI (Compendex), Thomson ISI, and other indexing services. 
+
+
+{{:logo_-_published_by_cps.jpg?300|}}
+
+===== Tracks =====
+
+====Track A: Algorithms and Applications====
+  * Randomized Algorithms and Probabilistic Methods
+  * Scientific Computing and Numeric Algorithms
+  * Approximation and Optimization Algorithms
+  * Image Processing and Computer Graphics
+  * Dependable Computing and Reliability
+  * Data Mining and Information Retrieval
+  * Real-time Systems and Applications
+  * Parallel and Distributed Algorithms
+  * Green Computing and Networking
+  * Stochastic Modeling and Analysis
+  * Software and System Verification
+  * Wired and Wireless Networking
+  * Performance Evaluation
+  * Multicore and Multithreaded Computing
+  * Scheduling and Load Balancing
+  * Theoretical Foundations for Big Data
+  * Cellular automata
+  * Unconventional computing (natural computing, complex systems, artificial life)
+
+====Track B: Computer Systems and Networks====
+  * Computer System Related Topics
+  * Processor Architectures
+  * Instruction, Thread, and Data-level Parallelism
+  * Multi/Many-core Architectures
+  * Power Efficient Architectures
+  * Accelerators
+  * Reconfigurable Architectures
+  * CUDA/GPGPU
+  * Network-on-chip
+  * Emerging Devices and Their Effect
+  * Embedded Systems
+  * Dependable Systems
+  * Parallel/High-performance Systems
+  * Application Specific Systems
+  * Storage Systems
+  * Architectures/Systems for Emerging Applications
+  * Edge Computing
+  * Near Data Processing
+  * Machine Learning Acceleration
+  * Software/Hardware Co-Design
+  * Computer Network Related Topics
+  * Interconnection networks
+  * Ubiquitous computing systems
+  * Grid computing systems
+  * Resource allocation and management
+  * Cloud computing
+  * P2P networks
+  * Content delivery networks
+  * Wireless networks and mobile computing
+  * Ad-hoc and sensor networks
+  * Optical networks
+  * Access control and authorization
+  * Security protocols
+  * Cognitive Computing and Networking
+  * Opportunist Spectrum Allocation and Sensing
+  * QoS and Multimedia Computing
+  * Green Communications and Networking
+  * Vehicle Communications
+  * Network Architecture
+  * Network Algorithms and Performance Evaluation
+  * Network Software
+  * Future Internet and Internet of Things
+  * Self-Organizing Networks
+
+==== Track C: Artificial Intelligence and Software Engineering ====
+  * Foundations: Optimization, Constraint satisfaction, Search, Planning, Scheduling, Reasoning, Decision theory, Probabilistic methods 
+  * Machine & Deep Learning: Supervised/Unsupervised/Semi-supervised learning, Neural networks, Reinforcement learning, Classification, Regression, Clustering 
+  * Evolutionary & Nature-Inspired: Evolutionary computing, Swarm Intelligence, Artificial Life 
+  * Language, Vision & Generative AI: LLMs, Multimodal models, NLP, Computer vision, Speech and dialogue systems 
+  * Hybrid & Knowledge Systems: Explainable AI, Neuro-symbolic AI, Knowledge engineering, Knowledge representation, Ontologies 
+  * Agents & Physical Systems: Multiagent systems, Multi-agent learning, Human-agent interaction, Robotics, Control 
+  * Data & Applied AI: Data-centric AI, Time-series/stream data mining, Financial AI, Education systems, Recommender systems 
+  * Service Engineering: Service Architecture, Web Engineering, CDN, Edge Computing and New Service Models
+  * Software Engineering: Software Development Models and Tools, Software Testing, Validation and Verification, Performance Evaluation
+  * Distributed Environment: Algorithms and Data Structures for Distributed Computing, Internet Engineering, IoT/Sensor-based Services, Blockchains
+  * System Software: Operating Systems, Virtual Machines, Frameworks, Software Tools, SDN
+  * Programming Language Systems: Programming Language Design, Script Languages Design and Implementation, Optimizations
+
+====Track D: Information and Communication Security====
+  * Authentication
+  * Block and Stream Ciphers
+  * Biometrics
+  * Cryptanalysis
+  * Cryptographic Protocols
+  * Digital Signatures
+  * Efficient Implementations
+  * Hash Functions
+  * Network Security
+  * Privacy Enhancement
+  * Public Key Cryptosystems
+  * System Security
+  * Usable Security
+
+===== Special Issues =====
+We plan to publish extended versions of selected papers from CANDAR main symposium and workshops in Concurrency and Computation: Practice and Experience, IEICE Trans. on Information and Systems, as well as the International Journal of Networking and Computing.
+
+===== No Show Policy =====
+At least one author of each accepted paper must register and present the work at the symposium. Papers that are not presented on site by an author (“no-show papers”) will be removed from the IEEE digital library, even if the speaker registration fee has been paid.

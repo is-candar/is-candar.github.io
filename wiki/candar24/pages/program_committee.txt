@@ -1,0 +1,156 @@
+====== Main Symposium Program Committee ======
+
+===== Track A: Algorithms and Applications =====
+==== Track co-chairs ====
+  * Akihiro Fujiwara, Kyushu Institute of Technology
+  * Susumu Matsumae, Saga University
+
+==== PC members ====
+  * Mattia D'Emidio (University of L'Aquila)
+  * Stéphane Devismes (University of Picardie Jules Verne)
+  * Masaru Fukushi (Yamaguchi University)
+  * Jing Gong (KTH Royal Institute of Technology)
+  * Qianping Gu (Simon Fraser University)
+  * Shuichi Inokuchi (Fukuoka Institute of Technology)
+  * Teijiro Isokawa (University of Hyogo)
+  * Chuzo Iwamoto (Hiroshima University)
+  * Genaro Juarez Martinez (National Polytechnic Institute)
+  * Hirotsugu Kakugawa (Ryukoku University)
+  * Sayaka Kamei (Hiroshima University)
+  * Sushanta Karmakar (Indian Institute of Technology Guwahati)
+  * Yosuke Kikuchi (Tsuyama National College of Technology)
+  * Yonghwan Kim (Nagoya Institute of Technology)
+  * Chung-Ta King (National Tsing Hua University)
+  * Yamin Li (Hosei University)
+  * Luca Manzoni (University of Trieste)
+  * Bruno Martin (Univ. Côte d'Azur)
+  * Eiji Miyano (Kyushu Institute of Technology)
+  * Takayuki Nagoya (Chiba Keizai University)
+  * Morikazu Nakamura (University of the Ryukyus)
+  * Kazuhiko Ohno (Mie University)
+  * Hirotaka Ono (Nagoya University)
+  * Fukuhito Ooshita (Fukui University of Technology)
+  * Tomonobu Ozaki (Nihon University)
+  * Victor Poupet (Université Montpellier 2)
+  * Gokarna Sharma (Kent State University)
+  * Daisuke Takafuji (Shunan University)
+  * Yasuhiko Takenaga (The University of Electro-Communications)
+  * Ryota Yasudo (Kyoto University)
+
+
+===== Track B: Computer Systems and Networks =====
+==== Track co-chairs ====
+  * Eitaro Kohno, Hiroshima City University
+  * Michihiro Koibuchi, National Institute of Informatics
+
+==== PC members ====
+  * Takuya Asaka (Tokyo Metropolitan University)
+  * Jacir Bordim (University of Brasília (UnB))
+  * Naoki Fujieda (Aichi Institute of Technology)
+  * Takumi Honda (Fujitsu limited)
+  * Yao Hu (National Institute of Informatics)
+  * Junichiro Kadomoto (The Univerity of Tokyo)
+  * Kise Kenji (Tokyo Institute of Technology)
+  * Gen Kitagata (Morioka University)
+  * Teruaki Kitasuka (Hiroshima University)
+  * Hisashi Koga (The University of Electro-Communications)
+  * Yamin Li (Hosei University)
+  * Martin Lukac (Hiroshima City University)
+  * Yoshifumi Manabe (Kogakuin University)
+  * Pietro Manzoni (Universitat Politècnica de València)
+  * Noriko Matsumoto (Kyushu Sangyo University)
+  * Takaaki Miyajima (Meiji University)
+  * Kenji Mizutani (AIST)
+  * Takashi Nakada (International Professional University of Technology in Osaka)
+  * Yukikazu Nakamoto (University of Hyogo)
+  * Yuusuke Nakano (NTT)
+  * Ryuichi Sakamoto (Tokyo Institute of Technology)
+  * Masayuki Sato (Tohoku University)
+  * Shimpei Sato (Shinshu University)
+  * Chenglong Shao (Kyushu Institute of Technology)
+  * Junji Takemasa (Osaka University)
+  * Yosuke Tanigawa (Osaka Metropolitan University)
+  * Truong Thao Nguyen (National Institute of Advanced Industrial Science and Technology (AIST))
+  * Eiji Utsunomiya (KRACE LLC.)
+  * Bai Xuefeng (Mazda)
+  * Yoshiki Yamaguchi (University of Tsukuba)
+  * Hiroshi Yamamoto (Ritsumeikan University)
+  * Takashi Yokota (Utsunomiya University)
+
+===== Track C: Artificial Intelligence and Software Engineering =====
+
+====Track co-chairs ====
+  * Akihiko Kasagi, Fujitsu ltd.
+  * Hiroyuki Sato, The University of Tokyo
+
+====PC members ====
+  * Hidenao Abe (Bunkyo University)
+  * Thang Dang (Fujitsu Limited)
+  * Yepeng Ding (Hiroshima University)
+  * Hiroyuki Fujioka (Fukuoka Institute of Technology)
+  * Ken-Ichi Fukui (Osaka University)
+  * Akinori Hidaka (Tokyo Denki University)
+  * Takumi Honda (Fujitsu limited)
+  * Shuichi Ichikawa (Toyohashi University of Technology)
+  * Satoshi Imamura (Fujitsu LTD.)
+  * Seiya Ito (National Institute of Information and Communications Technology)
+  * Yasuaki Ito (Hiroshima University)
+  * Satoshi Iwata (FUJITSU LIMITED)
+  * Naoshi Kaneko (Tokyo Denki University)
+  * Elis Kulla (Fukuoka Institute of Technology)
+  * Hisayasu Kuroda (Ehime University)
+  * Gen Li (Kyushu University)
+  * Lei Ma (University of Alberta)
+  * Takeshi Morita (Aoyama Gakuin University)
+  * Yusuke Nagasaka (FUJITSU LIMITED)
+  * Kazuaki Nakamura (Tokyo University of Science)
+  * Takeshi Nanri (Kyushu University)
+  * Takahiro Nishigaki (Takushoku University)
+  * Kazunori Ogata (IBM Research - Tokyo)
+  * Tomonobu Ozaki (Nihon University)
+  * Bisser Raytchev (Hiroshima University)
+  * Yuichiro Shibata (Nagasaki University)
+  * Kosuke Takano (Kanagawa Institute of Technology)
+  * Satoki Tsuji (Fujitsu Limited)
+  * Noriyasu Yamamoto (Fukuoka Institute of Technology)
+  * Zhenya Zhang (Kyushu University)
+
+
+===== Track D: Information and Communication Security =====
+
+==== Track co-chairs ====
+  * Toru Nakanishi, Hiroshima University
+  * Yasuyuki Nogami, Okayama University
+
+==== PC members ====
+
+  * Hiroaki Anada (Meiji Gakuin University)
+  * Thomas Austin (San Jose State University)
+  * Chen-Mou Cheng (BTQ Technologies Corp)
+  * Franco Chiaraluce (Università Politecnica delle Marche)
+  * Sylvain Duquesne (University Rennes 1)
+  * Masayuki Fukumitsu (University of Nagasaki)
+  * Yuji Hashimoto (Tokyo Denki University)
+  * Shoichi Hirose (University of Fukui)
+  * Kengo Iokibe (Okayama University)
+  * Hiroshi Koide (Kyushu University)
+  * Yuichi Komano (Chiba Institute of Technology)
+  * Minoru Kuribayashi (Tohoku University)
+  * Yoshifumi Manabe (Kogakuin University)
+  * Mamoru Mimura (National Defense Academy)
+  * Takaaki Mizuki (Tohoku University)
+  * Sumio Morioka (Interstellar Technologies Inc.)
+  * Tetsushi Ohki (Shizuoka University)
+  * Katsuyuki Okeya (Hitachi High-Technologies Corporation)
+  * Kazumasa Omote (University of Tsukuba)
+  * Ryuichi Sakai (Osaka Electro-Communication University)
+  * Kouichi Sakurai (Kyushu University)
+  * Masaya Sato (Okayama Prefectural University)
+  * Hwajeong Seo (Hansung University)
+  * Yoshiaki Shiraishi (Kobe University)
+  * Masaaki Shirase (Future University Hakodate)
+  * Yuji Suga (Internet Initiative Japan Inc.)
+  * Vorapong Suppakitpaisarn (The University of Tokyo)
+  * Kenichi Takahashi (Tottori University)
+  * Satoshi Uehara (The University of Kitakyushu)
+  * Lihua Wang (National Institute of Information and Communications Technology (NICT))

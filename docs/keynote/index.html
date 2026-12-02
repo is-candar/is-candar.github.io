@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keynote Talks [CANDAR&#x27;26]</title>
+<link rel="canonical" href="https://is-candar.org/keynote/">
+<link rel="stylesheet" href="/assets/style.css">
+<style>:root{--side-bg:#f7cbd2;--side-fg:#202020}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--side-bg:color-mix(in srgb, #f7cbd2 14%, #1d2024);--side-fg:inherit}}:root[data-theme="dark"]{--side-bg:color-mix(in srgb, #f7cbd2 14%, #1d2024);--side-fg:inherit}</style>
+</head>
+<body>
+<header class="site"><a href="/" class="brand">CANDAR&#x27;26</a>
+<span class="sub">International Symposium on Computing and Networking</span>
+<button class="navtoggle" onclick="document.body.classList.toggle('navopen')" aria-label="Menu">&#9776;</button></header>
+
+<div class="wrap">
+<nav class="side"><p><a href="/"><a href="/_media/candar-logo.png" class="media"><img src="/_media/candar-logo.png" alt="CANDAR" title="CANDAR" class="mediaright" loading="lazy"></a></a></p>
+<ul><li><a href="/">Home</a></li><li><a href="/program/">Program</a></li><li><a href="/awards/">Awards</a></li><li><a href="/organization/">Organization</a></li><li><a href="/program_committee/">Program Committee</a></li><li><a href="/workshops/">Workshops</a></li><li><a href="/schedule/">Schedule</a></li><li><a href="/keynote/">Keynote</a></li><li><a href="/conference_archive/">Conference Archive</a></li><li><a href="/candar2027/">CANDAR2027</a></li></ul></nav>
+<main><h1 id="keynote_talks">Keynote Talks</h1>
+<h2 id="keynote1">Keynote1</h2>
+<p><strong>Chair:</strong> Michihiro Koibuchi, National Institute of Informatics</p>
+<p><strong>Speaker:</strong> Yasuhiko Nakashima,  Nara Institute of Science and Technology</p>
+<p><strong>Title:</strong> The Road to CGLA — What We Learned and What Comes Next</p>
+<p><strong>Abstract</strong>
+The rapid growth of AI and data-intensive computing has created a
+fundamental challenge: how can we achieve substantially higher energy
+efficiency without sacrificing the versatility required by diverse
+applications? While highly specialized accelerators can achieve
+excellent performance and energy efficiency, their applicability is
+often limited. In contrast, general-purpose processors provide
+flexibility but suffer from increasing power consumption and
+data-movement overheads.</p>
+<p>This keynote presents the evolution of the Coarse-Grained Linear Array
+(CGLA), developed through a long-term exploration of the boundary
+between general-purpose computing and dedicated accelerators. CGLA, also
+referred to as CPU-Grounded Linear Array, combines a CPU-like
+programming model with a highly efficient dataflow-oriented
+architecture. Its position-independent linear/ring structure avoids the
+costly placement and routing problems of conventional two-dimensional
+CGRAs, enabling fast compilation and practical JIT execution.
+Near-memory processing, broadcast/gather/reuse mechanisms, and
+continuous coordination with external memory further improve energy
+efficiency while maintaining programming flexibility.</p>
+<p>The talk traces the development from early VLIW and vector processors
+through LAPP, EMAX, IMAX, and IMAX2, and discusses recent applications
+including highly quantized LLM inference, sparse computation, scientific
+computing, image and graph processing, robotics, and security. Prototype
+systems demonstrate the scalability of CGLA from edge-oriented systems
+to server and chiplet-based configurations.</p>
+<p>Finally, the keynote discusses the next step: building computing
+infrastructure that can improve energy efficiency by orders of magnitude
+while preserving as much generality as possible. The road to CGLA is
+therefore not simply the pursuit of a new accelerator, but an ongoing
+attempt to reconcile efficiency, programmability, scalability, and
+sustainability in the post-von-Neumann era.</p>
+<h2 id="keynote2">Keynote2</h2>
+<p><strong>Chair:</strong> Victor Parque, Hiroshima University</p>
+<p><strong>Speaker:</strong> Yuji Shinano, Zuse Institute Berlin</p>
+<p><strong>Title:</strong> How Should We Exploit Parallelism to Solve Hard Discrete Optimization Problems?</p>
+<p><strong>Abstract:</strong></p>
+<p>For several decades, the speaker has been developing high-performance solvers for hard discrete optimization problems. Beginning with parallel branch-and-bound algorithms, this work has led to the development of solvers for a wide range of problems, including Mixed-Integer Programming (MIP), the Quadratic Assignment Problem (QAP), the Steiner Tree Problem, and Quadratic Unconstrained Binary Optimization (QUBO).</p>
+<p>Over these decades, computing platforms have changed dramatically—from conventional multicore systems to massively parallel architectures and large-scale computing environments. At the same time, optimization solvers themselves have become increasingly sophisticated, making the effective exploitation of parallelism both more important and more challenging.</p>
+<p>Drawing on lessons learned from the development of these solvers, this talk revisits a fundamental question: How should we exploit parallelism to solve hard discrete optimization problems? We will examine different forms of parallelism in modern optimization solvers, discuss what has worked—and what has not—in practice, and consider the algorithmic and computational challenges that remain.</p>
+<p>Finally, the talk will present the current status of our recent work on parallel MIP solver development and discuss possible directions for the next generation of parallel discrete optimization solvers.</p></main>
+</div>
+<footer>&copy; CANDAR &middot; <a href="/conference_archive/">Conference Archive</a></footer>
+</body>
+</html>

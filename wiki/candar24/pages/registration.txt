@@ -1,0 +1,97 @@
+===== No Show Policy =====
+It is mandatory for at least one author of each paper to register and present the work **in person** at the symposium venue. **Remote presentations are not allowed**. Papers not presented by the author(s) in person (commonly referred to as 'no-show papers') will be removed from the IEEE digital library, even if the speaker registration fee has been paid.
+
+===== Speaker registration (Due: October 21) =====
+  * Each paper requires one speaker registration for inclusion in the program and proceeding.
+  * Registration payment site will open on October 1.
+  * Speaker registration fees must be paid by October 21.
+  * Cancellation and Refund are not possible.
+  * Speaker registration Fee:
+    * CANDAR main track/workshops(ASON, CSA, GCA, PDAA, WICS, WANC): 45,000 JPY (by credit card)，65,000 JPY (by bank transfer payment)
+    * NCSS workshop: 20,000 JPY (by credit card), 40,000JPY (by bank transfer payment)
+  * The registration fee does not include attendance at the reception and banquet.
+
+
+===== Non-speaker registration (Due: November 19) =====
+  * Non-speaker registration fee must be paid to attend the symposium at the symposium cite.
+  * Registration payment site will open on October 1.
+  * Registration fee: 15,000JPY (Credit card payment by November 19), 35,000JPY (Bank transfer payment by November 19),  
+  * On-site Regitration fee:  20,000JPY
+  * The registration fee does not include attendance at the reception and banquet.
+
+
+
+
+
+===== Reception and Banquet =====
+  * We are planning to host Receptoin and Banquet.
+    * Reception: November 27, [[https://www.loisir-naha.com/spatower/|LOISIR SPA TOWER NAHA]]
+    * Banquet: November 28, [[https://hotelcollective.jp/en/|Hotel Collective]]
+  * The registration fee does not include the reception. A reception ticket must be purchased in advance to attend.
+  * We are unable to provide special dietary accommodations for vegetarians, vegans, etc.
+  * Reception and banquet tickets cannot be purchased on-site. They must be bought in advance using a credit card via Square.
+  * Ticket Prices for registrants:　This category is only applicable to speaker and non-speaker registrants.
+    * 3,000 JPY each (Early bird, until <del>October 28</del> November 3)
+    * 5,000 JPY each (Late registration, until November 19) 
+  * Ticket Prices for accompanying persons: Accompanying persons must be relatives of a registrant, such as a spouse, parents, siblings, etc. This category is not applicable to authors of papers.
+    * 7,000 JPY each (Early bird, until <del>October 28</del> November 3)
+    * 9,000 JPY each (Late registration, until November 19)
+
+===== Refund Policy =====
+  * No refund is possible for speaker registration.
+  * Non-speaker registration fees and banquet ticket fees can be refunded for 70% if cancellation is notified in writing to organizer24@is-candar.org before November 19.
+
+===== Credit Card Payment =====
+  * [[https://form.jotform.com/nakanok/candar24-registration|CANDAR Speaker/non-Speaker Registration]]
+    * Registration does not include the reception or banquet. Please purchase tickets from the URL below:
+  * [[https://form.jotform.com/nakanok/candar24-receptoinbanquet-ticket| CANDAR Reception/Banquet Tickets]]
+
+/*
+
+==== PayPal Payment  ====
+  * Closed
+  * Note: Due to the occasional unreliability of the JotForm system, you may receive **a blank receipt PDF**. Although JotForm technical staff is actively working to resolve this bug, it may take longer than initially anticipated. We have been diligently monitoring this issue and will ensure that **the correct receipt PDF is sent to those who received a blank receipt PDF one week before the symposium**.
+
+===== Banquet (November 30) ====
+  * We are planning to host a banquet at [[https://www.tokyuhotelsjapan.com/global/matsue-e/|Matsue Excel Hotel Tokyu]] on November 30.
+  * Since the registration fee does not cover the banquet, a banquet ticket must be purchased in advance to join it.
+  * The banquet ticket cannot be purchased on-site. It must be purchased through PayPal in advance.
+  * Ticket Prices for registrants:
+    * 4,000 JPY (Early bird, until October 28)
+    * 6,000 JPY (Late registration, until November 20)
+    * Tickets cannot be purchased after the late registration deadline.
+    * Please note that this category is only applicable to speaker and non-speaker registrants.
+  * Ticket Prices for accompanying persons:
+    * 8,000 JPY (Early bird, until October 28)
+    * 10,000 JPY (Late registration, until November 20)
+    * Tickets cannot be purchased after the late registration deadline.
+    * Accompanying persons must be relatives of a registrant, such as a spouse, parents, siblings, etc. This category is not applicable to authors of papers.
+  * We are unable to provide special dietary accommodations for vegetarians, vegans, etc.
+  * The image below showcases the dishes served at the banquet. Food details are subject to change.
+{{::banquet.jpg?300|}}
+  * Tentative Menu
+  - Steamed Mini Custard with Crab (蟹のミニ茶碗蒸し)
+  - Assorted Japanese and Western Appetizers (和洋前菜盛り合わせ)
+  - Seasonal Sashimi (季節の御造り)
+  - Red Snapper Bouillabaisse Style (真鯛のブイヤベース仕立て)
+  - Duck Hot Pot (鴨鍋)
+  - Japanese Wagyu Sirloin Steak with Shiitake Soy Sauce (和牛サーロインステーキ　椎茸醤油のソース)
+  - Buckwheat Noodles with Dipping Sauce (割子そば)
+  - Clear Soup with Manila Clams (蜆吸い物)
+  - Dessert (デザート)
+  - Coffee (コーヒー)
+==== PayPal Payment ====
+
+  * Closed
+  * Note: Due to the occasional unreliability of the JotForm system, you may receive **a blank receipt PDF**. Although JotForm technical staff is actively working to resolve this bug, it may take longer than initially anticipated. We have been diligently monitoring this issue and will ensure that **the correct receipt PDF is sent to those who received a blank receipt PDF one week before the symposium**.
+
+
+===== No Show Policy =====
+At least one author must register for each paper and deliver a talk.
+Papers that are not presented by the author (no-show paper) will be removed from the IEEE digital library, even if the author has paid the speaker registration fee. 
+
+===== Refund Policy =====
+  * No refund is possible for speaker registration.
+  * Non-speaker registration fees and banquet ticket fees can be refunded for 70% if cancellation is notified in writing to organizer23@is-candar.org before November 20.
+
+*/

@@ -1,0 +1,38 @@
+====== Schedule ======
+
+All deadlines are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]]
+and submissions and registrations must be completed by 23:59 PM [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+//-->
+</script>
+</html>
+
+
+===== Important Dates =====
+
+  * Submission site open: June 1, 2024 (opened)
+  * CANDAR abstract submission due: <del>July 25</del>, <del> August 9</del>, August 15, 2024 (extended, firm) 
+  * CANDAR Paper (PDF) submission due:  <del>July 30</del>, <del> August 14</del>, August 20, 2024 (extended, firm) 
+  * Workshop abstract submission due: <del> August 10</del>, <del> August 25</del>, August 31, 2024 (extended,firm)
+  * Workshop paper submission due: <del> August 15</del>, <del>August 30</del>, September 5, 2024 (extended,firm)
+  * CANDAR Notification: September 25, 2024
+  * Workshop paper notification: October 1, 2024
+  * Registration site open: October 1, 2024
+  * Final camera-ready paper due: October 21, 2024
+  * Speaker registration due: October 21, 2024
+  * NCSS abstract submission due: October 21, 2024
+  * NCSS registration due: October 21, 2024
+  * NCSS paper submission due: November 15, 2024
+  * non-Speaker on-line registration due: November 19, 2024
+  * Reception/Banquet ticket purchase due:  November 19, 2024
+
+===== No Show Policy =====
+It is mandatory for at least one author of each paper to register and present the work **in person** at the symposium venue. **Remote presentations are not allowed**. Papers not presented by the author(s) in person (commonly referred to as 'no-show papers') will be removed from the IEEE digital library, even if the speaker registration fee has been paid.

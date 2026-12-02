@@ -1,0 +1,121 @@
+====== Conference Archive ======
+
+=====2019 (Nagasaki) =====
+  * November 26-29, 2019, Nagasaki Civic Center, Japan
+  * [[http://is-candar.org/candar19/|CANDAR'19 Web Page]]
+  *   Proceedings
+    * IEEE Xplore ([[https://ieeexplore.ieee.org/xpl/conhome/8949788/proceeding|CANDAR]], [[https://ieeexplore.ieee.org/xpl/conhome/8945148/proceeding| Workshops]])
+    * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/9|BNCSS Volume 8, Number 2]]
+
+=====2018 (Hida Takayama) =====
+  * November 27-30, 2018, Hida Area Local Industry Promotion Center (Nov. 27), Takayama Cultural Hall (Nov. 28-30), Hida Takayama, Japan
+  * [[http://is-candar.org/candar18/|CANDAR'18 Web Page]]
+  *   Proceedings
+    * IEEE Xplore ([[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8589519|CANDAR]], [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=8589960| Workshops]])
+    * DBLP ([[http://dblp.uni-trier.de/db/conf/ic-nc/candar2018.html|CANDAR]], [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2018w.html|Workshops]])
+    * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/8|BNCSS Volume 8, Number 1]]
+  * Special Issue
+    * 13 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/21|Volume 8, Number 2, July 2018]] ([[https://www.jstage.jst.go.jp/browse/ijnc/8/2/_contents/-char/en|J-Stage]])
+
+
+=====2017 (Aomori) =====
+  * November 19-22, 2017, Aomori Prefecture Tourist Center(ASPAM), Aomori, Japan
+  * [[http://is-candar.org/candar17/|CANDAR'17 Web Page]]
+  *   Proceedings
+    * [[https://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=8345393|IEEE Xplore]]
+    *  [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2017.html|DBLP]]
+    * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/7|BNCSS Volume 7, Number 1]]
+  * Special Issues
+    * 16 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/19|Volume 8, Number 2, July 2018]] ([[https://www.jstage.jst.go.jp/browse/ijnc/8/2/_contents/-char/en|J-Stage]])
+    * 12 papers: IEICE Special Issue [[https://search.ieice.org/bin/index.php?category=D&num=12&year=2018&vol=E101-D&lang=E|Volume E101-D No.12, December 2018]]
+
+=====2016 (Hiroshima) =====
+  * November 22-25, 2016, Higashi Hiroshima Arts and Culture Hall, Hiroshima, Japan
+  * [[http://is-candar.org/candar16/|CANDAR'16 Web Page]]
+  *   Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7818132|IEEE Xplore]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2016.html|DBLP]]
+    * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/6|BNCSS Volume 6, Number 1]]
+  * Special Issues
+    * 17 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/15|Volume 7, Number 2, July 2017]] ([[https://www.jstage.jst.go.jp/browse/ijnc/7/2/_contents/-char/en|J-stage]])
+    * 13 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&year=2016&vol=E100-D&num=12&lang=E|Volume E100-D, Number 12, December 2017]]
+=====2015 (Sapporo) =====
+  * December 8-11, 2015, Sapporo Business Innovation Center in Sapporo City, Hokkaido, Japan
+  * [[http://is-candar.org/candar15/|CANDAR'15 Web Page]]
+  *   Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/tocresult.jsp?isnumber=7424253|IEEE Xplore]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2015.html|DBLP]]
+    * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/5|BNCSS Volume 5, Number 1]]
+  * Special Issues
+    * 14 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/15|Volume 6, Number 2, July 2016]] ([[https://www.jstage.jst.go.jp/browse/ijnc/6/2/_contents/-char/en|J-Stage]])
+    * 17 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&year=2016&vol=E99-D&num=12&lang=E|Volume E99-D, Number 12, December 2016]]
+=====2014 (Shizuoka) =====
+  * December 10-12, 2014, Grandship, Shizuoka Convention & Arts Center in Shizuoka City, Shizuoka, Japan
+  * [[http://is-candar.org/candar14/|CANDAR'14 Web Page]]
+  *   Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=7051717|IEEE Xplore]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/candar2014.html|DBLP]]
+    * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/4|BNCSS Volume 4, Number 1]]
+  * Special Issues
+    * 7 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/13|Volume 5, Number 2, July 2015]] ([[https://www.jstage.jst.go.jp/browse/ijnc/5/0/_contents/-char/en|J-stage]])
+    * 17 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&year=2015&vol=E98-D&num=12&lang=E|Volume E98-D, Number 12, December 2015]]
+
+=====2013 (Matsuyama) =====
+  * December 4-6, 2013, Himegin Hall, Matsuyama, Ehime, Japan
+  * [[http://is-candar.org/candar13/|CANDAR'13 Web Page]]
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6724093|IEEE Xplore]]
+    * [[http://www.informatik.uni-trier.de/~ley/db/conf/ic-nc/candar2013.html|DBLP]]
+    * ISBN: 978-1-4799-2795-1
+    * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/3|BNCSS Volume 3, Number 1]]
+  * Special Issues
+    * 12 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/CANDAR13|Volume 4, Number 2, July 2014]] ([[https://www.jstage.jst.go.jp/browse/ijnc/4/2/_contents/-char/en|J-Stage]])
+    * 12 papers: IEICE special Issue [[http://search.ieice.org/bin/index.php?category=D&lang=E&vol=E97-D&num=12|Volume E97-D, Number 12, December 2014]]
+=====2012 (Okinawa) =====
+  * December 5-7, 2012, Tiruru, Naha, Okinawa, Japan
+  * [[http://is-candar.org/icnc12/|ICNC'12 Web Page]]
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6423129|IEEE Xplore]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2012.html|DBLP]]
+    * ISBN: 978-1-4673-4624-5
+    *  NCSS presented papers: [[http://www.bncss.org/index.php/bncss/issue/view/2|BNCSS Volume 2, Number 1]]
+  * Special Issues
+    * 6 papers: IJNC Special Issue [[http://www.ijnc.org/index.php/ijnc/issue/view/9|Volume 3, Number 2, July 2013]] ([[https://www.jstage.jst.go.jp/browse/ijnc/3/2/_contents/-char/en|J-Stage]])
+    * 23 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&lang=E&vol=E96-D&num=12|Volume E96-D No.12 2013]]
+
+===== 2011 (Osaka) =====
+  * November 30-December 2, 2011, Osaka University, Suita, Osaka, Japan
+  * [[http://is-candar.org/icnc11/|ICNC'11 Web Page]]
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=6129715|IEEE Xplore]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2011.html|DBLP]]
+    * ISBN: 978-0-7695-4569-1
+    * NCSS presented papers: [[http://bncss.org/index.php/bncss/issue/view/1|BNCSS Volume 1, Number 1]]
+  * Special Issues
+    * 8 papers: IJNC Special Issue [[http://ijnc.org/index.php/ijnc/issue/view/7|Volume 2, Number 2, July 2012]] ([[https://www.jstage.jst.go.jp/browse/ijnc/2/2/_contents/-char/en|J-Stage]])
+    * 25 papers: IEICE Special Issue [[http://search.ieice.org/bin/index.php?category=D&num=12&year=2012&vol=E95-D&lang=E|Volume E95-D No.12]]
+===== 2010 (Hiroshima)　=====
+  * November 17-19, 2010, Hiroshima University, Higashi Hiroshima, Japan
+  * [[http://is-candar.org/icnc10|ICNC'10 Web Page]] 
+  * Proceedings
+    * [[http://ieeexplore.ieee.org/xpl/mostRecentIssue.jsp?punumber=5692177|IEEE Xplore]]
+    * [[http://dblp.uni-trier.de/db/conf/ic-nc/ic-nc2010.html|DBLP]]
+    * ISBN: 978-0-7695-4277-5
+  * Special Issues
+    * 10 papers: IJNC Special Issues [[http://www.ijnc.org/index.php/ijnc/issue/view/5|Volume 1, Number 2, July 2011]] ([[https://www.jstage.jst.go.jp/browse/ijnc/1/2/_contents/-char/en|J-Stage]])
+    * 11 papers: IEICE Transactions on Information Systems, Special Section on Parallel and Distributed Computing and Networking [[http://search.ieice.org/bin/index.php?category=D&year=2011&vol=E94-D&num=12&lang=E&abst=|Volume E94-D No.12, December 2011]]
+
+
+====== Acceptance Rate of CANDAR Main Symposium ======
+
+  * **Submitted** is the number of papers submitted and reviewed. 
+
+
+^  Year  ^ Submitted  ^  Accepted LONG  ^  Accepted REGULAR  ^  Acceptance Rate (LONG)  ^  Acceptance Rate (LONG+REGULAR)  ^
+|  2013  |  81  |  10  |  18  |  12.3%  |  34.5%  |
+|  2014  |  70  |  9  |  18  |  12.8%  |  38.6%  |
+|  2015  |  90  |  7  |  23  |  7.7%   |  33.3%  |
+|  2016  |  79  |  8  |  18  |  10.0%  |  32.9%  |
+|  2017  |  73  |  7  |  18  |  9.5%  |  34.2%  |
+|  2018  |  77  |  9  |  19  |  11.6%  |  36.4%  |
+|  2019  |  94  |  14  |  18  |  14.9%  |  34.0%  |

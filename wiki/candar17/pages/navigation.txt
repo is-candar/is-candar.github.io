@@ -1,6 +1,6 @@
 [[start|{{ :candar-logo.png?200 |CANDAR}}]]
 
-  * [[start|Home]]
+  * [[https://is-candar.org/|Home]]
   * [[Registration]]
   * [[Schedule]]
   * [[Program]]

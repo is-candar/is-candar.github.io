@@ -2,12 +2,14 @@
 
 This Web page shows **Paper Formatting Guideline** for review, which is applied to CANDAR main symposium and workshops (excluding NCSS workshop).
 
-**Important**: For fairness of review process and paper selection, papers will be reviewed by **double blind**. So they should not contain authors names and affiliations and any grant information and personal acknowledgements by which authors can be identified should be omitted.
+This page is not for for NCSS workshop. Papers submitted to NCSS workshop must be the final version and should include authors names and affiliations.
+
+**Important**: For fairness of review process and paper selection, papers will be reviewed by **double blind**. So they should not contain authors names and affiliations, any grant information, and personal acknowledgements by which authors can be identified.
 Further, authors prior works must be referred to as **3rd-persons works**. 
-Papers do not follow the submission guidelines including paper format, page length, and anonymity of authors, will be rejected.
+Papers do not follow the submission guidelines including paper format, page length, and anonymity of authors, will not be accepted.
 
 ===== Paper Format =====
-Submitted paper must use **IEEE standard US-letter two-column format** ([[http://www.ieee.org/conferences_events/conferences/publishing/templates.html]]) for review and symposium proceedings.
+Submitted paper must use **IEEE standard US-letter two-column format** ([[http://www.ieee.org/conferences_events/conferences/publishing/templates.html]]).
 
 ===== Page limitation =====
   * CANDAR main symposium

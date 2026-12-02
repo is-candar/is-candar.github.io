@@ -1,0 +1,53 @@
+====== CSA'24 ======
+**12th International Workshop on Computer Systems and Architectures**
+
+To be held in conjunction with [[start|CANDAR'24]].
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in the field of computer systems and architectures.
+
+===== Topics of interest include, but are not limited to =====
+  * Computer hardware: logic circuits, memory systems, I/O systems, supercomputers, FPGA, multi-core processors, computer terminals, 
+  * VLSI computers: VLSI architectures, microcomputers, memory, SoC, NoC, multiprocessors
+  * Computer systems: Next-generation computers, parallel processing systems, grid, PC clusters, distributed systems, embedded systems, autonomous system, computer communication, operation and maintenance control, storage systems, embedded systems, IoT, industrial systems, network-connected home appliances, smart home appliances
+  * System software: operating systems, databases, language processors, compilers
+  * Application software: computer graphics, CAD, production management systems, simulation
+  * Computer networks: network interfaces, communication mechanism software, cloud computing
+  * Computing techniques: edge computing, reconfigurable computing, approximate computing, machine learning, high performance computing, real-world computing, real-time processing
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+
+===== Organization =====
+==== Workshop chair====
+  * Hideyuki Kawashima, Keio University
+  * Michihiro Koibuchi, National Institute of Informatics
+
+==== PC members ====
+  * Yutaro Bessho (NTT)
+  * Ryusuke Egawa (Tokyo Denki University)
+  * Ikki Fujiwara (National Institute of Informatics)
+  * Takeshi Fukaya (Hokkaido University)
+  * Shoichi Hirasawa (National Institute of Informatics)
+  * Yao Hu (National Institute of Informatics)
+  * Shinobu Miwa (The University of Electro-Communications)
+  * Kenji Mizutani (AIST)
+  * Takashi Nakada (International Professional University of Technology in Osaka)
+  * Jun Nemoto (Scalar, Inc.)
+  * Naoya Niwa (Tokyo University of Agriculture and Technology)
+  * Kazuichi Oe (National Institute of Informatics)
+  * Satoshi Ohshima (Kyushu University)
+  * Takatsugu Ono (Kyushu University)
+  * Yukinori Sato (Toyohashi University of Technology)
+  * Jubee Tada (Yamagata University)
+  * Ryousei Takano (National Institute of Advanced Industrial Science and Technology (AIST))
+  * Kazuya Tanigawa (Hiroshima City University)
+  * Truong Thao Nguyen (National Institute of Advanced Industrial Science and Technology (AIST))
+  * Hiroyuki Tomiyama (Ritsumeikan University)
+  * Tomoaki Ukezono (Fukuoka University)
+  * Yasutaka Wada (Meisei University)
+  * Hiroshi Yamada (Tokyo University of Agriculture and Technology)
+  * Hayato Yamaki (The University of Electro-Communications)
+  * Ryota Yasudo (Kyoto University)
+  * Akimasa Yoshida (Meiji University)

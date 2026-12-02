@@ -1,0 +1,322 @@
+====== Program (tentative) ======
+  * The program is tentative, subject to change.
+  * Each oral presentation will have a duration of 20 minutes, including a 5-minute Q&A session.
+  *The presenters should ensure they have properly connected their laptop or notebook PC for the presentation to the LCD projector via HDMI during the break time before their assigned session.
+  * Poster size: A0 (841 × 1189 mm, portrait orientation)
+
+===== November 24 (Tue) =====
+^  Time  ^   ^
+| 18:00– |  Organizer Meeting  |
+===== November 25 (Wed)  =====
+
+  * Registration: 10:15-18:30
+
+^  Time  ^  Room A  ^  Room B  ^  Room C  ^
+| 10:30–10:40 |  Opening  |||
+| 10:45–12:05 |  [[#TrackA1]]  |  [[#TrackB1]]   |  [[#TrackD1]]  |
+| 12:05–13:05 |  Lunch + Poster([[#WANC Poster25|WANCP25]],[[#NCSS Poster25|NCSSP25]])  |||
+| 13:05–14:25 |  [[#TrackA2]]  |  [[#TrackB2]]  |  [[#TrackD2]]  |
+| 14:25–14:40 |  Break  |||
+| 14:40–15:40 |  [[#TrackA3]]  |  [[#TrackB3]]  |  |
+| 15:40–15:55 |  Break  |||
+| 15:55–16:55 |  [[#TrackC1]]  |  [[#WANC1]]  |  |
+| 16:55–17:10 |  Break  |||
+| 17:10–18:30 |  [[#TrackC2]]  |  [[#WANC2]]  |  |
+| 19:00-21:00 |  Reception  |||
+===== November 26 (Thu) =====
+
+  * Registration: 9:30-17:00
+
+^ Time ^ Room A ^ Room B ^ Room C ^
+| 10:00–11:00 |  [[Keynote#Keynote1]]  |||
+| 11:00–11:15 |  Break  |||
+| 11:15–12:15 |  [[#WICS1]]  |  [[#CSA1]]  |  [[#GCA1]]  |
+| 12:15–13:15 |  Lunch + Poster([[#gca_poster|GCAP]],[[#WICS_Poster|WICSP]],[[#NCSS Poster26|NCSSP26]])  |||
+| 13:15–14:15 |  [[#WICS2]]  |  [[#CSA2]]  |  [[#GCA2]]  |
+| 14:15–14:30 |  Break  |||
+| 14:30–15:50 |  [[#WICS3]]  |  [[#CSA3]]  |  [[#GCA3]]  |
+| 15:50–16:05 |  Break  |||
+| 16:05–17:25 |  [[#WICS4]]  |  [[#CSA4]]  |  [[#PDAA1]]  |
+| 18:00-20:00 |  Banquet  |||
+===== November 27 (Fri) =====
+
+  * Registration: 9:30-16:00
+
+^ Time ^ Room A ^ Room B ^ Room C ^
+| 10:00–11:00 |  [[Keynote#Keynote2]]  |||
+| 11:00–11:15 |  Break  |||
+| 11:15–12:35 |  [[#WICS5]]  |  [[#WANC3]]  |  [[#PDAA2]]  |
+| 12:35–13:35 |  Lunch + Poster([[#pdaa_poster|PDAAP]],[[#wanc_poster27|WANCP27]],[[#ncss_poster27|NCSSP27]])  |||
+| 13:35–14:55 |  [[#WICS6]]  |  [[#WANC4]]  |  [[#PDAA3]]  |
+| 14:55–15:10 |  Break  |||
+| 15:10–16:30 |  [[#WICS7]]  |  |  [[#PDAA4]]  |
+| 16:45– |  Award / Closing  |||
+
+===== Oral Presentations =====
+
+==== TrackA1 ====
+  * Chair: Junya Nakamura, Toyohashi University of Technology
+  * (108) An Efficient GPU Implementation of the ADC(2) Method for Excited-State Calculations, Haruto Fujii, Yasuaki Ito, Koji Nakano and Akihiko Kasagi
+  * (84) Bond-Guided Morton Binning for GPU Exchange–Correlation Quadrature in Kohn–Sham DFT, Zhaokai Fan, Yasuaki Ito, Haruto Fujii, Satoki Tsuji, Koji Nakano and Akihiko Kasagi
+  * (104) Towards Dynamic Top-k Simple Shortest Paths, Gianlorenzo D'Angelo, Andrea D'Ascenzo, Mattia D'Emidio, Gabriele Di Stefano and Marta Innamorati
+  * (97) Reliability Auditing and Hybrid Prescriptive Analytics for Thermal Control in Data Centers, Thiago M. Campos, Péricles J. de Carvalho and Jacir L. Bordim
+
+==== TrackA2 ====
+  * Chair: Yonghwan Kim, Nagoya Institute of Technology
+  * (76) Parallel Higher-Order Binary Optimization Solvers with Native Negated Literals: A Cross-Solver Evaluation on MAX-NAE-SAT, Koji Nakano, Yasuaki Ito, Kaiki Ii and Kanto Teranishi
+  * (59) Real-World Shift Scheduling Using a Direct HUBO Formulation with QUBO++, Issui Onizawa, Koji Nakano and Yasuaki Ito
+  * (80) Eliminating neighbor writers: a model transformation from R(d)W(1) to R(d+1)W(0) for self-stabilizing distributed algorithms, Hirotsugu Kakugawa, Sayaka Kamei, Masahiro Shibata, Fukuhito Ooshita and Koichi Wada
+  * (64) Exact Depths and Bounds for Small Selection Networks, Kazuhiro Kurita, Hirotaka Ono and Koji Yamamoto
+
+
+==== TrackA3 ====
+  * Chair: Masahiro Shibata, Kyushu Institute of Technology
+  * (38) Automatic Warp-Count Selection for SpGEMM in Coarse-Grid Matrix Construction for Smoothed Aggregation AMG on GPUs, Kei Teshigawara, Akihiro Fujii, Ryo Yoda and Teruo Tanaka
+  * (94) Constructing a Shortest Path to an Unknown Object by Myopic Robots on a Finite Grid, Haruki Toyoizumi, Yonghwan Kim and Yoshiaki Katayama
+  * (46) Dynamic Vehicular Traffic Simulator with Constant Flow Using Cellular Automata, Connor Urbano Mendoza, Idalia Maldonado Castillo, Genaro J. Martínez, Denisse Márquez Morales and Luis Gael Molina Figueroa
+
+==== TrackB1 ====
+  * Chair: Takatsugu Ono, Fukuoka University
+  * (34) An HLS-Based Comparative Evaluation of NTT and LazyNTT for Falcon on FPGA, Kento Nakai, Yuichiro Shibata and Taito Manabe
+  * (69) Data Rearrange Unit (DRU) with Virtual Address Support for Highly Efficient Image Processing, Seiga Ri and Nobuyuki Yamasaki
+  * (90) VeCaRP: A Cache Replacement Policy Exploiting Vector Code Context, Shunya Nomura, Sichen Tao, Masatoshi Kawai and Hiroyuki Takizawa
+  * (107) Portability Evaluation of a Loop-Level Optimization Strategy for Indirect Memory-Access Kernels from VE to GPU: A Study Based on a VE-Optimized RRI Model, Masaki Nakatsuji, Yoichi Shimomura, Masatoshi Kawai, Atsuhiko Konja, Takashi Iwasaki, Koukei Sai and Hiroyuki Takizawa
+
+==== TrackB2 ====
+  * Chair: Eitaro Kohno, Notre Dame Seishin University
+  * (7) Semantic Prior-Driven Volumetric Video Streaming with 3D Gaussian Splatting, Zexuan Li and Satoshi Fujita
+  * (8) Conflict-Aware Coordination of Multiple Consumer Applications in Web of Things-Based Smart Homes, Ziju Geng, Yushan Li and Satoshi Fujita
+  * (16) Tempo State Sharing for Synchronization in Networked Music, Wentao He and Satoshi Fujita
+  * (61) FC-Monitor: A Noise-Aware Edge-IoT System for Real-Time Underwater Acoustic Monitoring of Land-Based Aquaculture, Hiroki Kamehama, Towa Yoshikawa and Katsuya Nakahira
+
+==== TrackB3 ====
+  * Chair: Ryota Yasudo, Kyoto University
+  * (30) PIPER: Pipeline-Aware Integrated Placement with Estimation and Refinement for Consolidation and Colocation on Heterogeneous Clusters, Ken’yo U, Shumpei Morita, Taichi Furuya, Yoshitaka Goto and Jun-ya Kato
+  * (36) Virtualization Framework for Responsive Link, Chikara Itoh, Haruka Sanuki and Nobuyuki Yamasaki
+  * (98) Decentralized On-Demand OS Provisioning for Geographically Distributed IoT Device Clusters, Katsuya Matsubara, Taito Morikawa and Shingo Itou
+
+==== TrackC1 ====
+  * Chair: Victor Parque, Hiroshima University
+  * (6) Category-Aware Contrastive Trajectory Learning for Travel Intention Representation, Zhangrui Lin and Satoshi Fujita
+  * (12) Music Emotion Indexing for Explicit Emotion-Query-Based Music Retrieval, Zhenyu Liu and Satoshi Fujita
+  * (99) Elastic Tug-of-War Model for Non-Stationary Multi-Armed Bandit Problems, Zhongbo Tang, Chonho Lee, Kohei Taniguchi, Tomonori Hayami, Keichi Takahashi and Susumu Date
+  * 
+==== TrackC2 ====
+  * Chair: Satoki Tsuji, Fujitsu Limited
+  * (87) Equivalence over Similarity: Hidden-Layer Verification as a Filter and a Metric for Fortran-to-C++ Translation, Ren Imai, Sichen Tao, Masatoshi Kawai and Hiroyuki Takizawa
+  * (92) GrowerMM: A Library for Copyless, Handle-Based Object Sharing across the FFI Boundary of Wasm-Based MPLRs in Web Browsers, Itsuru Nomaki, Hisashi Nakai and Shuji Sannomiya
+  * (2) Quantum Boltzmann machine learning of di-neutron correlations in $^6$He using quantum annealing machine, Shigeyoshi Aoyama
+  * (100) Proposal for Post-Quantum Dynamic Universal Accumulators, Yudai Nagata, Atsuko Miyaji and Toshiyuki Mineta
+
+==== TrackD1 ====
+  * Chair: Toru Nakanishi, Hiroshima University
+  * (91) A Task-Queue Exhaustion Attack Causing Silent E2 Control Failures in an Open-Source O-RAN CU, Guang-Jhe Lin, Cheng-Feng Hung and Shin-Ming Cheng
+  * (39) A System for Providing Multi-Factor Authentication to Existing Web Applications Using a Browser Extension and a Reverse Proxy, Masanori Hirotomo, Nagino Goto, Shohei Kakei and Yoshiaki Shiraishi
+  * (79) Machine-Checked Verification of an IND-CPA Proof for HQC.PKE in EasyCrypt, Masanori Hirotomo, Makoto Takita, Shohei Kakei, Hiroki Kuzuno, Masami Mohri and Yoshiaki Shiraishi
+  * (83) A Consideration and Evaluation for Practical Instantiation of a Grøstl-variant, Yuta Nakanishi, Yasuyuki Nogami and Yuta Kodera
+
+==== TrackD2 ====
+  * Chair: Nobuyuki Sugio, Hokkaido University of Science
+  * (29) Privacy Risk of Cross-Layer Attack via Bluetooth on Smart Glasses, Soshi Matsumoto, Hiroki Kuzuno, Keiichiro Kimura, Makoto Takita, Yoshiaki Shiraishi and Masakatu Morii
+  * (57) An Efficient Decentralized Attribute-Based Anonymous Credential System Using Curve Trees, Shoma Watanabe, Toru Nakanishi, Teruaki Kitasuka and Zhuotao Lian
+  * (72) Compiling ODRL Policies into On-Chain Authorization for Collaborative AI Assets, Venkata Satya Sai Ajay Daliparthi and Kurt Tutschku
+
+==== CSA1 ====
+  * Chair: Shoichi Hirasawa, NII
+  * (175) Ayame: Fast Logging for Serial Safety Net, Shun Sasaki, Takayuki Tanabe and Hideyuki Kawashima
+  * (189) Exploring Optimization Opportunities Beyond Automatic Compiler Optimization with Reinforcement Learning, Bo Zhu, Keichi Takahashi, Kohei Taniguchi, Chonho Lee and Susumu Date
+  * (71) FirmAXE: Modernizing IoT Firmware Emulation for Recent ARM64 Devices, Bing-Kai Hong, Wen-Yen Tseng and Shin-Ming Cheng
+
+==== CSA2 ====
+  * Chair: Hideyuki Kawashima, Keio University
+  * (178) Designing Pulse Codes with Sub-Pulse Time Slots for Massive IoT Sensing, Kenji Leibnitz, Ferdinand Peper, Mikio Hasegawa, Naoki Wakamiya, Maki Arai and Kiyoshi Egawa
+  * (74) Autonomous Distributed Service Function Chaining with Network Transparency from the End-Device Perspective, Akari Kato and Hiroaki Nishi
+  * (111) FedWGS: Reconciling Locally Normalized Models in Single-Round Federated Aggregation, Marcos J. Santos-Neto, Jacir L. Bordim and Eduardo A. P. Alchieri
+
+==== CSA3 ====
+  * Chair: Yasunori Osana, Kumamoto University
+  * (37) Evaluation of Approximate Counter Designs Based on Output Information and Distribution, Shuichi Ichikawa
+  * (28) Implementation and Evaluation of BitNet Inference on a CGLA by Signed-Int4 Instructions, Takuto Ando and Yasuhiko Nakashima
+  * (54) An FPGA Implementation of MLP-Mixer Based on Memory Access Aware Architecture, Seonghyeok Kim, Hasitha Waidyasooriya, Daisuke Tanaka and Masanori Hariyama
+  * (110) ASB-AP-BWE: Compact Phase-Aware Speech Bandwidth Extension with Invocation-Specific Bridge Quantization and Memory-Bounded Streaming, Long Hau Huynh, Chi Cong Ho, Hoai Luan Pham, Vu Trung Duong Le, Quang Phuong Nguyen, Shu-Yu Chou, Shanq-Jang Ruan and Yasuhiko Nakashima
+
+==== CSA4 ====
+  * Chair: Michihiro Koibuchi, NII
+  * (35) Introducing Partial Reconfiguration to CFU Proving Ground to Reduce Implementation Time in FPGA-based ASIP Prototyping, Hiromu Yasuishi and Naoki Fujieda
+  * (53) A flexible FPGA-based test system for readout ASICs in high-energy physics experiments, Masaya Ando and Yasunori Osana
+  * (63) DMPGE: A Scalable and Efficient FPGA Quantum Emulator Based on Distributed Memory and Parallel Gate Execution, Van Duy Tran, Tuan Hai Vu, Vu Trung Duong Le, Hoai Luan Pham and Yasuhiko Nakashima
+  * (202) An FPGA-Accelerated Iterative Least Squares Filter for Real-Time Disparity Map Refinement, Renzhi Mao, Kaijie Wei and Hideharu Amano
+
+==== GCA1 ====
+  * Chair: Jacir L. Bordim, University of Brasilia
+  * (9) Learning-Based Task Allocation and Scheduling for Capacity-Constrained Multi-Robot Transport, Xinyu Zhang and Satoshi Fujita
+  * (49) Modeling a Patient AI with a Compact Emotional Reasoning Module, Sarun Prasert, Pakinee Aimmanee and Kosuke Takano
+  * (121) A Multi-Output Machine Learning Framework for Site-Specific Fertilizer Quantity Recommendation Reflecting Nepal’s Diverse Agricultural Landscape, Kriti Nyoupane, Santosh Giri, Atsushi Ito, Roshan Parajuli, Jebish Purbey, Sabal Thapa and Bhupendra Chaulagain
+
+==== GCA2 ====
+  * Chair: Satoki Tsuji, Fujitsu Ltd.
+  * (123) Logistic Mixture of Experts for Time-aware Multi-Modal Sequential Recommendation, Qimu Ran, Shuai Jiang, Sayaka Kamei and Yasuhiko Morimoto
+  * (126) A Two-Layer Attention Model for Explainable Identification of Environmental Factors Influencing Rice Diseases, Toa Saito and Kosuke Takano
+  * (151) From Image Ideas to Images: Interactive Evolutionary Image Generation through Image Evaluation, Keita Ushida, Takuma Yoshioka and Shunta Hirayama
+
+==== GCA3 ====
+  * Chair: Victor Parque, Hiroshima University
+  * (26) AI-Assisted GPU optimization of the Stochastic Variational Method for Few-Body Boson System, Noritaka Shimizu, Shigeyoshi Aoyama, Yusuke Tsunoda and Akira Nukada
+  * (75) PET: Pipelining Transaction Transfer for GPU-Accelerated Deterministic Concurrency Control, Koki Matsushima and Hideyuki Kawashima
+  * (109) Exploiting Tightly Coupled CPU–GPU Architectures through IBM Offloading for IB-LBM Simulations, Yize Yang and Takashi Shimokawabe
+  * (128) Device-Resident Second-Order SCF: GPU Acceleration of the Orbital Update in Restricted Hartree–Fock Calculations, Soh Morokuma, Yasuaki Ito, Haruto Fujii, Satoki Tsuji, Koji Nakano and Akihiko Kasagi
+==== PDAA1 ====
+  * Chair: Hiroyuki Takizawa, Tohoku University
+  * (127) Anchored Incremental Exchange–Correlation Matrix Construction for GPU Kohn–Sham DFT, Junjie Ye, Yasuaki Ito, Haruto Fujii, Satoki Tsuji, Koji Nakano and Akihiko Kasagi
+  * (55) Parallel Computing-Based Extension of the Stochastic Variational Method, Shigeyoshi Aoyama, Noritaka Shimizu and Yusuke Tsunoda
+  * (96) NCOBALT: A Benchmark for Examining the Effects of Overlapping among Non-blocking Collective Implementations, Takeru Narumi and Takeshi Nanri
+  * (85) Predicting Execution-Time of Large-Scale Clustering Tasks from Observations in Small-Scale Settings, EtuYou Hou and Kazumi Saito
+
+==== PDAA2 ====
+  * Chair: Sayaka Kamei, Hiroshima University
+  * (77) Quantum-Inspired Binary Clustering for Unsupervised Flow-Separation Detection, Kazuhiko Komatsu, Neda Ebrahimi Pour, Masahito Kumagai, Frank Dressel, Hiroaki Kobayashi, Kathrin Stahl, Alexandre Suryadi and Michaela Herr
+  * (130) The θ-Limited Field of View Model and the Solvability of the Gathering Problem, Tota Yamada, Yonghwan Kim and Yoshiaki Katayama
+  * (152) Meeting times for non-backtracking and ε-backtracking random walks on rings, Keito Mimuro, Ryota Eguchi, Taisho Sasada and Michiko Inoue
+  * (32) Analytical Estimation of Functional Connectivity from Biased Random Walks on a Structural Brain Network, Kenji Leibnitz, Makoto Fukushima and Betty Wutzl
+
+==== PDAA3 ====
+  * Chair: Morikazu Nakamura, University of the Ryukyus
+  * (25) Optuna-Based Automatic Hyperparameter Tuning for Support Vector Machines on Multiple Quantum-Inspired Annealers, Naoya Mizuki, Takahiro Katagiri, Daichi Mukunoki and Tetsuya Hoshino
+  * (82) Solving Slitherlink via Iterative Elimination of Multi-Loop Solutions in HUBO and QUBO Formulations, Yutaro Nakahara, Koji Nakano, Yasuaki Ito, Kaiki Ii and Kanto Teranishi
+  * (163) Optical-Switch-Assisted Graph Embedding: QUBO, HUBO, and Constrained-QUBO Formulations for General-Purpose Solvers, Yaxuan Zhao, Koji Nakano, Yasuaki Ito and Michihiro Koibuchi
+  * (205) An Algorithm of Minimal Dominating Set for Myopic Luminous Robots on Grids, Takumi Tsuruta and Masahiro Shibata
+
+==== PDAA4 ====
+  * Chair: Takahiro Katagiri, Nagoya University
+  * (10) RL-Based Dynamic RSU Assignment for Continuous Vehicular Video Streaming, Xiaoyi Yu and Satoshi Fujita
+  * (119) Autonomous Adaptive Leader Placement for Response-Time Minimization of Raft in Geographical State Machine Replication, Shoma Suzuki and Masahiro Shibata
+  * (86) Development of the Data Buffer Preserving Time-Series Data Across Multiple Applications, Jingde Zhou, Keiichiro Fukazawa, Takeshi Nanri and Yohei Miyake
+  * (11) DRO-CSA: Efficient and Robust Route Planning for Public Transit Networks under Delay Uncertainty, Kinchiang Yu and Satoshi Fujita
+
+==== WICS1 ====
+  * Chair: Masahiro Ishii, Showa Women's University
+  * (122) Differential Attack on AND-RX-based Lightweight Block Cipher SAND-64, Nobuyuki Sugio
+  * (159) Experimental Verification for Higher-Order Differential Characteristics of Block Cipher Piccolo, Naoki Shibayama and Yasutaka Igarashi
+  * (48) Enhancing ASCII-based Web Attack Classification with Session-level Attacker Attributes, Yura Sakimura and Hiroshi Koide
+
+==== WICS2 ====
+  * Chair: Masanori Hirotomo, University of Hyogo
+  * (47) Certified Post-Splitting Endomorphism Transport for Supersingular Abelian Surfaces, Hiroki Minamide and Masahiro Ishii
+  * (56) Multi Receiver Authentication Code with Arbitration, Hiromu Fujino and Satoshi Obana
+  * (58) Input Domain Expansion of Most Significant Bit Extraction for ASTRA, Ryo Ikarashi and Satoshi Obana
+
+==== WICS3 ====
+  * Chair: Yuji Suga, Internet Initiative Japan Inc.
+  * (88) Implementation of BLAKE2b over TFHE Using Overlapped Bootstrapping, Taichi Hirose, Yuto Kitadai, Yasuyuki Nogami and Yuta Kodera
+  * (145) SASMO: Subgraph-Aware Scale Management Optimization for CKKS Homomorphic Encryption Compiler, Shogo Yoshida, Naoyuki Shinohara and Yasuyuki Tsukada
+  * (198) A Hardware Size Reduction Method for Malicious Communication Detection Mechanisms Using FIFO Register Files, Kouju Akiyama, Ryotaro Kobayashi and Masahiko Kato
+  * (197) File-Lifecycle-Based Design and Evaluation of Real-Time Backup Triggers for Ransomware Damage Mitigation, Kosuke Higuchi and Ryotaro Kobayashi
+
+==== WICS4 ====
+  * Chair: Toru Nakanishi, Hiroshima University
+  * (153) Constructions of Two-Party Card-Based Protocols for a Six-Point Likert Scale and Their Relations to Association Schemes and Distance-Regular Graphs, Yuji Suga
+  * (136) An Empirical Evaluation of Prompt Structures and Retrieval-Augmented Generation for SELinux Policy Synthesis Using Large Language Models, Kosei Tamekuni, Satoru Sunahara, Ryotaro Nakata and Shigeki Hagihara
+  * (149) Secure IoT Remote Operation Mechanism Using PCP and DNS Service Discovery, Hayato Sagara, Satoru Sunahara, Yong Jin and Katsuyoshi Iida
+  * (203) Toward Automated Network Digital Twin Generation Using a Graph Database for Organizational Networks, Fumiya Kondo, Masahiko Kato, Hisahumi Mitsushio and Rui Tanabe
+
+==== WICS5 ====
+  * Chair: Satoru Sunahara, Hokkaido University
+  * (27) Implementation and Evaluation of NTT Arithmetic for ML-KEM on a CGLA, Takuto Ando and Yasuhiko Nakashima
+  * (45) A Performance and Implementation-Safety Comparison of ML-KEM: C, Python Binding, and Pure-Rust Implementations, Ren Sohara and Takatoshi Ikeda
+  * (18) Flash-Crowd-Aware Adaptive Access Control for Reducing False Blocking in an FPGA-Based Machine-Learning NIPS, Yuma Ito and Ryotaro Kobayashi
+  * (200) False Blocking Reduction Method for Machine Learning-Based NIPS using a Dynamic Whitelist, Ryoko Katano and Ryotaro Kobayashi
+
+==== WICS6 ====
+  * Chair: Yuta Kodera, Okayama University
+  * (186) Identifying Static Library Dependencies in Stripped Executables via Function-Level Opcode Comparison, Tomoya Tani and Toshihiro Yamauchi
+  * (148) Prioritizing Cascaded Vulnerabilities in Software Supply Chains Using Software Bills of Materials, Jiratchaya Phinyodom, Yuta Shimamoto and Toshihiro Yamauchi
+  * (184) LLM-Based Patch Presence Testing for OSS Components in IoT Firmware Using Pre-Update Binaries, Tomoya Kanematsu and Toshihiro Yamauchi
+  * (199) Evaluating the Effectiveness of Next-Action Selection for Penetration-Testing Support Using a Local SLM, Rion Yokoyama and Ryotaro Kobayashi
+
+==== WICS7 ====
+  * Chair: Yuta Kodera, Okayama University
+  * (196) A Proposal for Dataset with Detailed Classification for Machine Learning-based NIDS, Koju Okubo and Ryotaro Kobayashi
+  * (137) Analyzing NIDS Decision Structures via Random-Forest-Guided Feature-Space Fuzzing, Takumi Mizumoto and Ryotaro Kobayashi
+  * (173) Rethinking File Write Monitoring: Lightweight Ransomware Detection via Page Cache and File Replacement Behavior, Haruto Kawata, Masaya Sato and Toshihiro Yamauchi
+  * (132) Automated Vulnerability Diagnosis Using a Vulnerability Space Emulator, Yuki Ujihara and Ryotaro Kobayashi
+==== WANC1 ====
+  * Chair: Shoichi HIRASAWA, NII
+  * (43) Correction of Systematic Errors in MediaPipe Pose Estimation via Simulation-Based Calibration, Fumimaro Taira, Tsukasa Kato and Hitoshi Afuso
+  * (131) View-Count-Dependent Contribution of Depth Information in Multi-View Tomato Leaf Area Estimation, Qianlong Liao, Nobuhiko Yamaguchi, Munehiro Tanaka, Hiroshi Okumura and Kalpani Abeysinghe
+  * (161) Acceleration and Accuracy Enhancement of Baseball Spin-Rate Measurement Using a Smartphone Camera, Ryota Yamamoto and Susumu Matsumae
+
+==== WANC2 ====
+  * Chair: Susumu MATSUMAE, Saga University
+  * (95) Fast Power-Down Recovery System Using Nonvolatile Memory on Zephyr RTOS, Akira Urakawa, Shunki Matsuo, Masahiro Aoyagi, Yutaka Kikuchi, Hideki Takase and Takeshi Ohkawa
+  * (165) Slipstream: Restoring Serializability and Enabling Safe Blind Writes Alongside Mammoth Transactions, Kaito Ueda and Hideyuki Kawashima
+  * (181) Making Oze Durable with Parallel Write-Ahead Logging, Sara Hasegawa, Takayuki Tanabe and Hideyuki Kawashima
+  * (188) Evaluation of the Latest GCC’s Automatic Vectorization Capabilities for RISC-V Vector Extensions, Norihide Fujikawa, Kanemitsu Ootsu and Takuma Kitamoto
+
+==== WANC3 ====
+  * Chair: Shuichi ICHIKAWA Toyohashi Univ. Tech.
+  * (156) An Offboard Computation Framework for Micro-UAV Altitude Control: Evaluation of the Stereo Perception Front End, Airi Kokuryo, Kenshin Tomizawa, Akihito Kohiga and Takahiro Koita
+  * (102) Passage Importance-Aware Route and Speed Optimization for Multiple Surveillance Drones, Haruto Katsumata, Chiharu Shiro and Hiroyuki Tomiyama
+  * (166) Preceding Vehicle Localization Method by using Range-Time Map-based CNN for Radar Network Systems, Ryuji Enami, Hiroyuki Hatano, Kosuke Sanada and Kazuo Mori
+  * (167) Quasi-DGNSS Position Correction Method Using Positioning Error Prediction by Machine Learning, Gota Ihara, Hiroyuki Hatano, Kosuke Sanada and Kazuo Mori
+
+==== WANC4 ====
+  * Chair: Shuichi ICHIKAWA Toyohashi Univ. Tech.
+  * (142) Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts, Shandong He and Kenji Ono
+  * (176) Evaluation of Local LLMs for Automatic OpenMP Parallelization of C/C++ Programs, Shotaro Wakai, Kanemitsu Ootsu and Takuma Kitamoto
+  * (144) CAGCN: Hotel-Subcategory graph-based recommendation system, Iori Ono, Sayaka Kamei and Yasuhiko Morimoto
+  * (155) Value of Information in Personalized Ultraviolet Exposure Advice: A Sobol Variance Decomposition, Yuichi Sugita, Kohei Inoda, Akihito Kohiga and Takahiro Koita
+
+===== Poster Presentations =====
+
+==== GCA Poster ====
+  * (81) Zeroth-Order Gradient-Based Experience Replay for Continual Learning, Quentin Morris and Hiroki Matsutani
+  * (177) LLM-Driven GPU Acceleration of the Chirp Scaling Algorithm for Satellite SAR Imaging, Taku Tazawa, Masato Gocho, Naoya Nomura and Noboru Oishi
+  * (183) Comparison of Learning Strategies for Highly Imbalanced Time-Series Classification, Batchimeg Bayaraa, Mei Onda, Yuko Hiramatsu, Tomoko Nakano, Yoshikazu Nagao, Rika Fukumori, Madoka Hasegawa, Naoya Tsuruta, Ami Otsuka and Atsushi Ito
+
+
+==== PDAA Poster ====
+  * (41) DFE-SoC: Power-Efficient 32-PE LSTM Accelerator for Robotic Catching on FPGA SoC, Gia Lam Huynh, Ngoc Huy Nguyen, Vu Trung Duong Le, Anh Kiet Pham, Van Tinh Nguyen, Hoai Luan Pham and Yasuhiko Nakashima
+  * (146) Solving weight-bounded QUBO using asynchronous membrane computing, Shiryu Miyamoto and Akihiro Fujiwara
+  * (171) A QUBO Formulation for Gas-Cost and Delay-Aware NFT Minting Scheduling, Yongheng Xie and Morikazu Nakamura
+
+==== WICS Poster ====
+  * (157) Model Extraction Attacks Against Sparse Modeling: Limitations of ICA-Based Extraction from RUT-Protected Dictionaries, Nono Isa and Takayuki Nakachi
+
+
+==== WANC Poster25 ====
+  * (138) Real-time Cecidomyiidae Identification Support System Using Pseudo-Magnification Adjustment, Shota Takagi, Nobuhiko Yamaguchi, Makoto Tokuda, Ayman Khamis Elsayed, Fumito Yano and Asuka Otubo
+  * (140) Improving Detectron2-based Mango Flowering Stage Classification Using Image Augmentation, Daichi Okazaki, Tomoyuki Yokogawa, Mao Nakagawa and Kazutami Arimoto
+  * (141) Performance Improvement of Pineapple Growth Stage Classification Using DINO and Swin Transformer, Reo Matsumoto, Tomoyuki Yokogawa, Daichi Akiyama and Kazutami Arimoto
+  * (143) Nondestructive Leaf Area Estimation of Greenhouse Tomato Plants Using Multi-View RGB Images, Tsubasa Nozoe, Nobuhiko Yamaguchi, Hiroshi Okumura, Munehiro Tanaka and Kalpani Abeysinghe
+  * (158) Infant-Carrying Posture Determination Using a Mobile Motion Capture System, Shunsuke Yamasaki, Tokiya Saitoh, Nobuhiko Yamaguchi, Mitsuhiro Takasaki and Tamami Satoh
+  * (150) Investigating Video-Dependent Effects of Vibrotactile Stimulation on Video Viewing Experience, Aoi Yamada and Keita Ushida
+  * (169) Optimizing Java HashMap Traversals in Collision-Free Maps, Walter Binder, Andrea Rosà, Filippo Schiavio and Lubomír Bulej
+
+==== WANC Poster27 ====
+  * (66) A Cost Effective Deep Learning System for Shuttlecock Landing Point Detection Using Feature Difference Attention and Homography, Jeen-Shing Wang, Sun-Ho Chou and Ya-Ting C. Yang
+  * (67) Explainable Prediction of Neurodevelopmental Delay in Neonates With HIE Using Regional Cerebral Blood Flow, Kuan-Chung Chen, Jeen-Shing Wang and Ya-Ting C. Yang
+  * (147) A Bicycle Collision Prevention System Using Pedestrian Trajectory Prediction and iPhone IMU-Based Pedestrian Coordinate Correction, Haruto Adachi and Nobuhiko Yamaguchi
+
+==== NCSS Poster25====
+  * (195) Improving Duck Detection at Nori Aquaculture Site in the Ariake Sea, Siyuan Cheng, Nobuhiko Yamaguchi, Makoto Tokuda and Hiroshi Okumura
+  * (204) Infant-Carrying Posture Assessment using RGB-Only Body-Centered 3D Pose Features, Soraki Shiromoto, Nobuhiko Yamaguchi, Tamami Satoh and Mitsuhiro Takasaki
+  * (209) Development of Wafer Surface Residue Detection System Using PaDiM, Taku Hiroto, Tomoyuki Yokogawa, Soichiro Ide, Kosuke Sakata and Masahiro Yamamoto
+  * (220) Investigation of a Quantitative Evaluation Method for Tactile Sensation Based on the Relationship Between Sensory Evaluation and Physical Features, Miho Tanaka, Tomoyuki Yokogawa and Kazutami Arimoto
+
+==== NCSS Poster26====
+  * (212) Lightweight Automatic Selection Between DGEMM and Custom Kernels for Two-Step CASSCF on GPUs with Limited Memory, Atsuya Kamada, Yasuaki Ito, Haruto Fujii, Koji Nakano and Akihiko Kasagi
+  * (215) Development Progress of a CUDA C++ Generator with Reduced Synchronization Overhead, Daisuke Takafuji
+  * (219) Comparison of Smoothers for SA-AMG Method in Poisson Problems Originating from Cardiac Simulator and Application of Coarse Grid Aggregation on GPU Clusters, Taketeru Kondo
+  * (201) FPGA-Based Implementation of an ADMM Decoder for QC-MDPC Codes, Midori Tashiro, Keisuke Iwai and Takashi Matsubara
+  * (213) Real-Time FPGA Implementation of MCMF: A Deinterlacing Method for Structure from Motion, Minori Toyokawa, Keisuke Iwai and Takashi Matsubara
+  * (218) Development of an Efficient Crop Cultivation Support System Using AI-Based Harvest Prediction, Eiru Shimabukuro, Chikatoshi Yamada and Shihoko Kamisato
+  * (208) Payload-Based Clustering of Darknet Traffic Using BIGBIRD and FastText, Ryoto Shiraishi, Yasuhiro Nakamura and Hidema Tanaka
+
+==== NCSS Poster27====
+  * (210) Solving Nurikabe Puzzles Using the QUBO and HUBO Models, Taichi Ishizaki, Koji Nakano and Yasuaki Ito
+  * (211) QUBO Formulations for the Traveling Salesman Problem with Time Windows, Kazuki Onishi, Koji Nakano and Yasuaki Ito
+  * (217) Annealing-Friendly QUBO Formulation for Flexible Flow Shop Scheduling Problems, Ryohei Uehara and Morikazu Nakamura
+  * (206) Comparative Evaluation of Large Language Model-Based Vulnerability Detection Methods for Smart Contracts, Ikkaku Yasuda
+  * (207) Exploiting Structural Features of PDF Documents Indirect Prompt Injection Attack Method Against LLMs, Futa Chayama
+  * (216) Can We Detect Malicious Intent in Fake News Generated by Large Language Models?, Shunki Kasai and Mamoru Mimura
+

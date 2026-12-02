@@ -1,0 +1,30 @@
+====== Schedule ======
+
+All deadlines are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]]
+and submissions and registrations must be completed by 23:59 PM [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]].
+
+<html>
+<script type="text/javascript">
+<!--
+
+var dateObj = new Date();
+document.write("Current UTC Time:" + dateObj.toUTCString()+"<BR>");
+document.write("Current Local Time:" + dateObj.toString());
+
+//-->
+</script>
+</html>
+
+===== Important Dates =====
+
+  * Submission site opens: June 1, 2023 (opened)
+  * CANDAR'23 abstract submission due: <del> July 20 </del>, <del> August 4 </del>, August 12, 2023, A.O.E. (closed)
+  * CANDAR'23 Paper (PDF) submission due: <del> July 25 </del>,  <del> August 9 </del>, August 17, 2023, UTC (closed)
+  * Workshop abstract submission due: <del> August 5</del>, <del> August 19 </del>, August 30, 2023 UTC (extended, firm)
+  * Workshop paper submission due:  <del> August 10</del>, <del> August 24</del>, September 4, 2023 UTC (extended, firm)
+  * CANDAR'23 Notification: September 20, 2023 UTC
+  * Workshop paper notification: September 26, 2023 UTC
+  * Final camera-ready paper due: October 16, 2023 UTC (excluding NCSS)
+  * NCSS abstract submission due: October 16, 2023 UTC
+  * Speaker registration due: October 16, 2023 UTC (including NCSS)
+  * NCSS paper submission due: November 16, 2023 UTC

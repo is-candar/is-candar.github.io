@@ -1,0 +1,10 @@
+====== Sponsor ======
+
+=====Gold Sponsor=====
+  * Hiroshima University (Support of 200,000JPY)
+
+{{::hiroshima-u.png?200}}
+
+
+=====Technical Sponsor=====
+  * IEICE Technical Committee on CPSY

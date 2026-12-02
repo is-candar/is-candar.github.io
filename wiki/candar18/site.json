@@ -1,7 +1,9 @@
 {
  "title": "CANDAR'18",
+ "nav_bg": "#fffacd",
  "hidden_acl": [
-  "registration"
- ],
- "nav_bg": "#fffacd"
+  "accepted_papers",
+  "invitee_registration",
+  "all_inclusive_social_event_registration"
+ ]
 }

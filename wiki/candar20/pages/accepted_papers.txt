@@ -1,0 +1,8 @@
+====== Accepted Papers ======
+  * The list is updated manually.
+  * The paper titles were copied from EasyChair. Even if the title is modified in the final manuscript, the title in this list will not be updated.
+  * [[https://docs.google.com/spreadsheets/d/17BGUxUohfKPwzoLxfTobscpAhNd_qFKMfB3OyGnfU1k/edit?usp=sharing|List of Accepted Papers]]
+
+/*
+  * [[https://docs.google.com/spreadsheets/d/16l-Y_ZXB8mpUtESxxkrSSVtkggyQejbxonNEumIUf6A/edit?usp=sharing|NCSS Workshop Papers]]
+*/

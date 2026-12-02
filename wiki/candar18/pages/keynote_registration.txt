@@ -1,0 +1,13 @@
+====== CANDAR/Workshop 基調講演者登録ページ ======
+  * このページはCANDAR/Workshop/GraphGolf/CANREXI Keynote Speakerのためのページです．
+  * [[https://form.jotform.me/nakanok/candar18-keynote-bankaccount|講演謝金支払い銀行口座登録]]
+    * 上記ページから**１１月１７日**までにご登録ください．
+    * CANDAR終了後１ヶ月以内に講演者金をお振込みいたします．
+    * もし，所属組織の規則等で講演謝金の受け取りが不可の場合，中野（nakano@hiroshima-u.ac.jp）までお知らせください．なにか代わりの対応を考えさせていただきます．
+  * [[invitee_registration|招待者Social Event Registration]]
+    * Social Event (Receptin，Banquet, Excursion)に参加される場合は上記のページの３つの方法のいずれかでお支払いください．CANDAR参加登録費としてお支払いいただくことも可能です．詳しくは上のページをご参照ください．
+  * 論文アップロード（オプション）
+    * 会場で配布するproceedings（冊子体と電子版）にご講演内容の論文の掲載希望される場合は，**１０月２６日**までに，[[https://easychair.org/conferences/?conf=candar2018|EasyChair]]にアップロードしていただくようお願いします．
+    * proceedingsに掲載される論文はCANDAR参加者にのみ配布され，IEEEのデジタルライブラリ等には収録されません．
+    * フォーマットの指定はありません．A4サイズ10ページのPDFで，ページ番号はつけないようにお願いします．
+    * 論文の掲載を希望されない場合は，[[Keynotes]]のアブストラクトをそのままproceedingsに掲載します．

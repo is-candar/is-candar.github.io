@@ -1,0 +1,5 @@
+====== Accepted Papers ======
+  * This list is updated manually.
+  * The paper titles were copied from EasyChair. Even if the title is modified in the final manuscript, the title in this list will not be updated.
+  * [[https://docs.google.com/spreadsheets/d/1mAJEdw58PH9umUAxdVXOg5ieOyoM8jgLJsXwfPZmfb8/edit?usp=sharing|Accepted Paper List]]
+  * **Highlighted papers in the list submitted inappropriately**: exceeding page limitation or submitted wrong site. They will not be included in the proceedings.

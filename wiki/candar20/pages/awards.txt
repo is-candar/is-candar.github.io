@@ -1,0 +1,48 @@
+===== CANDAR Best Papers =====
+  * Fully-Pipelined Architecture for Simulated Annealing-based QUBO Solver on the FPGA,	Hiroshi Kagawa, Yasuaki Ito, Koji Nakano, Ryota Yasudo, Yuya Kawamata, Ryota Katsuki, Yusuke Tabata, Takashi Yazane and Kenichiro Hamano
+  * An In-Network Parameter Aggregation using DPDK for Multi-GPU Deep Learning,	Masaki Furukawa, Tomoya Itsubo and Hiroki Matsutani
+  * Combinatorial Clustering Based on an Externally-Defined One-Hot Constraint,	Masahito Kumagai, Kazuhiko Komatsu, Fumiyo Takano, Takuya Araki, Masayuki Sato and Hiroaki Kobayashi
+
+===== CANDAR Outstanding Papers =====
+  * Evacuation from a Finite 2D Square Grid Field by a Metamorphic Robotic System, Junya Nakamura, Sayaka Kamei and Yukiko Yamauchi
+  * Low-bit Quantized CNN Acceleration based on Bit-serial Dot Product Unit with Zero-bit Skip,	Sora Isobe and Yoichi Tomioka
+  * On the Loop Suppression Method by Utilizing Information of Master Terminals for Neighboring Terminals in Bluetooth MANETs,	Haruki Ishizaki, Ryohei Saka, Eitaro Kohno and Yoshiaki Kakuda
+  * Bayes without Bayesian Learning for Resisting Adversarial Attacks,	Thi Thu Thao Khong, Takashi Nakada and Yasuhiko Nakashima
+  * Public-key Projective Arithmetic Functional Encryption,	Shingo Hasegawa, Masashi Hisai and Hiroki Shizuya
+
+===== ASON Best Paper =====
+  * Adaptive Link Rate Switching Based on Traffic Splitting Method for Power Saving,	Shingo Uchida and Shigetomo Kimura
+
+===== CSA Best Paper =====
+  * Layout-Oriented Low-Diameter Topology for HPC Interconnection Networks, Ryuta Kawano, Hiroki Matsutani and Hideharu Amano
+
+===== GCA Best Paper =====
+  * Art Font Image Generation with Conditional Generative Adversarial Networks, Ye Yuan, Yasuaki Ito and Koji Nakano
+
+===== LHAM Best Paper =====
+  * Improving the Accuracy in SpMV Implementation Selection with Machine Learning,	Reo Furuhata, Minglu Zhao, Mulya Agung, Ryusuke Egawa and Hiroyuki Takizawa
+
+===== PDAA Best Paper =====
+  * A Parallel Volunteer Computing Based on Server Assisted Communications, Yuto Watanabe and Masaru Fukushi
+
+===== SUSCW Best Paper =====
+  * Horizontal division of deep learning applications with all-to-all communication on a multi-FPGA system,	Yugo Yamauchi, Akram Ben Ahmed, Kazuei Hironaka, Kensuke Iizuka and Hideharu Amano
+
+===== WICS Best Paper =====
+  * Information Security Fatigue Countermeasures Based on Cognitive Strategy Scale,	Misato Ogawa, Shigeaki Tanimoto, Takashi Hatashima and Atsushi Kanai
+
+===== WANC Best Paper =====
+  * RNN-based Approach to TCP throughput prediction, Luyao Bai, Hirotake Abe and Chunghan Lee
+
+===== Workshop Best Poster Paper =====
+  * An Implementation of a Grid Square Codes Generator on a RISC-V Processor, Jubee Tada and Keiichi Sato
+
+
+
+
+
+
+
+
+
+

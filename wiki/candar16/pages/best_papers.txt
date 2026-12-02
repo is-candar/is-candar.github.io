@@ -1,7 +1,7 @@
 ====== Best/Outstanding Papers ======
 
 =====CANDAR Best Paper=====
-  * Ryuta Kawano, Hiroshi Nakahara, Ikki Fujiwara, Hiroki Matsutani, Michihiro Koibuchi, Hideharu Amano, Koibuchi and Hideharu, LOREN: A Scalable Routing Method for Layout-Conscious Random Topologies
+  * Ryuta Kawano, Hiroshi Nakahara, Ikki Fujiwara, Hiroki Matsutani, Michihiro Koibuchi, Hideharu Amano, LOREN: A Scalable Routing Method for Layout-Conscious Random Topologies
 
 =====CANDAR Outstanding Papers=====
   * Shinya Okumura, Koichiro Akiyama, Tsuyoshi Takagi, An Estimate of the Complexity of the Section Finding Problem on Algebraic Surfaces

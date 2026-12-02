@@ -1,0 +1,175 @@
+====== WANC'19 ======
+
+**10th International Workshop on Advances in Networking and Computing**
+
+To be held in conjunction with [[start|CANDAR'19]]
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in all fields of networking and computing.
+In particular, ** we expect submissions based on research done by students**.
+
+
+=====Topics of interest include, but are not limited to=====
+Algorithms, Applications, Architecture, Computer Systems, 
+Networking, Grid, Software Engineering, Intelligent Systems,
+and Information/Computer Security.
+
+/*
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+*/
+
+/*
+===== Special Session on Practical Aspects on Networking and Computing =====
+This special session is organized for the practitioners, who would like to present the experiences and findings in new system development.
+Unlike the regular session which pursues theories and principles, this special session prefers to share the problems and experiences in practical projects and developments of hardware/software/systems.
+
+
+Authors of a paper should check button "Special Session on Practical Aspects on Networking and Computing" in EasyChair submission system if it is intended to submit to this special section.
+*/
+
+
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+===== Special Issue =====
+We plan to publish extended versions of selected papers from CANDAR main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+===== Organization =====
+
+
+
+==== Workshop co-chairs ====
+  * Shuichi	Ichikawa, Toyohashi University of Technology
+  * Takashi	Yokota, Utsunomiya University
+
+
+==== Program Committee====
+  * Motoki Amagasaki (Kumamoto univ.)
+  * Ryusuke Egawa (Tohoku University)
+  * Naoki Fujieda (Aichi Institute of Technology)
+  * Hiroshi Fujiwara (Shinshu University)
+  * Michihiro Horie (IBM Research - Tokyo)
+  * Keisuke Iwai (National Defense Academy)
+  * Yoshiaki Katayama (Nagoya Institute of Technology)
+  * Ryotaro Kobayashi (Kogakuin University)
+  * Michihiro Koibuchi (National Institute of Informatics)
+  * Takuya Kusaka (Okayama University)
+  * Yasuyuki Miura (Shonan Institute of Technology)
+  * Yuichi Miyaji (Toyohashi university of technology)
+  * Takeshi Ohkawa (Tokai University)
+  * Kanemitsu Ootsu (Utsunomiya University)
+  * Hiroyuki Sato (University of Tokyo)
+  * Hiroyuki Sato (Iwate Prefectural University, Faculty of Software and Information Science)
+  * Masayuki Sato (Tohoku University)
+  * Yukinori Sato (Toyohashi University of Technology)
+  * Ryota Shioya (The University of Tokyo)
+  * Shinya Takamaeda-Yamazaki (Hokkaido University)
+  * Keigo Takeuchi (Toyohashi University of Technology, Japan)
+  * Tomoaki Tsumura (Nagoya Institute of Technology)
+  * Minoru Uehara (Toyo University)
+  * Tomoaki Ukezono (Fukuoka University)
+  * Saneyasu Yamaguchi (Kogakuin University)
+  * Yoshiki Yamaguchi (University of Tsukuba)
+
+/*
+  * Naoki	Fujieda,	Toyohashi University of Technology
+  * Hiroshi	Fujiwara,	Shinshu University
+  * Masahiro	Fujii,	Utsunomiya University
+  * Michihiro	Horie,	IBM Research - Tokyo
+  * Keisuke	Iwai,	National Defense Academy
+  * Yoshiaki	Katayama,	Nagoya Institute of Technology
+  * Aki	Kobayashi,	Kogakuin University
+  * Ryotaro	Kobayashi,	Kogakuin University
+  * Michihiro	Koibuchi,	National Institute of Informatics
+  * Takuya	Kusaka,	Okayama University
+  * Yasuyuki	Miura,	Shonan Institute of Technology
+  * Yuichi	Miyaji,	Toyohashi university of technology
+  * Hiroyuki	Miyamoto,	Kyushu Institute of Technology
+  * Takeshi	Ohkawa,	Utsunomiya University
+  * Kanemitsu	Ootsu,	Utsunomiya University
+  * Takahiro	Sasaki,	Aichi Prefectural University
+  * Hiroyuki	Sato,	Iwate Prefectural University[1]
+  * Hiroyuki	Sato,	The University of Tokyo[2]
+  * Shimpei	Sato,	Tokyo Institute of Technology
+  * Yukinori	Sato,	Toyohashi University of Technology
+  * Ryota	Shioya,	Nagoya University
+  * Shinya	Takamaeda-Yamazaki,	Hokkaido University
+  * Keigo	Takeuchi, Toyohashi University of Technology	
+  * Tomoaki	Tsumura,	Nagoya Institute of Technology
+  * Minoru	Uehara,	Toyo University
+  * Tomoaki	Ukezono,	Fukuoka University
+  * Saneyasu	Yamaguchi,	Kogakuin University
+  * Yoshiki	Yamaguchi,	University of Tsukuba
+  * [1],[2] Different persons of the same spelling
+*/
+
+/*
+==== Program Committee====
+  *Urska Cvek (Louisiana State University in Shreveport)
+  *Naoki Fujieda (Toyohashi University of Technology)
+  *Masahiro Fujii (Utsunomiya University)
+  *Hiroshi Fujiwara (Shinshu University)
+  *Michihiro Horie (IBM Research - Tokyo)
+  *Keisuke Iwai (National Defense Academy)
+  *Yoshiaki Katayama (Nagoya Institute of Technology)
+  *Aki Kobayashi (Kogakuin University)
+  *Ryotaro Kobayashi (Kogakuin University)
+  *Michihiro Koibuchi (National Institute of Informatics)
+  *Yasuyuki Miura (Shonan Institute of Technology)
+  *Yuichi Miyaji (Toyohashi university of technology)
+  *Masato Oguchi (Ochanomizu University)
+  *Takeshi Ohkawa (Utsunomiya University)
+  *Shuichi Oikawa (Fixstars Corporation)
+  *Ren Ohmura (Toyohashi University of Technology)
+  *Kanemitsu Ootsu (Utsunomiya University)
+  *Takahiro Sasaki (Mie University)
+  *Hiroyuki Sato (The University of Tokyo)[1]
+  *Hiroyuki Sato (Iwate Prefectural University)[2]
+  *Shimpei Sato (Tokyo Institute of Technology)
+  *Ryota Shioya (Nagoya University)
+  *Shinya Takamaeda-Yamazaki (Hokkaido University)
+  *Marjan Trutschl (Louisiana State University)
+  *Tomoaki Tsumura (Nagoya Institute of Technology)
+  *Minoru Uehara (Toyo University)
+  *Tomoaki Ukezono (Fukuoka University)
+  *Saneyasu Yamaguchi (Kogakuin University)
+  *Masato Yoshimi (University of Electro-Communications)
+  * [1],[2] Different persons of the same spelling
+*/
+
+/*
+==== Program Committee====
+  * Urska Cvek       (Louisiana State University in Shreveport)
+  * Naoki	Fujieda	(Toyohashi University of Technology)
+  * Masahiro	Fujii	(Utsunomiya University)
+  * Hiroshi	Fujiwara	(Shinshu University)
+  * Michihiro	Horie	(IBM Research - Tokyo)
+  * Keisuke	Iwai (National Defense Academy)
+  * Yoshiaki	Katayama	(Nagoya Institute of Technology)
+  * Ryotaro	Kobayashi	(Toyohashi University of Technology)
+  * Michihiro	Koibuchi	(National Institute of Informatics)
+  * Yasuyuki	Miura	(Shonan Institute of Technology)
+  * Yuichi	Miyaji	(Toyohashi university of technology)
+  * Takeshi	Ohkawa	(Utsunomiya University)
+  * Ren	Ohmura	(Toyohashi University of Technology)
+  * Kanemitsu	Ootsu	(Utsunomiya University)
+  * Hiroyuki	Sato	(The University of Tokyo)
+  * Hiroyuki	Sato	(Iwate Prefectural University)
+  * Shimpei	Sato	(Tokyo Institute of Technology)
+  * Ryota	Shioya	(Nagoya University)
+  * Shigeaki	Tagashira (Kansai University)
+  * Shinya	Takamaeda-Yamazaki	(Nara Institute of Science and Technology)
+  * Marjan  Trutschl (Louisiana State University in Shreveport)
+  * Tomoaki	Tsumura	(Nagoya Institute of Technology)
+  * Minoru	Uehara	(Toyo University)
+  * Masato	Yoshimi	(University of Electro-Communications)
+  * TBA
+  * [1],[2] Different persons of the same spelling
+
+*/

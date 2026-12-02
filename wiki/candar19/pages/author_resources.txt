@@ -1,0 +1,38 @@
+(This page is not submission site for NCSS workshop. Please see [[NCSS10]] for submission to NCSS.)
+
+====== Author Resources ======
+  * Please revise your paper based on the reviewer's comment.  Final manuscripts must be revised based on the reviewers' comments appropriately. If not, they may not be included in the program and the Proceedings.
+  * Final manuscripts must be formatted using  **IEEE standard US-letter two-column format** ([[http://www.ieee.org/conferences_events/conferences/publishing/templates.html]]).
+  * Please use a 1-3 digit number assigned by EasyChair as a **Paper ID**.
+  * Each paper must satisfy **the page limitation of the accepted category**. For example, if your paper is submitted as a CANDAR regular paper and accepted as Workshop Poster paper then your final manuscript must be 3-4 pages.
+  * Please upload the final manuscript through the following web sites by ** October 18, 2019**
+    * CANDAR main track: [[https://ieeecps.org/#!/auth/login?ak=1&pid=2LDf0FZbmwU1dHxAvBlKJ5|CANDAR Long/Regular papers]] (2019 Seventh International Symposium on Computing and Networking)
+      * CANDAR Long: 8-10 pages
+      * CANDAR Regular: 5-7 pages
+    * CANDAR workshops: [[https://ieeecps.org/#!/auth/login?ak=1&pid=5bldLYswI7jIvpmhHi7VR8|CANDAR Workshop Regular/Short/Poster papers]] (2019 Seventh International Symposium on Computing and Networking Workshops)
+      * Workshop Regular: 5-7 pages
+      * Workshop Poster: 3-4 pages
+      * WANC Short: 4-5 pages
+      * WANC Poster: 2-3 pages
+  * You can use your IEEE CPS account for login these pages. If you do not have it, you should create new account by signing up.
+  * Please pay **Speaker registration fee** through [[Registration]](open by September 22) by **October 10, 2018** 
+  * Due to the tight schedule, we want to publish the symposium program ASAP. So the deadline of the speaker registration fee payment is earlier than the final manuscript due. 
+  * CANDAR Long/Regular papers will be included in the Proceedings of **2019 Seventh International Symposium on Computing and Networking**.
+  * CANDAR Workshop Regular/Short/Poster papers (ASON,CSA,GCA,PDAA,SUSCW,WICS,WANC) will be included in the Proceedings of **2019 Seventh International Symposium on Computing and Networking Workshops**.
+  * If authors fail to pay by the speaker registration due, papers will not be included in the program and the Proceedings.
+  * **IEEE no-show policy**: At least one author must register for each paper and deliver a talk at the symposium site. Papers that are not presented by the author (no-show paper) will be removed from the IEEE digital library, even if the author has paid the speaker registration fee. 
+
+
+/*
+    * Note: Please do not forget to register all authors in **ADD AHTHORS** page (Progress 75%) the IEEE CPS page above. You can add author by clicking **+** button.
+
+
+*/
+
+
+/*
+====== IEEE CPS upload sites ======
+  * [[https://ieeecps.org/#!/auth/login?ak=1&pid=2LDf0FZbmwU1dHxAvBlKJ5|CANDAR Long/Regular papers]]
+  * [[https://ieeecps.org/#!/auth/login?ak=1&pid=5bldLYswI7jIvpmhHi7VR8|CANDAR Workshop Regular/Short/Poster papers]]
+
+*/

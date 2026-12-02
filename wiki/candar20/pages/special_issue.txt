@@ -1,0 +1,8 @@
+====== Journal Special Issues ======
+We plan to publish extended versions of selected papers from CANDAR main symposium and workshops in
+
+  * [[http://search.ieice.org/bin/index.php?category=D&lang=E&curr=1|IEICE Transactions on Information and Systems]] (pending approval)
+  * [[https://onlinelibrary.wiley.com/journal/15320634|Concurrency and Computation: Practice and Experience]] 
+  * [[http://ijnc.org/|International Journal of Networking and Computing]]
+
+Papers submitted to these special issues must have significant additional materials and improvements over CANDAR papers.

@@ -1,0 +1,26 @@
+====== Workshop Submission Instruction ======
+
+(This page provides instruction for CANDAR workshops ).
+
+  * Submission site:[[	https://easychair.org/conferences/?conf=candar2026|EasyChair]]
+  * [[Paper Format]]
+  * Important dates: [[Schedule]]
+
+====== Paper Submission Guidelines ======
+We are seeking papers that present original and unpublished research results and experiences. Submissions will be evaluated based on their originality, timeliness, significance, relevance, and clarity of presentation. Accepted and presented papers will be published in the symposium proceedings.
+
+To submit a paper, authors must first submit the plain text of their abstract by the workshop abstract submission deadline. This step is mandatory, as it will be used to assign appropriate reviewers. After submitting the abstract, authors must upload a PDF of their full paper by the workshop paper submission deadline via EasyChair. Authors may update their PDF submission at any time until the paper submission deadline.
+
+To begin the submission process, authors should log in to EasyChair as an author and select the 'New Submission' option from the menu. Then, choose the appropriate track for the submission and click the 'Continue' button. If you do not already have an EasyChair account, you must create one before submitting.
+
+==== Paper Format For Review ====
+Please see [[Paper Format]] For Review very carefully. If a submitted paper does not satisfy required paper format, it may be rejected without review.
+
+==== AI-Generated Content Policy ====
+
+CANDAR follows the IEEE Guidelines for Artificial Intelligence (AI)-Generated Text. Authors who use AI-generated content in their submitted articles, including but not limited to text, figures, images, and code, must disclose such use in the acknowledgments section. The AI system used must be identified, and the specific sections containing AI-generated content must be clearly indicated, together with a brief explanation of the extent of its use. The use of AI systems solely for editing and grammar enhancement is generally outside the scope of this policy. In such cases, disclosure is not required, although it is recommended.
+
+Source: [[https://conferences.ieeeauthorcenter.ieee.org/author-ethics/guidelines-and-policies/submission-policies/|Section 8.2.1.B.10 of IEEE Publi
+====== No Show Policy ======
+
+It is mandatory for at least one author of each paper to register and present the work in person at the symposium venue. Remote presentations are not allowed. Papers not presented by the author(s) in person (commonly referred to as 'no-show papers') will be removed from the IEEE digital library, even if the speaker registration fee has been paid.

@@ -6,6 +6,13 @@ To be held in conjunction with [[start|CANDAR'18]].
 
 
 ===== Topics of interest include, but are not limited to =====
+Low energy chips or systems.
+Low energy computation.
+Computing systems using renewable batteries.
+Techniques for cooling systems.
+Software for reducing computing power.
+Multi-core/many-core systems for reducing the power consumption.
+All other techniques for sustainable computing.
 
 ===== Paper format =====
   * Regular paper: 5-7 pages

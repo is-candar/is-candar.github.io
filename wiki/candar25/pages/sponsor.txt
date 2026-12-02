@@ -1,0 +1,5 @@
+====== Sponsor ======
+  * [[https://www.adt.co.jp/|ADT]]
+  * [[https://www.digital-sol.co.jp/|Digital Solution]]
+  * [[https://quanmatic.com/|Quanmatic]]
+  * [[https://nextgen-computing.hiroshima-u.ac.jp/|Fujitsu Next Generation Computing Collaborative Research Laboratory]]

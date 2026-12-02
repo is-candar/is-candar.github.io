@@ -1,0 +1,29 @@
+====== Awards ======
+
+===== CANDAR Best Paper =====
+  * Masanori Hirotomo, Makoto Takita, Shohei Kakei, Hiroki Kuzuno, Masami Mohri and Yoshiaki Shiraishi, Machine-Checked Verification of an IND-CPA Proof for HQC.PKE in EasyCrypt
+
+===== CANDAR Outstanding Paper =====
+  * Haruto Fujii, Yasuaki Ito, Koji Nakano and Akihiko Kasagi, An Efficient GPU Implementation of the ADC(2) Method for Excited-State Calculations
+  * Chikara Itoh, Haruka Sanuki and Nobuyuki Yamasaki, Virtualization Framework for Responsive Link
+  * Ren Imai, Sichen Tao, Masatoshi Kawai and Hiroyuki Takizawa, Equivalence over Similarity: Hidden-Layer Verification as a Filter and a Metric for Fortran-to-C++ Translation
+  * Masanori Hirotomo, Nagino Goto, Shohei Kakei and Yoshiaki Shiraishi, A System for Providing Multi-Factor Authentication to Existing Web Applications Using a Browser Extension and a Reverse Proxy
+
+===== CSA Best Paper =====
+  * Shun Sasaki, Takayuki Tanabe and Hideyuki Kawashima, Ayame: Fast Logging for Serial Safety Net
+
+===== GCA Best Paper =====
+  * Keita Ushida, Takuma Yoshioka and Shunta Hirayama, From Image Ideas to Images: Interactive Evolutionary Image Generation through Image Evaluation
+
+===== PDAA Best Paper =====
+  * Junjie Ye, Yasuaki Ito, Haruto Fujii, Satoki Tsuji, Koji Nakano and Akihiko Kasagi, Anchored Incremental Exchange–Correlation Matrix Construction for GPU Kohn–Sham DFT
+
+===== WICS Best Paper =====
+  * Haruto Kawata, Masaya Sato and Toshihiro Yamauchi, Rethinking File Write Monitoring: Lightweight Ransomware Detection via Page Cache and File Replacement Behavior
+
+===== WANC Best Paper =====
+  * Shandong He and Kenji Ono, Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts
+
+===== Workshop Best Poster Paper =====
+  * Walter Binder, Andrea Rosà, Filippo Schiavio and Lubomír Bulej, Optimizing Java HashMap Traversals in Collision-Free Maps
+

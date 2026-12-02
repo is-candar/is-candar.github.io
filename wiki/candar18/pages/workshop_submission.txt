@@ -1,6 +1,6 @@
 ====== Workshop Submission Instruction ======
 
-(This page provides instruction for CANDAR workshops. Please see [[Submission]] for the details of CANDAR main symposium paper submission)
+(This page provides instruction for CANDAR workshops (excluding NCSS workshop). Please see [[Submission]] for the details of CANDAR main symposium paper submission and [[NCSS18]] for NCSS workshop submission)
 
   * Submission site:[[http://www.easychair.org/conferences/?conf=candar2018|EasyChair]] 
   * [[Paper Format For Review]]
@@ -24,6 +24,6 @@ So, when you submit a paper through EasyChair, please select authors who want to
 
 ===== No Show Policy =====
 At least one author must register for each paper and deliver a talk at the symposium site.
-Papers that are not presented by the author (no-show paper) will be removed from the IEEE digital library, even if the author has paid for the registration fee. 
+Papers that are not presented by the author (no-show paper) will be removed from the IEEE digital library, even if the author has paid the speaker registration fee. 
 
 

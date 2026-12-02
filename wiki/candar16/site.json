@@ -1,7 +1,7 @@
 {
  "title": "CANDAR'16",
+ "nav_bg": "#ffe6f2",
  "hidden_acl": [
   "author_resources"
- ],
- "nav_bg": "#ffe6f2"
+ ]
 }

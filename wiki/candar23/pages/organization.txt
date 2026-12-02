@@ -1,0 +1,32 @@
+=====Generan co-chairs =====
+  * Jacir L. Bordim, University University of Brasilia
+  * Michihiro Koibuchi, National Institute of Informatics
+
+===== Program vice-chairs  (Track-chairs) =====
+====Track A====
+  * Akihiro Fujiwara, Kyushu Institute of Technology
+  * Susumu Matsumae, Saga University
+
+====Track B====
+  * Michihiro Koibuchi, National Institute of Informatics
+  * Eitaro Kohno, Hiroshima City University
+
+====Track C====
+  * Akihiko Kasagi, Fujitsu Ltd.
+  * Hiroyuki Sato, University of Tokyo
+
+====Track D====
+  * Toru Nakanishi, Hiroshima University
+  * Yasuyuki	Nogami, Okayama University
+
+
+
+===== Finance & Publication Chair =====
+  * Yasuaki Ito, Hiroshima University
+
+===== Local Arrangement Chair =====
+  * Daisuke Takafuji, Shunan University
+
+===== Steering co-chair =====
+  * Satoshi Fujita, Hiroshima University
+  * Koji Nakano, Hiroshima University

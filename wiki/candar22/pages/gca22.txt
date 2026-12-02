@@ -1,0 +1,131 @@
+====== GCA'22 ======
+
+** The 7th International Workshop on GPU Computing and AI **
+
+To be held in conjunction with [[start|CANDAR'22]]. 
+
+Built for massive parallelism, General Purpose computing on Graphics
+Processing Unit (GPGPU) has superseded high-performance CPU in several
+important tasks, including computer graphics, physics calculations,
+encryption/decryption and scientific computations. Also, GPGPUs have 
+been considered as a natural alternative to fulfill the computing 
+needs for Artificial Intelligence and Machine Learning applications. 
+Recent developments have shown intensive research activity in these 
+fields.
+
+The goal of this workshop is to provide a forum to discuss and
+evaluate emerging techniques, platforms and applications, capable of
+harvesting the power of current GPGPUs as well as to share new ideas 
+from the research area of Artificial Intelligence. 
+(The topic of this workshop is not only "Both GPU and AI", but also "Either GPU or AI.")
+
+The GCA workshop seeks for high-quality papers on various topics, 
+including but not limited to: 
+  * GPU computing
+     * GPU applications
+     * Computer graphics on GPUs
+     * GPU compilation
+     * GPU programming environments
+     * GPU power efficiency
+     * GPU architectures
+     * GPU theoretical computing models
+     * GPU benchmarking/measurements
+     * GPU embedded systems
+     * Multi-GPU systems
+     * GPU cluster
+     * Heterogeneous GPU platforms
+     * CPU-GPU cooperation
+     * CUDA/OpenCL/OpenACC
+     * Deep learning on GPUs
+
+  * Artificial intelligence 
+     * Artificial neural networks
+     * Big data analytics
+     * Data mining
+     * Deep learning
+     * Experts systems
+     * Fuzzy logic
+     * Machine learning
+     * Natural language processing
+     * Computer vision
+     * Reinforcement learning
+
+===== Paper format =====
+  * Regular paper: 5--7 pages
+  * Poster paper: 3--4 pages
+
+===== Organizers =====
+==== Workshop co-chairs ====
+  *  Jacir L. Bordim (University of Brasilia)
+  *  Yasuaki Ito (Hiroshima University)
+
+==== Program Committee ====
+  * Ulisses Rodrigues Afonseca (Federal Institute of Goiás-Brazil)
+  * Eduardo Adilio Pelinson Alchieri (University of Brasília)
+  * Hidetoshi Ando (University of Yamanashi)
+  * Gautam Bishnu (Kanazawa Gakuin University)
+  * Wei Der Chien (KTH Royal Institute of Technology)
+  * Lucas Rodrigues Costa (University of Brasília)
+  * Toshio Endo (Tokyo Institute of Technology)
+  * Marcos Fagundes Caetano (University of Brasília)
+  * Ken-ichi Fukui (Osaka University)
+  * Takayasu Fushimi (Tokyo University of Technology)
+  * Jing Gong (KTH Royal Institute of Technology)
+  * Kohei Hatano (Kyushu University)
+  * Tsutomu Inamoto (Ehime University)
+  * Fumihiko Ino (Osaka University)
+  * Kyeong Soo Kim (Xi'an Jiaotong-Liverpool University)
+  * Atsushi Koike (National Institute of Technology, Ichinoseki College)
+  * Kazuhiko Komatsu (Tohoku University)
+  * Takahiro  Nishigaki (Aoyama Gakuin University)
+  * Yoshiaki Okubo (Hokkaido University)
+  * Tomonobu Ozaki (Nihon University)
+  * Max Plauth (Hasso Plattner Institute, University of Potsdam)
+  * Hiroyuki Sato (The University of Tokyo)
+  * Takashi Shimokawabe (The University of Tokyo)
+  * Koichi Shirahata (FUJITSU LABORATORIES LTD.)
+  * Nobuhiko Yamaguchi (Saga University)
+  * Tetsuya Yoshida (Nara Women's University)
+
+
+
+
+
+/*
+
+==== Program Committee ====
+  * Hidetoshi Ando (University of Yamanashi)
+  * Wei Der Chien (KTH Royal Institute of Technology)
+  * Toshio Endo (Tokyo Institute of Technology)
+  * Marcos Fagundes Caetano (University of Brasília)
+  * Ken-ichi Fukui (Osaka University)
+  * Takayasu Fushimi (Tokyo University of Technology)
+  * Jing Gong (KTH Royal Institute of Technology)
+  * Kohei Hatano (Kyushu University)
+  * Tsutomu Inamoto (Ehime University)
+  * Fumihiko Ino (Osaka University)
+  * Kyeong Soo Kim (Xi'an Jiaotong-Liverpool University)
+  * Atsushi Koike (National Institute of Technology, Ichinoseki College)
+  * Kazuhiko Komatsu (Tohoku University)
+  * Marcus Vinicius  Lamar (University of Brasilia)
+  * Takahiro  Nishigaki (Aoyama Gakuin University)
+  * Yoshiaki Okubo (Hokkaido University)
+  * Tomonobu Ozaki (Nihon University)
+  * Max Plauth (Hasso Plattner Institute, University of Potsdam)
+  * Hiroyuki Sato (The University of Tokyo)
+  * Takashi Shimokawabe (The University of Tokyo)
+  * Koichi Shirahata (FUJITSU LABORATORIES LTD.)
+  * Nobuhiko Yamaguchi (Saga University)
+  * Tetsuya Yoshida (Nara Women's University)
+
+*/
+
+===== History of GCA =====
+  * [[https://is-candar.org/candar21/gca21|GCA'21, Matsue, Japan (virtual)]]
+  * [[https://is-candar.org/candar20/gca20|GCA'20, Naha, Japan (virtual)]]
+  * [[https://is-candar.org/candar19/gca19|GCA'19, Nagasaki, Japan]]
+  * [[http://is-candar.org/candar18/gca18|GCA'18, Hida-Takayama, Japan]]
+  * [[http://is-candar.org/candar17/gca17|GCA'17, Aomori, Japan]]
+  * [[http://is-candar.org/candar16/gca16|GCA'16, Hiroshima, Japan]]
+
+

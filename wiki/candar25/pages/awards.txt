@@ -1,0 +1,28 @@
+==== CANDAR Best Paper Award ====
+  * Takuto Ando, Yu Eto, Ayumu Takeuchi and Yasuhiko Nakashima, Energy-Efficient Hardware Acceleration of Whisper ASR on a CGLA
+
+==== CANDAR Outstanding Paper Award ====
+  * Hong Gao, Yasuaki Ito, Koji Nakano, Satoshi Imamura, Akihiko Kasagi and Satoki Tsuji, Fully GPU-Accelerated Full Configuration Interaction for Exact Molecular Ground-State Energy Calculation
+  * Mohamed Amine Legheraba, Nour Rachdi, Maria Potop-Butucaru and Sébastien Tixeuil, LIFT: Byzantine Resilient Hub-Sampling
+  * Souta Matsuda and Tomonobu Ozaki, Mutual Recommendation of Sake and Dishes using Contrastive Learning-based Embeddings on LLM-generated Descriptive Texts
+  * Riku Miyake, Toru Nakanishi, Teruaki Kitasuka and Zhuotao Lian, Linked-Data based Verifiable Credentials for Selective Disclosure with Efficient Verification
+
+
+==== GCA Best Paper Award ====
+  * Nishchal Acharya, Prabhat K. C., Sajan Maharjan, Prabhat Bhatta, Masafumi Koike, Masako Saito, Katsuhiko Hibino and Atsushi Ito, Acoustic Signal-Based Binary Classification for Brick Wall Inspection by Hammering Test
+
+
+==== PDAA Best Paper Award ==== 
+  * Fukuhito Ooshita, Hirotsugu Kakugawa, Sayaka Kamei and Masahiro Shibata, Crash-Tolerant Perpetual Exploration of Myopic Luminous Robots with Fewer Colors on Rings
+
+
+==== WICS Best Paper Award ====
+  * Takeshi Kawamoto, Maharage Nisansala Sevwandi Perera, Franziska Zimmer, Ryosuke Kobayashi, Mhd Irvan and Rie Shigetomi Yamaguchi, Player Authentication in Fighting Games using Controller Operation Dynamics
+
+
+==== WANC Best Paper Award ==== 
+  * Kotaro Oikawa, Zhe Sun, Takashi Michikawa, Shin Yoshizawa, Shigeho Noda, Ruggero Micheletto and Hideo Yokota, Consistent Video Compression using H.266/VVC based on Spatio-Temporal Color Gradients
+
+
+==== Best Poster Paper Award ==== 
+  * Yitong Wang and Keiichi Kaneko, Pairwise Disjoint Paths Routing in Bicubes

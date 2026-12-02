@@ -1,0 +1,34 @@
+====== CANDAR Best Paper ======
+  * 2(1 - 1/l)-factor Steiner tree approximation in O(n^{1/3}) rounds in the CONGESTED CLIQUE, Parikshit Saikia and Sushanta Karmakar
+====== CANDAR Outstanding Papers ======
+  * A Novel Color Image Representation Approach for Content-Based Image Retrieval, Cheng-Hsien Liu, Chang-Hsing Lee, Jau-Ling Shih and Chin-Chuan Han
+  * Siva -- The IPFS Search Engine, Nawras Khudhur and Satoshi Fujita
+  * Function Identification in Android Binaries with Deep Learning, Aizaz Sharif and Mohammad Nauman
+  * An Efficient MQ-based Signature in the QROM, Hiroki Furue, Dung Hoang Duong and Tsuyoshi Takagi
+
+====== Workshop Best Papers ======
+
+===== ASON Best Paper ======
+  * Cooperative Update Mechanism of Cache Update Method Based on Content Update Dynamic Queries for Named Data Networking, 	Takatoshi Miwa and Shigetomo Kimura
+
+===== CSA Best Paper =====
+  * A Pre-routing Net Wirelength Prediction Method Using an Optimized Convolutional Neural Network, Ryota Watanabe, Yuki Katshuda, Qian Zhao and Takaichi Yoshida
+
+===== GCA Best Paper =====
+  * Structured Sparse Fully-Connected Layers in the CNNs and its GPU Acceleration, Naoki Matsumura, Yasuaki Ito, Koji Nakano, Akihiko Kasagi and Tsuguchika Tabaru
+
+===== SUSCW Best Paper =====
+  * A Rapid Optimization Method For Visual Indirect SLAM Using a Subset of Feature Points, Ryosuke Kazami and Hideharu Amano
+
+===== WANC Best Paper =====
+  * A Study on Service Identification Based on Server Name Indication Analysis, Hiroaki Yamauchi, Akihiro Nakao, Masato Oguchi, Shu Yamamoto and Saneyasu Yamaguchi
+
+===== WICS Best Paper =====
+  * Detecting Input Sanitization Errors in Scala, Mohammadreza Ashouri
+
+===== Best Poster Paper =====
+  * Usable Disk Space Control Based on Hadoop Job Features, Makoto Nakagami, Jose A.B. Fortes and Saneyasu Yamaguchi
+
+====== Distinguished Service Award ======
+  * Shuichi Ichikawa, Toyohashi University of Technology
+  * Takashi Yokota, Utsunomiya University

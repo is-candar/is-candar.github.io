@@ -1,0 +1,15 @@
+====== CANDAR 2025 ======
+
+{{::yamagata.jpg?400|}}
+
+The 13th International Symposium on Computing and Networking
+
+CANDAR 2025 will be held in Yamagata, Japan, from November 25 to 28, 2025.
+
+====== Introduction ======
+
+Building on the success of past CANDAR symposiums held in various cities across Japan—Matsuyama (2013), Shizuoka (2014), Sapporo (2015), Hiroshima (2016), Aomori (2017), Takayama (2018), Nagasaki (2019), virtual events in 2020 and 2021, Himeji (2022), Matsue (2023), and Naha (2024)—CANDAR 2025 will take place in Yamagata, Japan.
+
+The CANDAR 2025 symposium aims to provide a platform for researchers and practitioners to share their latest findings and experiences in all aspects of computing and networking. Topics will range from theoretical research to practical system development, including parallel and distributed systems, algorithms, architectures, and applications. In addition to technical sessions featuring contributed papers, the symposium will offer invited presentations, poster sessions, tutorials, and workshops. We are confident that participants will gain valuable insights and fresh ideas related to computing and networking.
+
+CANDAR 2025 will be held in Yamagata, Japan, from November 25 to 28, 2025. We are delighted to announce that this year’s symposium will be an in-person event, taking place exclusively on-site. Join us for stimulating discussions, networking opportunities, and the chance to present your latest research in the beautiful setting of Yamagata, Japan. We look forward to welcoming scholars from around the world to this engaging event, where they can exchange ideas and insights in a vibrant academic atmosphere.

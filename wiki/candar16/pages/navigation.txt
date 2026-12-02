@@ -1,6 +1,6 @@
 [[start|{{ :candar-logo.png?200 |CANDAR}}]]
 
-  * [[start|Home]]
+  * [[https://is-candar.org/|Home]]
   * [[Venue]]
   * [[Schedule]]
   * [[Program]]
@@ -16,7 +16,7 @@
   * [[Committee]]
   * [[Sponsors]]
   * [[Conference Archive]]
-  * [[CANDAR'17]]
+
 
 /* CANDAR'15
 

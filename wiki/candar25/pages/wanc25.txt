@@ -1,0 +1,57 @@
+====== WANC'25 ======
+
+**16th International Workshop on Advances in Networking and Computing**
+
+To be held in conjunction with [[start|CANDAR'25]]
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in all fields of networking and computing.
+In particular, ** we expect submissions based on research done by students**.
+
+
+=====Topics of interest include, but are not limited to=====
+Algorithms, Applications, Architecture, Computer Systems, 
+Networking, Grid, Software Engineering, Intelligent Systems,
+Artificial Intelligence,
+and Information/Computer Security.
+
+
+===== Organization =====
+
+
+
+==== Workshop co-chairs ====
+  * Shuichi	Ichikawa, Toyohashi University of Technology
+  * Takashi	Yokota, Utsunomiya University
+
+
+  
+==== Program Committee====
+  * Motoki Amagasaki, Kumamoto univ.
+  * Ryusuke Egawa, Tokyo Denki University
+  * Naoki Fujieda, Aichi Institute of Technology
+  * Hiroshi Fujiwara, Shinshu University
+  * Hiroyuki Hatano, Mie University
+  * Michihiro Horie, IBM Research - Tokyo
+  * Yoshiaki Katayama, Nagoya Institute of Technology
+  * Takuma Kitamoto, Utsunomiya University
+  * Ryotaro Kobayashi, Kogakuin University
+  * Michihiro Koibuchi, National Institute of Informatics
+  * Yasuyuki Miura, Shonan Institute of Technology
+  * Yuichi Miyaji, Aichi Institute of Technology
+  * Takeshi Ohkawa, Kumamoto University
+  * Kanemitsu Ootsu, Utsunomiya University
+  * Hiroyuki Sato, National Institute of Informatics, Japan
+  * Masayuki Sato, Tohoku University
+  * Yukinori Sato, Toyohashi University of Technology
+  * Xun Shao, Toyohashi University of Technology
+  * Ryota Shioya, The University of Tokyo
+  * Keigo Takeuchi, Toyohashi University of Technology, Japan
+  * Tomoaki Tsumura, Nagoya Institute of Technology
+  * Minoru Uehara, Toyo University
+  * Tomoaki Ukezono, Kindai University
+  * Keita Ushida, Kogakuin University
+  * Thiem Van Chu, Tokyo Institute of Technology
+  * Saneyasu Yamaguchi, Kogakuin University
+  * Yoshiki Yamaguchi, University of Tsukuba
+  * Satoshi Yamane, Shimonoseki City Universsity
+

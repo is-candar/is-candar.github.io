@@ -1,0 +1,12 @@
+====== Accepted Paper List ======
+
+  * [[https://docs.google.com/spreadsheets/d/1lZUfCONqJ9M33Bo4qgvpHYHWs8jkoI7QCdf1wwz3AP4/edit?usp=sharing|Accepted Papers]]
+  * This list is updated manually, so changes to your submission may not appear immediately.
+  * Paper titles were copied from EasyChair. Even if the title is changed in the final manuscript, it will not be updated in this list. Therefore, please do not request a title update.
+  * Papers highlighted in this list were submitted incorrectly—for example, they exceeded the page limit, were submitted to the wrong site/track, or had PDF issues. These papers will not be included in the proceedings.
+
+===== No Show Policy =====
+
+It is mandatory for at least one author of each paper to register and present the work in person at the symposium venue. Remote presentations are not allowed. Papers not presented by the author(s) in person (commonly referred to as 'no-show papers') will be removed from the IEEE digital library, even if the speaker registration fee has been paid.
+
+

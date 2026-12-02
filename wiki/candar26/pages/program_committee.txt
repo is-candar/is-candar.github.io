@@ -1,0 +1,140 @@
+====== Program Committee ======
+
+==== Track A ====
+  * Chair: Sayaka Kamei, Hiroshima University
+  * Chair: Junya Nakamura, Toyohashi University of Technology
+  * Mattia D'Emidio, University of L'Aquila
+  * Stéphane Devismes, University of Picardie Jules Verne
+  * Masaru Fukushi, Yamaguchi University
+  * Qianping Gu, Simon Fraser University
+  * Jion Hirose, National Institute of Technology, Ishikawa College
+  * Teijiro Isokawa, University of Hyogo
+  * Genaro Juarez Martinez, National Polytechnic Institute
+  * Hirotsugu Kakugawa, Ryukoku University
+  * Yonghwan Kim, Nagoya Institute of Technology
+  * Naoki Kitamura, Osaka University
+  * Hironori Kiya, Osaka Metropolitan University
+  * Yamin Li, Hosei University
+  * Luca Manzoni, University of Trieste
+  * Masayuki Miyamoto, University of Tsukuba
+  * Takayuki Nagoya, Chiba Keizai University
+  * Yasuhiko Nakashima, NAIST
+  * Kazuhiko Ohno, Mie University
+  * Hirotaka Ono, Nagoya University
+  * Fukuhito Ooshita, University of Hyogo
+  * Tomonobu Ozaki, Nihon University
+  * Filippos Pantekis, Swansea University
+  * Victor Parque, Hiroshima University
+  * Ke Qiu, Brock University
+  * Gokarna Sharma, Kent State University
+  * Masahiro Shibata, Kyushu Institute of Technology
+  * Yuichi Sudo, Hosei University
+  * Daisuke Takafuji, Shunan University
+  * Keichi Takahashi, Tohoku University
+  * Norikazu Takahashi, Okayama University
+  * Hiroyuki Takizawa, Tohoku University
+  * Ryota Yasudo, Kyoto University
+
+
+==== Track B ====
+  * Chair: Eitaro Kohno, Notre Dame Seishin University
+  * Chair: Takatsugu Ono, Fukuoka University
+  * Takuya Asaka, Tokyo Metropolitan University
+  * Jacir Bordim, University of Brasília (UnB)
+  * Naoki Fujieda, Aichi Institute of Technology
+  * Junichi Funasaka, Hiroshima City University
+  * Sheikh Salman Hassan, The University of Edinburgh
+  * Takumi Honda, Fujitsu limited
+  * Junichiro Kadomoto, The Univerity of Tokyo
+  * Takahiro Katagiri, Nagoya University
+  * Gen Kitagata, Morioka University
+  * Hisashi Koga, The University of Electro-Communications
+  * Yamin Li, Hosei University
+  * Yoshifumi Manabe, Kogakuin University
+  * Pietro Manzoni, Universitat Politècnica de València
+  * Noriko Matsumoto, Kyushu Sangyo University
+  * Takaaki Miyajima, Meiji University
+  * Toshiro Nunome, Nagoya Institute of Technology
+  * Ryuichi Sakamoto, Tokyo Institute of Technology
+  * Yusuke Sakumoto, Kwansei Gakuin University
+  * Shimpei Sato, Shinshu University
+  * Chenglong Shao, Kyushu Institute of Technology
+  * Shaswot Shresthamali, Kyushu University
+  * Chisa Takano, Graduate School of Information Sciences, Hiroshima City University
+  * Junji Takemasa, Osaka University
+  * Yosuke Tanigawa, Osaka Metropolitan University
+  * Truong Thao Nguyen, National Institute of Advanced Industrial Science and Technology (AIST)
+  * Sebastien Tixeuil, Sorbonne University
+  * Yosuke Ueno, RIKEN
+  * Bai Xuefeng, Mazda
+  * Hiroshi Yamamoto, Ritsumeikan University
+  * Ryo Yamamoto, The University of Electro-Communications
+  * Taku Yamazaki, Shibaura Institute of Technology
+
+
+==== Track C ====
+  * Chair: Satoki Tsuji, Fujitsu Limited
+  * Chair: Victor Parque, Hiroshima University
+  * Hidenao Abe, Bunkyo University
+  * Adeyinka Adedigba, Kyungpook National University
+  * Miltos Alamaniotis, University of Texas at San Antonio
+  * Daison Darlan, Kyungpook National University
+  * Anany Dwivedi, AI Institute, University of Waikato
+  * Hiroyuki Fujioka, Fukuoka Institute of Technology
+  * Jorge Galvez, National Computational Infrastructure
+  * Takumi Honda, Fujitsu limited
+  * Shuichi Ichikawa, Toyohashi University of Technology
+  * Seiya Ito, National Institute of Information and Communications Technology
+  * Satoshi Iwata, FUJITSU LIMITED
+  * Naoshi Kaneko, Tokyo Denki University
+  * Ryuta Kawano, Fujitsu Limited
+  * Hisayasu Kuroda, Ehime University
+  * Gen Li, Kyushu University
+  * Satoshi Miura, Institute of Science Tokyo
+  * Takeshi Morita, Aoyama Gakuin University
+  * Yusuke Nagasaka, Fujitsu Limited
+  * Kazuaki Nakamura, Tokyo University of Science
+  * Takeshi Nanri, Kyushu University
+  * Takahiro Nishigaki, Takushoku University
+  * Kazunori Ogata, IBM Research - Tokyo
+  * Tomonobu Ozaki, Nihon University
+  * X. Yamile Sandoval-Castro, Tecnológico de Monterrey
+  * Aurea Soriano-Vargas, UTEC - Perú
+  * Noriyasu Yamamoto, Fukuoka Institute of Technology
+
+
+==== Track D ====
+  * Chair: Toru Nakanishi, Hiroshima University
+  * Chair: Yasuyuki Nogami, Okayama University
+  * Hiroaki Anada, Meiji Gakuin University
+  * Thomas Austin, San Jose State University
+  * Chen-Mou Cheng, Chang Gung University
+  * Franco Chiaraluce, Università Politecnica delle Marche
+  * Sylvain Duquesne, University Rennes 1
+  * Masayuki Fukumitsu, University of Nagasaki
+  * Masaki Hashimoto, Kagawa University
+  * Yuji Hashimoto, Tokyo Denki University
+  * Shoichi Hirose, University of Fukui
+  * Kengo Iokibe, Okayama University
+  * Hiroshi Koide, Kyushu University
+  * Yuichi Komano, Chiba Institute of Technology
+  * Kenichi Kourai, Kyushu Institute of Technology
+  * Minoru Kuribayashi, Tohoku University
+  * Yoshifumi Manabe, Kogakuin University
+  * Mamoru Mimura, National Defense Academy
+  * Takaaki Mizuki, Tohoku University
+  * Sumio Morioka, Interstellar Technologies Inc.
+  * Katsuyuki Okeya, Hitachi High-Technologies Corporation
+  * Ryuichi Sakai, Osaka Electro-Communication University
+  * Kouichi Sakurai, Kyushu University
+  * Masaya Sato, Okayama Prefectural University
+  * Hwajeong Seo, Hansung University
+  * Yoshiaki Shiraishi, Kobe University
+  * Masaaki Shirase, Future University Hakodate
+  * Kenichi Takahashi, Tottori University
+  * Taisei Takahashi, University of Tsukuba
+  * Yuya Tarutani, The University of Osaka
+  * Satoshi Uehara, The University of Kitakyushu
+  * Lihua Wang, National Institute of Information and Communications Technology (NICT)
+
+

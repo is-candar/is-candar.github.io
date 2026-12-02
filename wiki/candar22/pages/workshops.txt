@@ -1,0 +1,39 @@
+====== Workshops ======
+  * Paper format of all workshops (excluding WANC and NCSS): **5-7 pages** for **workshop regular paper** and **3-4 pages** for **workshop poster paper** using IEEE standard two-column format.
+  * Please see [[schedule|Schedule]] for the details of the submission due.
+
+===== ASON =====
+  * [[ASON22|15th International Workshop on Autonomous Self-Organizing Networks]]
+
+===== CSA =====
+  * [[CSA22|10th International Workshop on Computer Systems and Architectures]]
+
+
+===== GCA ====
+  * [[GCA22|7th International Workshop on GPU Computing and AI]]
+
+
+===== LHAM ====
+  * [[LHAM22|9th International Workshop on Large-scale HPC Application Modernization]] (Cancelled)
+
+===== PDAA =====
+  * [[PDAA22|14th International Workshop on Parallel and Distributed Algorithms and Applications]]
+
+
+=====SUSCW=====
+  * [[SUSCW22|5th Sustainable Computing Systems Workshop]]
+
+
+===== WICS ====
+  * [[WICS22| 9th International Workshop on Information and Communication Security]]
+
+===== WANC=====
+  * [[WANC22|13th International Workshop on Advances in Networking and Computing]]
+  * Paper format: **4-5 pages for Short papers** and **2-3 pages for Poster papers** using IEEE two-column format
+
+
+===== NCSS =====
+  * [[NCSS-13|13th International Workshop on Networking, Computing, Systems, and Software]]
+  * Papers will not be reviewed, and published as they are.
+  * Papers will not be published from CPS and will not be included in IEEE Xplore and CSDL.
+  * Paper format: **2-10 pages** using IEEE two-column format

@@ -1,0 +1,60 @@
+====== PDAA'24 ======
+
+**16th International Workshop on Parallel and Distributed Algorithms and Applications**
+
+To be held in conjunction with [[start|CANDAR'24]].
+
+**Bridging Theory and Practice in Parallel and Distributed Computing**
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in the field of parallel and distributed algorithms and applications.
+The workshop is meant to bridge research of theory and practice in all aspects of parallel and distributed computing.
+We are convinced that the workshop atmosphere will be conducive to open and mutually beneficial exchanges of ideas between the participants of these areas.
+
+
+===== Topics of interest include, but are not limited to =====
+=== Theory and Algorithms===
+Parallel and distributed algorithms, Parallel and distributed computing models, Hardware algorithms, Graph-theoretic concepts in parallel and distributed computing, Geometric and graph algorithms, Complexity theory in parallel and  distributed computing,  Network routing and communication algorithms, Combinatorial algorithms, Randomized and Approximation Techniques, Cellular Automata  
+
+=== Parallel and Distributed Computing ===
+DNA Computing, Membrane Computing, Quantum Computing, Internet Computing, Wireless networks and mobile computing,  Internet computing, Reconfigurable Computing, Internet Computing, Optical Computing, Natural Computing, Biologically inspired computing, Unconventional Computing
+
+=== Practical Aspects and Applications ===
+Parallel computing systems, Supercomputing, Cluster computing, Grid Computing, Parallel/distributed architectures, P-to-P networks, Performance analysis and simulation, MPI, OpenMP, Programmable logic arrays, Reconfigurable Architectures, Image Processing, Complex systems, Artificial life.
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+===== Organizers =====
+==== Workshop co-chair ====
+  * Sayaka Kamei (Hiroshima University)
+  * Junya Nakamura (Toyohashi University of Technology)
+
+==== PC members ====
+  * Stéphane Devismes (University of Picardie Jules Verne)
+  * Ryota Eguchi (Nara Institute of Science and Technology)
+  * Akihiro Fujiwara (Kyushu Institute of Technology)
+  * Masaru Fukushi (Yamaguchi University)
+  * Jion Hirose (National Institute of Technology, Ishikawa College)
+  * Teijiro Isokawa (University of Hyogo)
+  * Yasuaki Ito (Hiroshima University)
+  * Chuzo Iwamoto (Hiroshima University)
+  * Hirotsugu Kakugawa (Ryukoku University)
+  * Yonghwan Kim (Nagoya Institute of Technology)
+  * Naoki Kitamura (Osaka University)
+  * Teruaki Kitasuka (Hiroshima University)
+  * Anissa Lamani (Université de Strasbourg)
+  * Luca Manzoni (University of Trieste)
+  * Bruno Martin (Univ. Côte d'Azur)
+  * Susumu Matsumae (Saga University)
+  * Fukuhito Ooshita (Fukui University of Technology)
+  * Victor Poupet (Université Montpellier 2)
+  * Stephane Rovedakis (Laboratoire CEDRIC)
+  * Masahiro Shibata (Kyushu Institute of Technology)
+  * Yuichi Sudo (Hosei University)
+  * Yasuhiro Suzuki (Nagoya University)
+  * Yasuhiko Takenaga (The University of Electro-Communications)
+  * Giovanni Viglietta (University of Aizu)
+  * Shinichi Yamagiwa (University of Tsukuba)
+  * Ryota Yasudo (Kyoto University)
+

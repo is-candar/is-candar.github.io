@@ -1,0 +1,9 @@
+===== Sponsor =====
+
+  * 株式会社エー・ディ・ティ
+    * [[https://www.adt.co.jp/|Topページ]]
+    * [[https://www.adt.co.jp/products/semi/fp/Xilinx.html|Xilinx社製品紹介ページ]]
+{{:adt-name.png?400|}}
+
+
+  * Technically Cosponsored by IEICE Technical Committee on Computer Systems

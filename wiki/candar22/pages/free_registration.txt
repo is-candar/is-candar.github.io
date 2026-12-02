@@ -1,0 +1,6 @@
+====== CANDAR2022 Free Registration ======
+  * The symposium will be held in a hybrid format using Zoom.
+  * All information including papers/slides/Zoom channels will be posted to the CANDAR slack workspace.
+  * The registration of CANDAR'22 is free of charge if the registration is completed through the web page by November 18, 23:59 (JST): [[https://form.jotform.com/nakanok/candar22-free-registration|CANDAR2022 Free Registration]]
+  * Please fill your name/affiliation/email in the web page correctly when you register from the above link. Suspicious registration with fake information will be rejected.  
+  * After the registration, you will receive an invitation link to join the CANDAR slack workspace.

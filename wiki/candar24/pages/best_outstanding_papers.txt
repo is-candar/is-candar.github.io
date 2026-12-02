@@ -1,0 +1,30 @@
+===== CANDAR Best Paper ======
+  * GPU Acceleration of Head-Gordon-Pople Algorithm, Kanta Suzuki, Yasuaki Ito, Haruto Fujii, Nobuya Yokogawa, Satoki Tsuji, Koji Nakano and Akihiko Kasagi
+
+===== CANDAR Outstanding Papers =====
+  *  Adaptive Parallelization based on Frame-level and Tile-level Parallelisms for VVC Encoding, Karin Onouchi, Masayuki Sato, Hiroe Iwasaki, Kazuhiko Komatsu and Hiroaki Kobayashi
+  *  Serval: A Wait-free Multi-version Deterministic Concurrency Control Scheme, Haowen Li, Rina Onishi and Hideyuki Kawashima
+  *  A Hierarchical Heuristic for Clustered Steiner Trees in the Plane with Obstacles, Victor Parque
+  *  Group Signatures with Designated Traceability over Openers' Attributes from Lattices, Hiroaki Anada, Masayuki Fukumitsu and Shingo Hasegawa
+
+===== ASON Best Paper =====
+  * A Dynamic Splitting TCP Using both Packet Loss Rate and Latency, Atsuki Hara, Hiroyasu Obata and Chisa Takano
+
+===== CSA Best Paper =====
+  * Hardware Acceleration of Underwater Image Color Restoration Algorithm, Keisuke Honda, Keisuke Iwai, Takashi Matsubara and Takakazu Kurokawa
+
+===== GCA Best Paper =====
+  * Parallel GPU Computation of Nuclear Attraction Integrals in Quantum Chemistry,  Nobuya Yokogawa, Yasuaki Ito, Satoki Tsuji, Haruto Fujii, Kanta Suzuki, Koji Nakano and Akihiko Kasagi
+
+===== PDAA Best Paper =====
+  * Dynamic Screening of Two-Electron Repulsion Integrals in GPU Parallelization, Satoki Tsuji, Yasuaki Ito, Haruto Fujii, Nobuya Yokogawa, Kanta Suzuki, Koji Nakano and Akihiko Kasagi
+
+===== WICS Best Paper =====
+  * Reducing Testing Time in Penetration Test Automation by Using EPSS and Parallelization, Kosei Okumura and Ryotaro Kobayashi
+
+
+===== WANC Best Paper =====
+  * Extended VLIW Processor Based on RISC-V Compressed Instruction Set, Haruhiro Tanaka and Takahiro Sasaki
+
+===== Best Poster Paper =====
+  * Automated Model Generation for Arteriovenous Shunt Stenosis Detection Using Machine Learning Algorithms,  Kuan-Ting Liu, Jui-Chih Chang and Jeen-Shing Wang

@@ -1,0 +1,94 @@
+====== CSA'20 ======
+**8th International Workshop on Computer Systems and Architectures (CSA'20)**
+
+To be held in conjunction with [[start|CANDAR'20]].
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in the field of computer systems and architectures.
+
+===== Topics of interest include, but are not limited to =====
+  * Computer hardware: logic circuits, memory systems, I/O systems, supercomputers, FPGA, multi-core processors, computer terminals, 
+  * VLSI computers: VLSI architectures, microcomputers, memory, SoC, NoC, multiprocessors
+  * Computer systems: Next-generation computers, parallel processing systems, grid, PC clusters, distributed systems, embedded systems, autonomous system, computer communication, operation and maintenance control, storage systems, embedded systems, IoT, industrial systems, network-connected home appliances, smart home appliances
+  * System software: operating systems, databases, language processors, compilers
+  * Application software: computer graphics, CAD, production management systems, simulation
+  * Computer networks: network interfaces, communication mechanism software, cloud computing
+  * Computing techniques: edge computing, reconfigurable computing, approximate computing, machine learning, high performance computing, real-world computing, real-time processing
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+
+===== Organization =====
+==== Workshop co-chair====
+  * Michihiro	Koibuchi, National Institute of Informatics
+  * Kentaro Sano, RIKEN
+
+==== Program co-chair====
+  * Hayato Yamaki, The University of Electro-Communications
+  * Yasunori Osana, University of the Ryukyus
+
+==== Program Committee====
+  * Ryusuke	Egawa,	Tohoku University
+  * Balazs	Gerofi,	The University of Tokyo
+  * Shoichi	Hirasawa,	Tohoku University
+  * Yao	Hu,	National Institute of Informatics
+  * Yasushi	Inoguchi,	JAIST
+  * Hidetsugu	Irie,	The University of Tokyo
+  * Ryuta	Kawano,	Keio University
+  * Ryohei	Kobayashi,	University of Tsukuba
+  * Atsushi	Koshiba,	RIKEN Center for Computational Science
+  * Shinobu	Miwa,	The University of Electro-Communications
+  * Takashi	Nakada,	Nara Institute of Science and Technology
+  * Kazuichi	Oe,	FUJITSU LABORATORIES LTD.
+  * Ryuichi	Sakamoto,	The University of Tokyo
+  * Jubee	Tada,	Yamagata University
+  * Kazuya	Tanigawa,	Hiroshima City University
+  * Hiroyuki	Tomiyama,	Ritsumeikan University
+  * Miwako	Tsuji,	RIKEN AICS
+  * Tomohiro	Ueno,	RIKEN
+  * Ryota	Yasudo,	Hiroshima University
+  * Akimasa	Yoshida,	Meiji University
+
+
+/*
+==== Program Committee====
+  * Muhammad Alfian Amrizal (Tohoku University)
+  * Ritu Arora (The University of Texas at Austin)
+  * Naoki Fujieda (Aichi Institute of Technology)
+  * Keiichiro Fukazawa (Kyoto University)
+  * Masaru Fukushi (Yamaguchi University)
+  * Masahiro Goshima (Information Systems Architecture Science Research Division, National Institute of Informatics)
+  * Andreas Grapentin (Hasso Plattner Institute)
+  * Akihiro Hayashi (Rice University)
+  * Hidetsugu Irie (The University of Tokyo)
+  * Mutsumi Kimura (Ryukoku University)
+  * Ryohei Kobayashi (University of Tsukuba)
+  * Michihiro Koibuchi (National Institute of Informatics)
+  * Kazuhiko Komatsu (Tohoku University)
+  * Atsushi Kubota (Hiroshima City University)
+  * Kiyoshi Kumahata (RIKEN AICS)
+  * Seyong Lee (Oak Ridge National Laboratory)
+  * Shinobu Miwa (The University of Electro-Communications)
+  * Takashi Miyoshi (Fujitsu Laboratories Ltd.)
+  * Takashi Nakada (Nara Institute of Science and Technology)
+  * Hironori Nakajo (Tokyo University of Agriculture and Technology)
+  * Yasuhiko Nakashima (NAIST)
+  * Takeshi Nanri (Kyushu University)
+  * Hiroaki Nishi (Keio University)
+  * Kazuichi Oe (FUJITSU LABORATORIES LTD.)
+  * Shugo Ogawa (Hitachi, Ltd.)
+  * Masao Okita (Osaka University)
+  * Max Plauth (Hasso Plattner Institute)
+  * Ryuichi Sakamoto (The University of Tokyo)
+  * Yukihiro Sasagawa (Socionext Inc.)
+  * Ryota Shioya (The University of Tokyo)
+  * Reiji Suda (The University of Tokyo)
+  * Jubee Tada (Yamagata University)
+  * Daisuke Takahashi (University of Tsukuba)
+  * Hiroyuki Tomiyama (Ritsumeikan University)
+  * Tomoaki Ukezono (Fukuoka University)
+  * Vadim Voevodin (RCC MSU)
+  * Cheng Wang (University of Houston)
+  * Akimasa Yoshida (Meiji University)
+*/

@@ -1,0 +1,9 @@
+====== Zoom presentation ======
+How to proceed with the Zoom session:
+
+  * The presentation time for each talk is 5 minutes.
+  * The session chair shares the screen of the presentation PDF, and proceeds to next page (The presenter cannot operate the presentation file)
+  * When you wants to proceed to next page, please tell the chair.
+  * After each talk, we have Q-and-A time for one quick question.
+  * After all talks, we have Q-and-A time for every talk in this session.
+  * If we have time, session chairs select and ask questions posted in the Slack channel.

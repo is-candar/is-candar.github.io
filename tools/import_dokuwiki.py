@@ -28,7 +28,7 @@ def is_hidden(pid, hidden):
     for h in hidden:
         if h == pid or (h.endswith(":*") and pid.startswith(h[:-1])) or h == "*":
             return True
-    return pid.split(":")[0] in SKIP_NS and ":" in pid
+    return pid.split(":")[0] in SKIP_NS
 
 def shrink(src, dst):
     try:

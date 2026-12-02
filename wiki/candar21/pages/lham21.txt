@@ -1,0 +1,161 @@
+====== LHAM'21 ======
+
+**8th International Workshop on Large-scale HPC Application Modernization**
+
+This workshop is held as one of co-located workshops of [[start|CANDAR'21]].
+
+The code size and complexity of an HPC application inevitably increase for exploiting the system performance as well as for simulating physical phenomena more faithfully and precisely. We have to invest more time and effort in modernizing such a large-scale HPC application code whenever a new HPC system becomes available. As the complexity of HPC system architectures is also increasing today, there is a strong demand for streamlining HPC application modernization. The International Workshop on Large-scale HPC Application Modernization offers an opportunity to share practices and experiences of modernizing practical HPC application codes, and also discuss ideas and future directions for supporting the modernization.
+
+In particular, we will focus on the following topics of interest, but not limited to:
+
+  * Programming models, languages and frameworks for facilitating HPC software evolution and refactoring.
+  * Algorithms and implementation methodologies for future-generation computing systems, including manycores and accelerators (GPUs, Xeon Phi, etc).
+  * Automatic performance tuning techniques, runtime systems and domain-specific languages for hiding the complexity of underlying system architectures.
+  * Practices and experiences on porting of legacy applications and libraries.
+
+
+===== Paper format =====
+
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+
+===== Organizers =====
+
+
+====Workshop Chair====
+  *  Hiroyuki Takizawa, Tohoku University
+
+====Program Chair =====
+  * Keiichiro FUKAZAWA, Kyoto University
+
+====Program Committee==
+  *Michael	Bader,	Technical University of Munich
+  *Anthony	Danalis,		University of Tennessee
+  *Ryusuke	Egawa,		Tokyo Denki University
+  *Toshio	Endo,		Tokyo Institute of Technology
+  *Jing	Gong,		Uppsala University
+  *Akihiro	Hayashi,	Georgia Institute of Technology
+  *Shoichi	Hirasawa,		National Institute of Informatics
+  *Fumihiko	Ino,		Osaka University
+  *Kazuhiko	Komatsu,		Tohoku University
+  *Atsushi	Kubota,		Hiroshima City University
+  *Kiyoshi	Kumahata,		JAXA's Engineering & Design Innovative Center, JAXA
+  *Seyong	Lee,		Oak Ridge National Laboratory
+  *Takeshi	Nanri,		Kyushu University
+  *Satoshi	Ohshima,		Nagoya University
+  *Masao	Okita,		Osaka University
+  *Kamil	Rocki,		The University of Tokyo, JST CREST
+  *Reiji	Suda,		The University of Tokyo
+  *Daisuke	Takahashi,		University of Tsukuba
+  *Toshiya	Takami,		Oita University
+  *Vadim	Voevodin,		RCC MSU
+  *Cheng	Wang,		University of Houston
+
+
+/*
+====Program Committee==
+  * Ritu Arora, Texas Advanced Computing Center, USA
+  * Michael Bader, Technical University of Munich, Germany
+  * Carlo Bertolli, IBM, USA
+  * Sunita Chandrasekaran, University of Delaware, USA
+  * Anshu Dubey, Argonne National Laboratory, USA
+  * Ryusuke Egawa, Tohoku University, JAPAN
+  * Toshio Endo, Tokyo Institute of Technology, JAPAN
+  * Keiichiro Fukazawa, Kyoto University, JAPAN
+  * Jing Gong, KTH Royal Institute of Technology, Sweden
+  * Jose Gracia, High-Performance Computing Center Stuttgart, Germany
+  * Fumihiko Ino, Osaka University, JAPAN
+  * Kazuhiko Komatsu, Tohoku University, JAPAN
+  * Atsushi Kubota, Hiroshima City University, JAPAN
+  * Kiyoshi Kumahata, RIKEN Advanced Institute for Computational Science, JAPAN
+  * Seyong Lee, Oak Ridge National Laboratory, USA
+  * Satoshi Ohshima, Nagoya University, JAPAN
+  * Masao Okita, Osaka University, JAPAN
+  * Kamil Rocki, IBM, USA
+  * Reiji Suda, The University of Tokyo, JAPAN
+  * Daisuke Takahashi, University of Tsukuba, JAPAN
+  * Toshiya Takami, Oita University, JAPAN
+  * Pedro Valero-Lara, Barcelona Supercomputing Center, Spain
+  * Vadim Voevodin, Lomonosov Moscow State University, Russia
+
+*/
+
+/*
+====Program Committee====
+  * Muhammad Alfian Amrizal,	Tohoku University, Japan.
+  * Ritu	 Arora,	The University of Texas at Austin, USA.
+  * Anshu	Dubey,	Argonne National Laboratory, USA.
+  * Ryusuke Egawa, Tohoku University, Japan.
+  * Toshio	Endo,	Tokyo Institute of Technology, Japan.
+  * Keiichiro	Fukazawa,	Kyoto University, Japan.
+  * Jing	Gong,	KTH Royal Institute of Technology, Sweden.
+  * José	Gracia,	High-Performance Computing Center Stuttgart, Germany.
+  * Mary	Hall,	University of Utah, USA.
+  * Akihiro	Hayashi,	Rice University, USA.
+  * Shoichi	Hirasawa,	NII, Japan.
+  * Fumihiko	Ino,	Osaka University, Japan.
+  * Kazuhiko	Komatsu,	Tohoku University, Japan.
+  * Atsushi	Kubota,	Hiroshima City University, Japan.
+  * Kiyoshi	Kumahata,	RIKEN AICS, Japan.
+  * Seyong	Lee,	 Oak Ridge National Laboratory, USA.
+  * Takeshi	Nanri,	Kyushu University, Japan.
+  * Masao	Okita,	Osaka University, Japan.
+  * Reiji	Suda,	The University of Tokyo, Japan.
+  * Daisuke	Takahashi,	University of Tsukuba, Japan.
+  * Vadim	 Voevodin,	RCC MSU, Russia.
+  * Cheng	 Wang,	University of Houston, USA.
+===== Contact =====
+ E-mail: lham2018 .at. sc.cc.tohoku.ac.jp
+ (replace ".at." with "@" in the email address)
+
+/*
+
+====Workshop Chairs====
+  * Hiroyuki Takizawa (Tohoku University)
+
+====Workshop PC Chair====
+  * Fumihiko Ino (Osaka University)
+
+====Advisory Committee====
+  * Wen-mei Hwu, The University of Illinois at Urbana-Champaign
+  * Chisachi Kato, The University of Tokyo
+  * Michael Resch, The High Performance Computing Center Stuttgart, Germany
+
+
+
+==== Organizing Committee: ====
+
+  * Ryusuke Egawa, Tohoku University, Japan.
+  * Hiroyuki Takizawa, Tohoku University, Japan.
+  * Reiji Suda, The University of Tokyo, Japan.
+  * Daisuke Takahashi, University of Tsukuba, Japan.
+  * Kazuhiko Komatsu, Tohoku University, Japan.
+  * Shoichi Hirasawa, Tohoku University, Japan.
+
+
+====Program Committee====
+  * Ritu	Arora,	Texas Advanced Computing Center, University of Texas at Austin
+  * Carlo	Cavazzoni,	CINECA
+  * Anshu	Dubey,	Argonne National Laboratory
+  * Ryusuke	Egawa,	Tohoku University
+  * Toshio	Endo,	Tokyo Institute of Technology
+  * Keiichiro	Fukazawa,	Kyoto University
+  * Edgar	Gabriel,	University of Houston
+  * Jing Gong, KTH Royal Institute of Technology
+  * José	Gracia,	High-Performance Computing Center Stuttgart
+  * Mary Hall, University of Utah
+  * Akihiro	Hayashi,	Rice University
+  * Shoichi	Hirasawa,	National Institute of Informatics
+  * Kazuhiko	Komatsu,	Tohoku University
+  * Atsushi	Kubota,	Hiroshima City University
+  * Kiyoshi	Kumahata,	RIKEN Advanced Institute for Computational Science
+  * Seyong	Lee,	Oak Ridge National Laboratory
+  * Shirley	Moore,	Oak Ridge National Laboratory
+  * Takeshi	Nanri,	Kyushu University, Japan
+  * Masao	Okita,	Osaka University
+  * Reiji	Suda,	The University of Tokyo
+  * Daisuke	Takahashi,	University of Tsukuba
+  * Vadim	Voevodin,	Lomonosov Moscow State University
+  * Cheng	Wang,	Microsoft
+*/

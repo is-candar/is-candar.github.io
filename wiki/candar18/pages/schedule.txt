@@ -16,93 +16,58 @@ document.write("Current Local Time:" + dateObj.toString());
 </script>
 </html>
 
+===== Submission due =====
   * CANDAR'18 submission site opens: May 1, 2018
-  * CANDAR'18 abstract submission due: <del> July 10</del> **July 31, 2018** (extended)
-  * CANDAR'18 paper submission due: <del>July 15</del> **August 5, 2018** (extended)
-  * Workshop abstract submission due: **August 10, 2018**
-  * Workshop paper submission due:  **August 15, 2018**
+  * CANDAR'18 abstract submission due: <del> July 10</del> <del> July 31</del> **August 5, 2018** (extended, firm)
+  * CANDAR'18 paper submission due: <del>July 15</del> <del>August 5</del> **August 10, 2018** (extended, firm)
+  * CANDAR'18 paper modification due: **August 13, 2018** (firm)
+  * Workshop abstract submission due: <del>August 10</del><del> August 24</del> **August 30, 2018** (extended, firm)
+  * Workshop paper submission due:  <del>August 15</del><del> August 29</del> **September 4, 2018**(extended, firm)
+  * Workshop paper modification due: ** September 7, 2018** (firm)
   * CANDAR'18 paper notification: September 20, 2018
   * Workshop paper notification: October 1, 2018
-  * Registration open: October 1, 2018
-  * Final camera-ready paper submission due: **October 18**, 2018
-  * CANDAR/Workshop Speaker registration due: **October 18**, 2018
-  * NCSS paper submission due:  **October 18**, 2018
+  * Final camera-ready paper submission due: **October 18, 2018** (firm)
+  * NCSS paper submission due:  **October 18, 2018　** (firm)
+
+===== Registration due =====
+  * Due to the tight schedule, these registration dues are firm and final.
+  * Registration open: September 22, 2018
+  * CANDAR/Workshop Speaker registration due: **October 10, 2018** (firm)
+  * EARLY registration due (for Non-speaker, social events, and NCSS Speaker): ** Octorber 20, 2018　** (firm)
+  * LATE registration due (for Non-speaker and social events): ** November 17, 2018　** (firm)
 ====== Symposium Schedule ======
 =====November 27 (Tue) =====
-  * Venue: [[http://www.hidajibasan.com/|Hida Area Local Insustry Promotion Center]]
+  * Venue: [[http://www.hidajibasan.com/|Hida Area Local Industry Promotion Center]]
   * [[http://research.nii.ac.jp/graphgolf/|Graph Golf Session]]
   * [[http://www.ieice.org/~cpsy/|IEICE CPSY Demo-Poster Session]]
 
 =====November 28 (Wed) =====
   * Venue:[[http://www.takayama-bunka.org/newpage/kaikan/|Takayama Cultural Hall]]
   * CANDAR main symposium and workshops
-  * Reception: [[http://www.hida-hotelplaza.co.jp/english/|Hida Hotel Plaza]] (include free spa)
+  * Reception: [[http://www.hida-hotelplaza.co.jp/english/|Hida Hotel Plaza]]
+    * Table dinner
+    * {{Plaza-menu.pdf|Menu(Japanese)}}
+    * Free spa included
+{{:hida_hotel_plaza.jpg?300|}}
+{{:plaza.jpg?300|}}
 =====November 29 (Thu) =====
   * Venue:[[http://www.takayama-bunka.org/newpage/kaikan/|Takayama Cultural Hall]]
   * CANDAR main symposium and workshops
-  * Banquet: [[https://www.takayama-gh.com/|Takayama Green Hotel]] (includes free spa)
+  * Banquet: [[https://www.takayama-gh.com/|Takayama Green Hotel]]
+    * Japanese Ozen style dinner
+    * {{Green-menu.pdf|Menu(Japanese)}}
+    * Free spa included 
+{{:takayama_green_hotel.jpg?300 |}}
+
+{{:ozen.jpg?300|}}
 
 =====November 30 (Fri) =====
   * Venue:[[http://www.takayama-bunka.org/newpage/kaikan/|Takayama Cultural Hall]]
   * CANDAR main symposium and workshops
-  * Excursion: Bus tour to
+  * Excursion (afternoon): Bus tour to
     * [[http://www.togeihida.co.jp/english/index.html|Festa Forest]] （まつりの森）
     * [[https://shirakawa-go.gr.jp/|Shirakawa go]] (UNESCO World Heritage)　（世界遺産白川郷）
     * Final Destination: JR Nagoya Station
     * Note: After leaving Shirakawa go, the bus will directly go to JR Nagoya Station and will not go back to Takayama. If you need to go back to Takayama, you can take a local bus from Shirakawa go to Takayama at your own expense. Please see [[https://www.nouhibus.co.jp/english/|Nouhi bus]] ([[https://www.nouhibus.co.jp/route_bus/takayama-shirakawago-line-en/|Timetable]]) for the details of the local bus.
+    * The expected time of arrival to JR Nagoya station is **19:30-20:00PM**. However, the arrival may be delayed due to heavy traffic jam and we are not able to guarantee the arrival time. So, it is recommended to stay a hotel in Nagoya, or to buy flexible bus/train ticket if you leave Nagoya at night. 
 
-
-/*
-
-  * NCSS paper submission due: <del>October 10</del> **October 13, 2017** (firm)
-  * NCSS speaker registration due: October 15, 2017
-  * Early-bird registration (Symposium/Social events) due: October 15, 2017
-  * On-line (Advance) registration (Symposium/Social events) due: **November 10, 2017**
-
- * Early-bird registration (Symposium/Social events) due: October 20, 2017
-  * On-line registration (Symposium/Social events) due: November 10, 2017
-
-===== Symposium Schedule =====
-  * Please see [[Program]]
-*/
-/*
-====== Symposium Schedule ======
-=====November 19 (SUN) =====
-  * IEICE CPSY Demo-Poster Session
-    * English: [[https://www.ieice.org/ken/form/index.php?tgs_regid=abc0ab3ca7ea3cbec984a7d0d7e9c12990c6957707787769baf14603bd54c671&tgid=IEICE-CPSY&lang=eng|Registration]](Due:Sept. 18, extended)
-    * Japanese: [[https://www.ieice.org/ken/form/index.php?tgs_regid=abc0ab3ca7ea3cbec984a7d0d7e9c12990c6957707787769baf14603bd54c671&tgid=IEICE-CPSY|Registration]](Due:Sept. 18, extended)
-=====November 20 (MON) =====
-  * CANDAR Technical Program
-  * Reception
-
-=====November 21 (TUE) =====
-  * CANDAR Technical Program
-  * Banquet
-
-=====November 22 (WED) =====
-  * CANDAR Technical Program
-  * Farewell Party
-
-
-
-====== Social Events ======
-
-===== Reception =====
-  * Stand-up dinner party at [[http://www.kokusai-hotel.co.jp/|Aomori Kokusai Hotel]].
-
-===== Banquet (November 21)=====
-Banquet includes:
-  * Bus tour to [[http://www.asamushi.com/|Asamushi Hot Spring Resort]].
-  * Bus will leave the conference venue around 16PM.
-  * Entrance to a large public bath in the top floor of Japenase Resort Hotel ([[https://en.wikipedia.org/wiki/Ryokan_(inn)|Ryokan]]) [[http://www.kaisenkaku.com/en/|Kaisen Kaku]].
-  * Japenese Ozen Style Dinner at [[http://www.kaisenkaku.com/en/|Kaisen Kaku]].
-
-
-{{:hotspring1.jpg?200|}}
-{{:ozen1.jpg?200|}}
-{{:ozen2.jpg?200|}}
-
-===== Farewell party (November 22)=====
-  * Dinner at [[http://www.hanaf.sakura.ne.jp/|Dining Cafe Hanafu]]
-
-*/

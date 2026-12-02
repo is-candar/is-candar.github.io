@@ -1,0 +1,7 @@
+====== CANDAR 2024 ======
+
+{{::okinawa.jpg?300|}}
+
+The 12th International Symposium on Computing and Networking
+
+CANDAR 2024 will be held in Okinawa, Japan, from November 26 to 29, 2024.

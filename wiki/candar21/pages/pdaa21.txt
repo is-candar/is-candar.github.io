@@ -1,0 +1,154 @@
+====== PDAA'21 ======
+
+**13th International Workshop on Parallel and Distributed Algorithms and Applications**
+
+To be held in conjunction with [[start|CANDAR'21]].
+
+**Bridging Theory and Practice in Parallel and Distributed Computing**
+
+The main goal of this workshop is to provide a timely forum for the exchange and dissemination of new ideas, techniques and research in the field of parallel and distributed algorithms and applications.
+The workshop is meant to bridge research of theory and practice in all aspects of parallel and distributed computing.
+We are convinced that the workshop atmosphere will be conducive to open and mutually beneficial exchanges of ideas between the participants of these areas.
+
+
+===== Topics of interest include, but are not limited to =====
+=== Theory and Algorithms===
+Parallel and distributed algorithms, Parallel and distributed computing models, Hardware algorithms, Graph-theoretic concepts in parallel and distributed computing, Geometric and graph algorithms, Complexity theory in parallel and  distributed computing,  Network routing and communication algorithms, Combinatorial algorithms, Randomized and ApproximationTechniques, Cellular Automata  
+
+=== Parallel and Distributed Computing ===
+DNA Computing, Membrane Computing, Quantum Computing, Internet Computing, Wireless networks and mobile computing,  Internet computing, Reconfigurable Computing, Internet Computing, Optical Computing, Natural Computing, Biologically inspired computing, Unconventional Computing
+
+=== Practical Aspects and Applications ===
+Parallel computing systems, Supercomputing, Cluster computing, Grid Computing, Parallel/distributed architectures, P-to-P networks, Performance analysis and simulation, MPI, OpenMP, Programmable logic arrays, Reconfigurable Architectures, Image Processing, Complex systems, Artificial life.
+
+===== Paper format =====
+  * Regular paper: 5-7 pages
+  * Poster paper: 3-4 pages
+
+===== Organizers =====
+==== Workshop co-chair ====
+  * Sayaka Kamei (Hiroshima University)
+  * Fukuhito Ooshita (NAIST)
+
+==== Program Committee ====
+  * Stéphane	Devismes,	VERIMAG UMR 5104
+  * Swan	Dubois,	Sorbonne Université & Inria
+  * Akihiro	Fujiwara,	Kyushu Institute of Technology
+  * Masaru	Fukushi,	Yamaguchi University
+  * Teijiro	Isokawa,	University of Hyogo
+  * Yasuaki	Ito,	Hiroshima University
+  * Chuzo	Iwamoto,	Hiroshima University
+  * Hirotsugu	Kakugawa,	Ryukoku University
+  * Ryota	Kawashima,	Nagoya Institute of Technology
+  * Yonghwan	Kim,	Nagoya Institute of Technology
+  * Teruaki	Kitasuka,	Hiroshima University
+  * Anissa	Lamani,	Université de Strasbourg
+  * Luca	Manzoni,	University of Trieste
+  * Bruno	Martin,	Univ. Côte d'Azur
+  * Susumu	Matsumae,	Saga University
+  * Junya	Nakamura,	Toyohashi University of Technology
+  * Victor	Poupet,	Université Montpellier 2
+  * Stephane	Rovedakis,	Laboratoire CEDRIC
+  * Masahiro	Shibata,	Kyushu Institute of Technology
+  * Yuichi	Sudo,	Osaka University
+  * Yasuhiro	Suzuki,	Nagoya University
+  * Yasuhiko	Takenaga,	The University of Electro-Communications
+  * Jerry	Trahan,	Louisiana State University, Baton Rouge
+  * Giovanni	Viglietta,	JAIST
+  * Shinichi	Yamagiwa,	University of Tsukuba
+
+/*
+==== Program Committee ====
+  * Stéphane	Devismes,	VERIMAG UMR 5104
+  * Noriyuki	Fujimoto,	Osaka Prefecture University
+  * Akihiro	Fujiwara,	Kyushu Institute of Technology
+  * Yan	Gu,	University of California, Riverside
+  * Teijiro	Isokawa,	University of Hyogo
+  * Yasuaki	Ito,	Hiroshima University
+  * Chuzo	Iwamoto,	Hiroshima University
+  * Genaro	Juarez, Martinez	University of the West of England
+  * Hirotsugu	Kakugawa,	Ryukoku University
+  * Yonghwan	Kim,	Nagoya Institute of Technology
+  * Teruaki	Kitasuka,	Hiroshima University
+  * Anissa	Lamani,	EISTI
+  * Luca	Manzoni,	Dipartimento di Matematica e Geoscienze, Università degli Studi di Trieste
+  * Bruno	Martin,	Univ. Nice-Sophia Antipolis
+  * Susumu	Matsumae,	Saga University
+  * Takayuki	Nagoya,	Department of Information Systems, Tottori University of Environmental Studies
+  * Junya	Nakamura,	Toyohashi University of Technology
+  * Victor	Poupet,	Université Montpellier 2
+  * Stephane	Rovedakis,	Laboratoire CEDRIC
+  * Masahiro	Shibata,	Kyushu Institute of Technology
+  * Yuichi	Sudo,	Osaka University
+  * Yasuhiro	Suzuki,	Nagoya University
+  * Yasuhiko	Takenaga,	The University of Electro-Communications
+  * Jerry	Trahan,	Louisiana State University, Baton Rouge
+  * Giovanni	Viglietta,	JAIST
+  * Shinichi	Yamagiwa,	University of Tsukuba
+
+*/
+
+/*
+===== Submission Instruction =====
+Please see [[workshop_submission|Workshop Paper Submission Instruction]].
+
+
+===== Publication =====
+The conference and workshop proceedings will be published by **[[http://www.computer.org/portal/web/cscps/home|Conference Publishing Service]]** and submitted to **IEEE Xplore** and **CSDL digital libraries**.
+Also they are submitted for indexing through INSPEC, EI (Compendex), Thomson ISI, and other indexing services.
+
+{{:ieeecps.jpg?|http://www.computer.org/portal/web/cscps/home}}
+
+
+
+===== Special Issue =====
+We plan to publish extended versions of selected papers from CANDAR main conference and workshops. Please see [[special_issue|Special Issue]] for the details.
+
+
+
+===== Important dates =====
+Please see [[schedule|Schedule]] for the workshop abstract submission due and the workshop paper submission due.
+
+===== Organizers =====
+==== Workshop co-chair ====
+  * Sayaka Kamei (Hiroshima University)
+  * Fukuhito Ooshita (NAIST)
+
+
+/*
+
+==== Program Committee ====
+  * Antoine Bossard (Kanagawa University)
+  * Stephane Devismes (VERIMAG UMR 5104)
+  * Martti Forsell (VTT)
+  * Noriyuki Fujimoto (Osaka Prefecture University)
+  * Akihiro Fujiwara (Kyushu Institute of Technology)
+  * Yan Gu (Carnegie Mellon University)
+  * Teijiro Isokawa (University of Hyogo)
+  * Yasuaki Ito (Hiroshima University)
+  * Chuzo Iwamoto (Hiroshima University)
+  * Genaro Juarez Martinez (University of the West of England)
+  * Hirotsugu Kakugawa (Ryukoku University)
+  * Akane Kawaharada (Kyoto Univerisity of Education)
+  * Yonghwan Kim (Nagoya Institute of Technology)
+  * Teruaki Kitasuka (Hiroshima University)
+  * Jia Lee (Chongqing University)
+  * Luca Manzoni (Dipartimento di Informatica, Sistemistica e Comunicazione. Universit? degli Studi di Milano-Bicocca)
+  * Bruno Martin (Univ. Nice-Sophia Antipolis)
+  * Susumu Matsumae (Saga University)
+  * Takayuki Nagoya (Department of Information Systems, Tottori University of Environmental Studies)
+  * Junya Nakamura (Toyohashi University of Technology)
+  * Takao Namiki (Hokkaido University)
+  * Victor Poupet (Universit? Montpellier 2)
+  * Stephane Rovedakis (Laboratoire CEDRIC)
+  * Gregory Schwartzman (NII)
+  * Masahiro Shibata (Kyushu Institute of Technology)
+  * Yuichi Sudo (Osaka University)
+  * Yasuhiro Suzuki (Nagoya University)
+  * Yasuhiko Takenaga (The University of Electro-Communications)
+  * Jerry Trahan (Louisiana State University, Baton Rouge)
+  * Giovanni Viglietta (University of Ottawa)
+  * Shinichi Yamagiwa (University of Tsukuba)
+  * Jiangtao Yin (University of Massachusetts Amherst)
+  * Jean-Baptiste Yunes (Universite Paris 7 - Denis Diderot)
+*/

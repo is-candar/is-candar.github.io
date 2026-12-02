@@ -3,11 +3,21 @@
 =====Gold Sponsor =====
   * [[http://www.hiroshima-u.ac.jp/|Hiroshima University]] (Support of 350,000JPY by Program for Promoting the Enhancement of Research Universities)
 
-{{:hiroshima-u-logo.png?direct&100|Hiroshima University}}
+{{:hiroshima-u-logo.png?direct&70|Hiroshima University}}
 
+=====Silver Sponsor =====
+  * Fujitsu Ltd.
+  * 株式会社エー・ディ・ティ
+{{:symbol_mark_rgb_red.gif?direct&250|}}
+{{:adt-name.png?direct&350|}} 
+=====Sponsor =====
+  * [[https://about.yahoo.co.jp/hr/|ヤフー株式会社]]
+
+[[https://about.yahoo.co.jp/hr/|{{::yahoo_japan_logo.png?direct&250|}}]]
 =====Technical Cosponsor ======
   * [[http://www.ieice.org/iss/cpsy/jpn/|IEICE Technical Committee on Computer Systems]]
   * [[http://sigarc.ipsj.or.jp/|IPSJ Special Interest Group on System Architecture]]
+  * [[https://iss-j.org|Information Science Society of Japan]]
 
 /*
   * [[https://sigpro.ipsj.or.jp/|IPSJ Special Interest Group on Programming]]

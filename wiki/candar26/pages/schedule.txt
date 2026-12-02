@@ -1,0 +1,17 @@
+====== Important Dates ======
+All deadlines are in [[http://www.worldtimeserver.com/current_time_in_UTC.aspx|UTC]] and submissions and registrations must be completed by 23:59 PM UTC.
+
+  * CANDAR abstract submission due: <del>July 20</del>, August 3, 2026 (closed)
+  * CANDAR paper (PDF) submission due: <del>July 25</del>, August 8, 2026 (closed)
+  * Workshop abstract submission due: <del>August 5</del>, <del>August 15</del>, August 25, 2026 (closed)
+  * Workshop paper (PDF) submission due: <del>August 10</del>, <del>August 20</del>, <del>August 30</del>, August 31, 2026 (closed)
+  * CANDAR paper notification: September 20, 2026
+  * Workshop paper notification: September 25, 2026
+  * Registration site open: October 1, 2026
+  * NCSS abstract submission due: October 15, 2026
+  * Final camera-ready paper due: October 15, 2026
+  * Speaker registration/payment due: October 15, 2026
+  * Reception/Banquet (Early-bird) registration/payment due: October 30, 2026
+  * NCSS PDF submission due: November 10, 2026
+  * Non-speaker registration/payment due: November 15, 2026
+  * Reception/Banquet (Late) registration/payment due: November 15, 2026

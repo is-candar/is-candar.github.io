@@ -1,0 +1,35 @@
+===== General Chairs =====
+  * Jacir L. Bordim, University of Brasilia
+  * Michihiro Koibuchi, National Institute of Informatics
+
+
+===== Program Chair =====
+  * Victor Parque, Hiroshima University
+
+
+===== Program vice-chairs  (Track-chairs) =====
+
+
+
+====Track A====
+  * Sayaka Kamei, Hiroshima University
+  * Junya Nakamura, Toyohashi University of Technology
+
+====Track B====
+  * Eitaro Kohno, Norte Dame Seishin University
+  * Takatsugu Ono, Kyushu University
+
+====Track C====
+  * Akihiko Kasagi, Fujitsu Ltd.
+  *  Hiroyuki Sato, National Institute of Informatics
+====Track D====
+  * Toru Nakanishi, Hiroshima University
+  * Yasuyuki Nogami, Okayama University
+
+=====Finance & Publication Chair =====
+  * Yasuaki Ito, Hiroshima University
+=====Local Arrangement Chair=====
+  * Daisuke Takafuji, Shunan University
+=====Steering co-chair=====
+  * Satoshi Fujita, Hiroshima University
+  * Koji Nakano, Hiroshima University

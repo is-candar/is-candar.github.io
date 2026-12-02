@@ -1,0 +1,22 @@
+
+
+======Special Session on Multi-access Edge Computing======
+
+===== Program=====
+  * November 25 (Wednesday): Zoom A
+  * [[https://candar2020.slack.com/archives/C01F962PB3J|Slack #ss-mec]]
+  * 13:00-13:20 Introduction: The challenge to MEC,   	Hideharu Amano (Keio Univ.)
+  * 13:20-14:00 The structure of 5G Base Station,	Minatake Kashio (Fomalhaut Techno Solutions)
+  * 14:00-14:25 What can MEC do and What its infrastructures need?, Tomohiro Kudoh (Univ. of Tokyo)
+  * Break
+  * 14:40-15:20 Multi-access Edge Computing for Smart Community Data Services, Hiroaki Nishi (Keio Univ.)
+  * 15:20-15:50 Introducing ROS to MEC, Takashi Ohkawa (Tokai Univ.)
+
+
+/*
+  * 13:00-13:20　Introduction: the challenge to MEC  H.Amano, Keio Univ.
+  * 13:20-14:00 The structure of 5G Base Station, Minatake Kashio, Fomalhaut Techno Solutions
+  * 14:00-14:40 What can MEC do and What its infrastructures need?  Tomohiro Kudoh, Univ. of Tokyo
+  *14:50-15:20 Project topic 1: Application
+  * 15:20-15:50 Project topic 2: ROS
+*/
