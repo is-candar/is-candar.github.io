@@ -72,6 +72,11 @@
     *  Concurrency and Computation Special Issue, [[https://onlinelibrary.wiley.com/toc/15320634/2023/35/11|Volume35, Issue11, September 2023]]
 
 
+===== 2019 miniCANDAR (Tokyo) =====
+  * June 4, 2019, Campus Innovation Center Tokyo, Tamachi, Tokyo, Japan
+  * [[http://is-candar.org/mini/|miniCANDAR'19 Web Page]] (First mini Symposium on Computing and Networking, with the 9th NCSS workshop)
+  * miniCANDAR'20 (May 29, 2020, Tokyo) was cancelled due to coronavirus concerns.
+
 =====2018 (Hida Takayama) =====
   * November 27-30, 2018, Hida Area Local Industry Promotion Center (Nov. 27), Takayama Cultural Hall (Nov. 28-30), Hida Takayama, Japan
   * [[http://is-candar.org/candar18/|CANDAR'18 Web Page]]

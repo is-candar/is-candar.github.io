@@ -1,0 +1,28 @@
+====== Program(tentative) ======
+The program is subject to change.
+In particular, time slots will be adjusted.
+
+  * June 4, 2019
+  * 9:30-11:30 Workshop on In Nonvolatile-memory Distributed Approximate Computing
+  * 11:30-12:30 Lunch (On your own)
+  * 12:30-15:00 Workshop on Accelerator Cloud Computing
+  * 12:30-15:00 NCSS Oral Session
+    * An asynchronous P system with branch and bound for solving Hamiltonian cycle problem, Akihiro Fujiwara, Kotaro Umetsu and Fumiya Nozato
+    * Analysis of Supermarket Customer Behavior by Using RFM and Huff's Gravity Model, Yepeng Cheng and Yasuhiko Morimoto
+    * Disk I/O Control Mechanism for Online and Batch Processing,Masanori Tanabe, Yoshinari Nomura, Kazutoshi Yokoyama, Takashi Nagao and Hiedo Taniguchi
+    * Rule Generation for Signature Based Detection Systems of Cyber Attacks in IoT Environments,	Yan Naung Soe, Yaokai Feng, Paulus Insap Santosa, Rudy Hartanto and Kouichi Sakurai
+    *  Siva - The IPFS Search Engine, Nawras Khudhur and Satoshi Fujita
+    * A Framework of Moving Target Defenses for the Internet of Things, Wai Kyi Kyi Oo and Hiroshi Koide
+  * 15:00-15:05 Break
+  * 15:05-15:55 NCSS Poster Session
+    * Iterative Inference Technique for Image-to-image Translation of Tile Art Image Generation,Naoki Matsumura, Yasuaki Ito and Koji Nakano
+    * An Efficient Convolutional Neural Network Computation using AVX-512 Instructions,  Hiroki Kataoka, Koji Nakano and Yasuaki Ito
+    * A GPU Implementation of Non-photorealistic Stained Glass Image Generation using Voronoi Diagrams, Hironobu Kobayashi, Yasuaki Ito and Koji Nakano
+    * A strawberry optimization algorithm for the multi-objective knapsack problem, Yamato Mizobe and Akihiro Fujiwara
+    * Design and Implementation of Circuit Switched Scheduling in Flow-in-Cloud Systems,Yao Hu and Michihiro Koibuchi
+    * A Two-Opt Collective-Communication Method for Low-Latency Random Network Topologies, Ke Cui and Michihiro Koibuchi
+    * Accelerating GPU implementation of All Pairs Shortest Path Algorithm, Daisuke Takafuji, Koji Nakano and Yasuaki Ito
+  * 15:55-16:00 Break
+  * 16:00-16:45 Keynote Talk1: Acceleration Techniques of Distributed Deep Learning, Akihiko Kasagi (Fujitsu Laboratories Ltd.)
+  * 16:45-17:30 Keynote Talk2: Graph-theoretic Perspective on Network Topology for Supercomputers, Ryota Yasudo (Hirohsima University)
+  * 18:00-      Yakatabune Banquet

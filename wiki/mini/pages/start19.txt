@@ -1,0 +1,63 @@
+{{:odaiba.jpg?400|}}
+
+[[startj19|日本語版はこちら]]
+
+====== First mini Symposium on Computing and Networking ======
+
+miniCANDAR 2019 held in Tamachi, **Tokyo**, Japan, **June 4, 2019**.
+
+miniCANDAR symposium is a one-day symposium, which will be held in downtown Tokyo.
+The program of the miniCANDAR symposium will includes
+  * [[NCSS9|The 9th NCSS workshop]],
+  * Keynote Talks,
+  * Invited workshops:
+    * Workshop on In Nonvolatile-memory Distributed Approximate Computing
+    * Workshop on Accelerator Cloud Computing
+  * Yakatabune Banquet.
+
+Prospective authors are invited to submit papers to [[NCSS9|the 9th NCSS workshop]],
+a non-refereed workshop.
+
+
+===== Venue =====
+  * [[http://www.cictokyo.jp/index.html|Campus Innovation Center Tokyo]], Tamachi, Tokyo, Japan
+  * [[https://goo.gl/maps/2bA94guDxMH2|Google Map]]
+
+===== Program =====
+  * Final program is [[program19|here]].
+
+===== Registration =====
+  * **NCSS-9 workshop speaker registration fee: 5,000 JPY**
+  * Exactly one poster speaker registration payment is necessary for each NCSS paper. 
+  * The registration fee must be paid by Credit Card though PayPal by May 12. We do not accept bank transfer payment.
+  * **On-line non-speaker registration**: **free** if registered on-line by May 29.
+  * **On-site non-speaker registration**: **1,000JPY** if on-site registration is not completed by May 29. 
+  * **We are NOT able to support for acquisition of Japanese VISA** to attend miniCANDAR/NCSS9.
+  * NCSS9 paper authors (including non-speaker authors who do not pay 5,000JPY) will be offered a 5,000 JPY discount for registration of [[https://is-candar.org/|CANDAR 2019]] symposium held in Nagasaki, Japan, November 26-29, 2019.
+
+===== Yakatabune Banquet =====
+We are planning [[https://en.wikipedia.org/wiki/Yakatabune|Yakatabune]] banquet in the evening after the Symposium.
+  * You can see [[https://www.ebiyamaru.com/english.php|EBIYA]] for the details of Yakatabune. (Please ignore the reservation information in [[https://www.ebiyamaru.com/english.php|EBIYA]]. We have already reserved a Yakatabune boat for banquet.)
+  * Japanese traditional foods such as sasimi and tempura will be served. We are very sorry that we are not able to serve special meals for vegetarian and vegan. 
+  * You need to buy Yakatabune banquet ticket by credit card through PayPal in advance. The payment site will open in April. The ticket price will be 5,500JPY for early bird, and 6,500JPY for late payment.
+  * **Due to the capacity of Yakatabune boat, we can accept up to 40 people and the ticket may be sold out before the payment due**. So it is recommended to purchase Yakatabune banquet ticket as soon as you decide to participate.
+  * Boat departure time is not yet decided. It will be no later than 19:00PM, and the cruise time will be two and a half hours.
+
+===== Important Dates =====
+  * All dates are in UTC and submission must be done by 23:59PM in UTC.
+  * NCSS-9 Abstract registration due: <del>May 6</del> May 12, 2019 (extended, firm)
+  * NCSS-9 Speaker registration payment due: <del>May 6</del> May 12, 2019 (extended, firm)
+  * NCSS-9 Paper submission due: <del>May 13</del> May 19, 2019 (extended, firm)
+  * Yakatabune Banquet Early Bird due: <del>May 13</del>, May 19, 2019
+  * Yakatabune Banquet Late due: May 26, 2019
+  * On-line free registration due: May 29, 2019
+  * miniCANDAR Symposium: June 4, 2019.
+
+===== Inquiry =====
+Please do not hesitate to write to organizer19@is-candar.org 
+
+
+===== Videos =====
+  * These Videos introduce typical Yakatabune Boat Cruise. There are many Yakatabune Boat Cruise companies in Tokyo Bay area.
+{{youtube>b7azoPLEU4g?small}}
+{{youtube>IDgaExZm3w4?small}}

@@ -31,6 +31,7 @@ class Year:
         self.title = meta["title"]
         self.nav_bg = meta.get("nav_bg")
         self.full_name = meta.get("full_name") or CFG["full_name"]
+        self.start = meta.get("start", "start")  # DokuWiki $conf['start']: the page served at the prefix
         self.pages = {}
         for f in sorted((d / "pages").rglob("*.txt")):
             pid = ":".join(f.relative_to(d / "pages").with_suffix("").parts)
@@ -50,7 +51,7 @@ class Year:
     def page_url(self, pid):
         if pid not in self.pages:
             return None
-        if pid == "start":
+        if pid == self.start:
             return self.prefix
         return self.prefix + "/".join(urllib.parse.quote(p) for p in pid.split(":")) + "/"
 

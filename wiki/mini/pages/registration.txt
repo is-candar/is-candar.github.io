@@ -1,0 +1,47 @@
+[[https://is-candar.org/mini/registrationj|日本語版はこちら]]
+
+/*
+
+===== mini CANDAR Registration =====
+  * [[https://form.jotform.me/nakanok/minicandar19-free-registratoin|miniCANDAR19 Free Registration]]
+  * If you register on-line by May 29, registration to attend miniCANDAR19 is free of charge.
+  * On site registration fee is 1,000 JPY.
+
+*/
+===== NCSS-11 Speaker registration =====
+  * [[https://form.jotform.com/nakanok/ncss-11-speaker-registration|NCSS-9 Paper Speaker Registration]] (PayPal Payment Page)
+  * One NCSS-11 Speaker Registration is necessary for each paper.
+  * Speaker Registration fee is 5,000JPY per paper.
+
+/*
+  * If the co-author (non-speaker) attends miniCANDAR, please register through [[https://form.jotform.me/nakanok/minicandar19-free-registratoin|miniCANDAR19 Free Registration]].
+*/
+
+===== Yakatabune Banquet Ticket =====
+  *  [[https://form.jotform.com/nakanok/minicandar20-banquet-ticket|Yakatabune Banquet Ticket]]  (PayPal Payment Page)
+  * You must purchage Yakatabune Banquet Ticket in Advance to attend it.
+  * Ticket Price: 5,500JPY(Early Bird) and 6,500JPY (Late) per person
+
+/*
+===== Papers =====
+  * Speaker Name is filled if speaker registration fee is paid.
+  * The number of pages is filled if the PDF of the paper is uploaded.
+  * This list is updated manually. As of May 16, 8:00AM JST
+
+^  No.  ^  Title  ^  Oral/Poster  ^  Speaker Registration  ^  Pages  ^ 
+|  1  |Iterative Inference Technique for Image-to-image Translation of Tile Art Image Generation|  Poster  |  Matsumura  |  |
+|  3  |An Efficient Convolutional Neural Network Computation using AVX-512 Instructions|  Poster  |  Kataoka  |  |
+|  4  |A GPU Implementation of Non-photorealistic Stained Glass Image Generation using Voronoi Diagrams|  Poster  |  Kobayashi  |  |
+|  5  |A strawberry optimization algorithm for the multi-objective knapsack problem|  Poster  | |  4  |
+|  6  |An asynchronous P system with branch and bound for solving Hamiltonian cycle problem|  Oral  |  |  7  |
+|  7  |Analysis of Supermarket Customer Behavior by Using RFM and Huff's Gravity Model|  Oral  |  Cheng  |  |
+|  8  |Design and Implementation of Circuit Switched Scheduling in Flow-in-Cloud Systems|  Poster  |  Hu  |  6  |
+|  9  |Disk I/O Control Mechanism for Online and Batch Processing|  Oral  |  Tanabe  |  6  |
+|  10  |Improving efficiency of a Web-based distributed evolutionary computing system|  Poster  |  |  |
+|  11  |Rule Generation for Signature Based Detection Systems of Cyber Attacks in IoT Environments|  Oral  |  Soe  |  5  |
+|  12  |Siva - The IPFS Search Engine|  Oral  |  Khudhur  |  6  |
+|  13  |A Framework of Moving Target Defenses for the Internet of Things|  Oral  |  Oo  |  |
+|  14  |Applying Game Theory to WSD Based on Gloss-augmentation Approach|  Poster  |  |  |
+|  15  |A Two-Opt Collective-Communication Method for Low-Latency Random Network Topologies|  Poster  |  Cui  |  |
+|  16  |Accelerating GPU implementation of All Pairs Shortest Path Algorithm|  Poster  |  Takafuji  |  |
+*/

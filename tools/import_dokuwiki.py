@@ -6,8 +6,9 @@ Copies only what is publicly visible:
   - conf title -> wiki/<path>/site.json
 Never copies conf/users.auth.php or anything else from conf/.
 
-usage: python -I tools/import_dokuwiki.py <extracted dokuwiki dir> <public path, e.g. candar17> [page ids to keep, comma separated]
+usage: python -I tools/import_dokuwiki.py <extracted dokuwiki dir> <public path, e.g. candar17> [page ids to keep, comma separated] [--ignore-acl]
   e.g. ... candar26 photo   keeps the photo page (a link to an external photo share) of the current year
+  --ignore-acl: publish although the ACL hides the wiki (only when the owner decided so; used for mini)
 """
 import json, re, shutil, sys, urllib.parse
 from pathlib import Path
@@ -49,14 +50,17 @@ def shrink(src, dst):
     shutil.copy2(src, dst)
     return False
 
-def main(src, path, keep=""):
+def main(src, path, keep="", ignore_acl=False):
     keep = tuple(k for k in keep.split(",") if k)
     src = Path(src); out = Path(__file__).resolve().parent.parent / "wiki" / path
     if out.exists():
         shutil.rmtree(out)
-    hidden = acl_hidden(src / "conf")
+    hidden = [] if ignore_acl else acl_hidden(src / "conf")
     title = path
-    m = re.search(r"\$conf\['title'\]\s*=\s*'((?:[^'\\]|\\.)*)'", (src / "conf/local.php").read_text(encoding="utf-8", errors="replace"))
+    local = (src / "conf/local.php").read_text(encoding="utf-8", errors="replace")
+    ms = re.search(r"\$conf\['start'\]\s*=\s*'([^']*)'", local)
+    start = ms.group(1) if ms else "start"
+    m = re.search(r"\$conf\['title'\]\s*=\s*'((?:[^'\\]|\\.)*)'", local)
     if m:
         title = m.group(1).replace("\\'", "'")
     nav_bg = None  # the menu colour changed every year: body background in the typo template
@@ -89,8 +93,9 @@ def main(src, path, keep=""):
         else:
             shutil.copy2(f, dst)
         nm += 1
-    (out / "site.json").write_text(json.dumps({"title": title, "nav_bg": nav_bg, "hidden_acl": hidden, "kept": list(keep)}, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / "site.json").write_text(json.dumps({"title": title, "start": start, "nav_bg": nav_bg, "hidden_acl": hidden, "kept": list(keep)}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{path}: title={title!r} pages={n} (skipped {skipped}) media={nm} (shrunk {shrunk})")
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    args = [a for a in sys.argv[1:] if a != "--ignore-acl"]
+    main(*args[:3], ignore_acl="--ignore-acl" in sys.argv[1:])

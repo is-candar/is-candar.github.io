@@ -1,0 +1,13 @@
+====== History ======
+
+===== 2nd miniCANDAR =====
+  * Tokyo, Tamachi, May 29, 2020
+  * [[start20|English]]
+
+/*
+  * [[startj20|Japanese]]
+*/
+===== 1st miniCANDAR =====
+  * Tokyo, Tamachi, June 4, 2019
+  * [[start19|English]]
+  * [[startj19|Japanese]]

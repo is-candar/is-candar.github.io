@@ -1,0 +1,16 @@
+[[NCSS9|English Version]]
+
+====== 第九回国際NCSSワークショップ======
+The 9th International Workshop on Networking, Computing, Systems, and Software (NCSS-9) 
+
+NCSSワークショップは，無査読のワークショップで，国際会議CANDAR併設ワークショップとして過去８回開催してきました．今回，初めて開催するminiCANDARシンポジウムのワークショップとして，東京田町で６月４日に開催します．発表は国際会議CANDARのカバーする，Networking, Computing, Systems, Softwareの幅広い分野，例えば，
+
+  - Algorithms and Applications
+  - Architecture and Computer System
+  - Networking and Grid,
+  - AI and Software Engineering
+  - Information and Communication Security
+
+の分野の論文を募集します．論文の本文の言語は問わず，日本語や英語も受け付けます．発表形式として，**口頭発表**と**ポスター発表**のいずれかをお選びいただけます．必須ではありませんが，英語での発表を推奨します．ご投稿頂いた論文は，[[http://bncss.org/|BNCSS]]のVol.8 No.2として掲載いたします．
+
+詳細は，[[http://is-candar.org/mini/ncss9|英語版]]を御覧ください．

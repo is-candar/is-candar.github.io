@@ -57,7 +57,11 @@ class Renderer:
         if text is None:
             label = None
         else:
-            label = self.inline(text) if text.strip() else None
+            self._in_link = True  # an image used as link text must not get its own <a>
+            try:
+                label = self.inline(text) if text.strip() else None
+            finally:
+                self._in_link = False
         def a(href, lab, ext=False):
             cls = ' class="ext"' if ext else ""
             tgt = ' target="_blank" rel="noopener"' if ext else ""
@@ -97,9 +101,9 @@ class Renderer:
                     f'allow="encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>')
         if re.match(r"^\s*(like|keywords|tag|description)\s*>", inner, re.I):
             return ""  # facebooklike / metadata plugins: not rendered
-        lpad = inner.startswith(" ")
-        rpad = inner.endswith(" ")
-        src, _, title = inner.strip().partition("|")
+        src, _, title = inner.partition("|")
+        lpad = src.startswith(" ")
+        rpad = src.endswith(" ")
         src, _, params = src.partition("?")
         params = params.split("&") if params else []
         w = h = None; nolink = linkonly = False
@@ -140,7 +144,7 @@ class Renderer:
         if align:
             attrs += f' class="{align}"'
         img = f"<img{attrs} loading=\"lazy\">"
-        if nolink or not url.startswith("/"):
+        if nolink or getattr(self, "_in_link", False) or not url.startswith("/"):
             return img
         return f'<a href="{html.escape(url)}" class="media">{img}</a>'
 

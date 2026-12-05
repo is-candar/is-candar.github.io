@@ -1,0 +1,16 @@
+[[ncss11|English Version]]
+
+====== 第11回国際NCSSワークショップ======
+The 11th International Workshop on Networking, Computing, Systems, and Software (NCSS-11) 
+
+NCSSワークショップは，無査読のワークショップで，国際会議CANDAR併設ワークショップとして過去9回，昨年のminiCADARの併設ワークショプとして開催してきました．今年も，miniCANDARシンポジウムのワークショップとして，東京田町で５月２９日（金）に開催します．発表はCANDARのカバーする，Networking, Computing, Systems, Softwareの幅広い分野，例えば，
+
+  - Algorithms and Applications
+  - Architecture and Computer System
+  - Networking and Grid,
+  - AI and Software Engineering
+  - Information and Communication Security
+
+の分野の論文を募集します．論文の本文の言語は問わず，日本語や英語も受け付けます．発表形式として，**口頭発表**と**ポスター発表**のいずれかをお選びいただけます．必須ではありませんが，英語での発表を推奨します．ご投稿頂いた論文は，[[http://bncss.org/|BNCSS]]のVol.9 No.2として掲載いたします．
+
+詳細は，[[http://is-candar.org/mini/ncss11|英語版]]を御覧ください．
