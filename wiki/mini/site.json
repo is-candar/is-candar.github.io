@@ -3,5 +3,10 @@
  "start": "start",
  "nav_bg": "#fffafa",
  "hidden_acl": [],
- "kept": []
+ "kept": [],
+ "canonical": {
+  "start19": "start",
+  "startj19": "startj",
+  "program19": "program"
+ }
 }

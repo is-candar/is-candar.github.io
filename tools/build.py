@@ -31,7 +31,8 @@ class Year:
         self.title = meta["title"]
         self.nav_bg = meta.get("nav_bg")
         self.full_name = meta.get("full_name") or CFG["full_name"]
-        self.start = meta.get("start", "start")  # DokuWiki $conf['start']: the page served at the prefix
+        self.start = meta.get("start", "start")
+        self.aliases = meta.get("canonical", {})  # page id -> page id whose URL is canonical  # DokuWiki $conf['start']: the page served at the prefix
         self.pages = {}
         for f in sorted((d / "pages").rglob("*.txt")):
             pid = ":".join(f.relative_to(d / "pages").with_suffix("").parts)
@@ -172,8 +173,15 @@ def build_year(y, sitemap):
         title = f"{page_heading(src, pid)} [{y.title}]"
         dst = DOCS / urllib.parse.unquote(url.strip("/")) / "index.html"
         dst.parent.mkdir(parents=True, exist_ok=True)
-        dst.write_text(layout(title, body, nav, banner, home=y.prefix, site_title=y.title, canonical=url, nav_bg=y.nav_bg, full_name=y.full_name), encoding="utf-8")
-        sitemap.append(url)
+        # one canonical URL per content, so search engines do not report duplicates:
+        #  - the current conference is built twice (site root and /candarNN/): the root copy is canonical
+        #  - "canonical" in wiki/<path>/site.json maps near-identical pages (e.g. mini start19 -> start)
+        canon = y.page_url(y.aliases.get(pid, pid)) or url
+        if y.current and y.path:
+            canon = "/" + canon[len(y.prefix):]
+        dst.write_text(layout(title, body, nav, banner, home=y.prefix, site_title=y.title, canonical=canon, nav_bg=y.nav_bg, full_name=y.full_name), encoding="utf-8")
+        if canon == url:
+            sitemap.append(url)
 
 
 NOT_FOUND_JS = r"""
