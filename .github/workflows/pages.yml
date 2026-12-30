@@ -1,0 +1,50 @@
+name: Publish the website
+
+# The source of the site is in the private repository is-candar/website, so this repository never holds old versions of it.
+# After every push there, its workflow updates last_update.txt here, and that starts this workflow.
+on:
+  push:
+    branches: ["main"]
+    paths: ["last_update.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the source of the site
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.SOURCE_REPO || 'is-candar/website' }}
+          ref: main
+          ssh-key: ${{ secrets.SOURCE_READ_KEY }}   # read-only deploy key of that repository
+          persist-credentials: false
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+          retention-days: 1
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
